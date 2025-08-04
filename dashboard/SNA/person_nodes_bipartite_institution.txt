@@ -1,0 +1,2066 @@
+Node_Set	Labels	Gender	MainDiscipline
+P713247	Ita Gruic Sovulj	female	Biochemistry
+P796800	Cangsong Liao	male	Organic Chemistry
+P776407	Christian Staehelin	male	Molecular Biology
+P746137	Wu Guangjian	male	Hydrology, Limnology, Glaciology
+P711141	Marijana Serdar	female	Civil Engineering
+P746121	Yaoru Liu	male	Geology
+P789325	Jun Xu	male	Inorganic Chemistry
+P775250	Dipankar De	male	Experimental Cancer Research
+P713240	Maja Telisman Prtenjak	female	Climatology. Atmospherical Chemistry, Aeronomy
+P720957	Jacinta D'Souza	female	Structural Research
+P735975	Humberto Marotta	male	Other disciplines of Environmental Sciences
+P774505	Manoj Barthwal	male	Cardiovascular Research
+P724127	Subi Jacob George	male	Material Sciences
+P775305	Nandakumar Dalavaikodihalli Nanjaiah	male	Experimental Cancer Research
+P719336	Manzoor Koyakutty	male	Immunology, Immunopathology
+P776125	Sailesh Mohan	male	Cardiovascular Diseases
+P735901	Augusto Santiago Cerqueira	male	Particle Physics
+P788235	Shih-Chin Cheng	male	Immunology, Immunopathology
+P633075	Aravind Kumar Chandiran	male	Chemical Engineering
+P746122	Jing Shang	female	Climatology. Atmospherical Chemistry, Aeronomy
+P669872	Marco Cremona	male	Material Sciences
+P796991	Aimin Xu	male	Cardiovascular Research
+P720249	Jagadis Gupta Kapuganti	male	Agricultural and Forestry Sciences
+P735938	Paulo Monteiro Brando	male	Climatology. Atmospherical Chemistry, Aeronomy
+P712882	Lynette Šikic-Micanovic	female	Social work
+P735966	Nagalingam Ravi Sundaresan	male	Molecular Biology
+P554779	Vineet Choudhary	male	Biochemistry
+P714325	Bojan Basrak	male	Mathematics
+P594818	Shailja Singh	female	Biochemistry
+P653394	Chi Bao Bui	male	Paediatrics
+P740583	Sue Kim	female	Clinical Cancer Research
+P735996	Philippe Courteille	male	Other disciplines of Physics
+P548295	Suvendra Nath Bhattacharyya	male	Molecular Biology
+P776010	Debarka Sengupta	male	Cancer
+P714866	Makoto Uchida	male	Physical Chemistry
+P786069	Bao Duong Pham	male	Applied psychology
+P776017	Biswajit Dubashi	male	Paediatrics
+P726944	Yukihiko Matsumura	male	Chemical Engineering
+P776009	Subash Babu	male	Immunology, Immunopathology
+P792307	Chengyu Li	male	Neurophysiology and Brain Research
+P715244	Marin Ježic	male	Agricultural and Forestry Sciences
+P541818	Mathimaran Natarajan	male	Ecology
+P598745	Koji Fujita	male	Hydrology, Limnology, Glaciology
+P778125	Dung Nguyen	female	Particle Physics
+P776245	Saumitra Das	male	Molecular Biology
+P776288	Arun Shukla	male	Biophysics
+P723698	Jitender Giri	male	Molecular Biology
+P736002	Daniel Figueiredo	male	Information Technology
+P740305	Dong Ki Yoon	male	Other disciplines of Physics
+P740558	Byun Jaewook	male	Health
+P548292	Sumantra Chattarji	male	Neurophysiology and Brain Research
+P531841	Sourabh Ghosh	male	Material Sciences
+P796778	Jie Sun	female	Immunology, Immunopathology
+P738939	Wookjin Lee	male	Material Sciences
+P122457	Neven Barisic	male	Condensed Matter Physics
+P715442	Margareta Jelic	female	Psychology
+P796853	Yuelan Yin	female	Experimental Microbiology
+P735963	Florian Fabian Hoffmann	male	Political science
+P511625	O-Pil Kwon	male	Condensed Matter Physics
+P796758	Cong Luo	male	Biomedical Engineering
+P740326	Hongyoon Choi	male	Neurology, Psychiatry
+P714910	Masakazu Sugiyama	male	Physical Chemistry
+P723315	Fayaz Malik	male	Experimental Cancer Research
+P786054	Thi Hanh Tien Nguyen	female	Other disciplines of Environmental Sciences
+P746108	Min Gao	female	Other disciplines of Environmental Sciences
+P796818	Xiao-Lei Wu	male	Experimental Microbiology
+P726920	Shingo Maeda	male	Other disciplines of Engineering Sciences
+P735840	Aloysio S. Ferrão Filho	male	Ecology
+P746014	Rong Yang	female	Geomorphology
+P735971	Rubens Santos	male	Hydrology, Limnology, Glaciology
+P710499	Toyoto Sato	male	Condensed Matter Physics
+P796935	Zhiwei Yang	male	Neurophysiology and Brain Research
+P548296	Siddhartha Roy	male	Biochemistry
+P735962	Afonso de Albuquerque	male	Communication sciences
+P779655	Le Phu Vo	male	Other disciplines of Environmental Sciences
+P735995	Marcelo Moretti	male	Ecology
+P554887	Hisao Masai	male	Organic Chemistry
+P785561	Hiên Nguyên Thi	female	Ethnology
+P796883	Weijun Tong	male	Biomedical Engineering
+P740298	Sang Kyu Kim	male	Physical Chemistry
+P726494	Shuji Ishihara	male	Other disciplines of Physics
+P784366	Hoi Pham Van	male	Social geography and ecology
+P714954	Tatsumi Ishihara	male	Material Sciences
+P740301	Jong-Souk Yeo	male	Microelectronics. Optoelectronics
+P717441	Igor Weber	male	Cellular Biology, Cytology
+P723465	Abhijit Sinha Roy	male	Ophthalmology
+P735837	Thereza Soares	female	Physical Chemistry
+P726501	Yasutaka Kamei	male	Information Technology
+P649549	Shin-Hyun Kim	male	Material Sciences
+P775255	Harvinder Singh Chhabra	male	Neurophysiology and Brain Research
+P784076	Hoa Pham Thi	female	Pedology
+P726916	Amy Shen Fried	female	Material Sciences
+P739134	Chang-Won Lee	male	Microelectronics. Optoelectronics
+P631937	Mario Kovac	male	Electrical Engineering
+P797116	Xiaokang Zhang	male	Biophysics
+P650226	Jinho Ahn	male	Material Sciences
+P796912	Xu Wang	male	Physiology : other topics
+P783738	Thi Le	female	Social work
+P740306	Min Seok Jang	male	Material Sciences
+P786043	Thanh Tho Quan	male	Information Technology
+P717397	Astrid Krmpotic	female	Immunology, Immunopathology
+P524217	Tallal Charles Mamisch	male	Diseases of Bones and Joints
+P617276	Francis Akindès	male	Sociology
+P584370	Dirk Hegemann	male	Material Sciences
+P596138	Mohammad Choucair	male	Condensed Matter Physics
+P509906	Dominique Brodbeck	male	Methods of Epidemiology and Preventive Medicine
+P4900	Jürgen Moser	male	Mathematics
+P542291	Gary Massey	male	Applied linguistics
+P566947	Rumiana Stoilova	female	Sociology
+P57760	Peter Itin	male	Economics
+P3773	Dieter Sasse	male	Cellular Biology, Cytology
+P117830	Anke von Kügelgen	female	Other languages and literature
+P654353	Andreas Güntner	male	Hydrology, Limnology, Glaciology
+P44869	Andreas Stuck	male	Public Health and Health Services
+P573105	Ulrich Bröckling	male	Interdisciplinary
+P85811	Stephen Perrig	male	Neurology, Psychiatry
+P720870	Pierre Bieliavsky	male	Mathematics
+P502346	Frédéric Darbellay	male	Legal sciences
+P9623	Philippe Frei	male	Experimental Microbiology
+P26091	Dominique Joye	male	Sociology
+P8862	Nicolas V. Bretz	male	Fluid Dynamics
+P4420	Hans-Urs Wanner	male	Social Paediatrics
+P3588	Elias Landolt	male	Ecology
+P20512	Alain Bertrand	male	Agricultural and Forestry Sciences
+P76689	Susan Treves	female	Genetics
+P135467	Ruedi Maibach	male	Mathematics
+P702274	Jean-Philippe Empana	male	Cardiovascular Diseases
+P39914	Andreas Vaterlaus	male	Condensed Matter Physics
+P28039	John Birks	male	Ecology
+P502307	Erich Alb	male	Arts
+P82190	Peter Netzer	male	Endocrinology
+P751970	Tadej Petric	male	Information Technology
+P50565	Dominique Betrix Kohler	female	Education and learning sciences, subject-specific education
+P737334	Raphael Zahnd	male	Education and learning sciences, subject-specific education
+P3374	David J. Morris	male	Material Sciences
+P108789	Renaud Du Pasquier	male	Internal Medicine
+P510360	Stephen Ferguson	male	Physiology : other topics
+P9692	René Gächter	male	Hydrology, Limnology, Glaciology
+P748334	Francesco Conti	male	Electrical Engineering
+P93696	Stephan Grzesiek	male	Biophysics
+P558355	Sara Greco	female	Education and learning sciences, subject-specific education
+P512218	Stefanie Walter	female	Philosophy
+P131010	Martin Hannes Graf	male	German and English languages and literature
+P9027	Michel Campiche	male	Pharmacology, Pharmacy
+P86971	Valentine Marcar	male	Neurophysiology and Brain Research
+P44889	Michael Bründl	male	Communication sciences
+P518936	Lapo Boschi	male	Geophysics
+P537956	Fabrizio Zilibotti	male	Economics
+P11694	Annemarie Pieper	female	Philosophy
+P28055	Catherine Cardinal	female	Visual arts and Art history
+P67376	Franz Frei	male	Paediatrics
+P15692	Ronald Welz	male	Information Technology
+P690678	Stefan Zechmann	male	Internal Medicine
+P671865	Andrei Constantinescu	male	Material Sciences
+P24558	Georg Noll	male	Cardiovascular Research
+P93755	Renate Koppensteiner	female	Biomedical Engineering
+P8157	Michel P. Glauser	male	Clinical Immunology and Immunopathology
+P26987	Benedetto Lepori	male	Political science
+P638542	Olaf Jandura	male	Communication sciences
+P59175	Thomas Wilhelmi	male	Swiss history
+P26346	Larry Brown	male	Geophysics
+P26002	Henri Marie Jean Michel Bounameaux	male	Clinical Cardiovascular Research
+P593199	Barbara Stauber	female	Social work
+P507819	Marc Walter	male	Neurology, Psychiatry
+P524006	Philippe Jost	male	Cellular Biology, Cytology
+P11582	Giovanni Papini	male	Romance languages and literature
+P548178	Nicola Mulder	female	Infectious Diseases
+P57715	Reinhild Mulligan	female	Neurology, Psychiatry
+P120207	Ivanka Todorova	female	Pedology
+P67371	Malik Mazbouri	male	Swiss history
+P8662	Sandro Bianconi	male	Humanities and Social Sciences
+P13258	Thomas Zysset	male	Clinical Pathophysiology
+P116932	Sarah Justine Woodland	female	Geology
+P522278	Oksana Anikyeyeva	female	Zoology
+P564260	Andreas Menzel	male	Other disciplines of Physics
+P602911	Ioannis Trantakis	male	Nutritional Research, Vitaminology
+P511703	Pierre Tarrès	male	Mathematics
+P20459	Gerhard Czapek	male	Particle Physics
+P23917	Pierre Perrochet	male	Hydrology, Limnology, Glaciology
+P788353	Mutlu Özcan	female	Physical Chemistry
+P40576	François Widmer	male	Biochemistry
+P11726	Sylvie Poncet	female	Psychology
+P8929	Claus Buddeberg	male	Mental Disorders, Psychosomatic Diseases
+P135514	Stéphane Hugonnet	male	Infectious Diseases
+P554047	Annette Rid	female	Philosophy
+P62318	Theo Dirk Meijler	male	Information Technology
+P28010	Christoph Wehrli	male	Climatology. Atmospherical Chemistry, Aeronomy
+P97116	Alexandre Leonidovich Sergueev	male	Religious studies, Theology
+P110127	Marlene Wolf	female	Immunology, Immunopathology
+P54635	Jöns Hilborn	male	Surgery
+P521100	Marina Croquette	female	Psychology
+P627294	Michael Riffler	male	Climatology. Atmospherical Chemistry, Aeronomy
+P12956	Albert Waldvogel	male	Climatology. Atmospherical Chemistry, Aeronomy
+P128152	Olivier Scaillet	male	Economics
+P538219	Sandra Luber	female	Interdisciplinary
+P592769	Ainars Dimants	male	Communication sciences
+P564451	Paul Stolzmann	male	Biomedical Engineering
+P119323	Wolfram Sander	male	Inorganic Chemistry
+P54384	Gilles Bronchti	male	Embryology, Developmental Biology
+P44025	Michel Pardos	male	Hydrology, Limnology, Glaciology
+P116702	Beatrice Häsler	female	Botany
+P8900	Fernand Brunner	male	Philosophy
+P70373	Bernhard Fügenschuh	male	Geology
+P544481	Erwin Jossen	male	Swiss history
+P119997	Daniil Gluzman	male	Molecular Biology
+P644054	Pablo Pacheco	male	Environmental Research
+P533518	Dimitri Van de Ville	male	Information Technology
+P537806	Marileen Dogterom	female	Cellular Biology, Cytology
+P674252	Jennifer Chipps	female	Education and learning sciences, subject-specific education
+P537350	Manuel Haschke	male	Internal Medicine
+P762589	Annelie-Martina Weinberg	female	Diseases of Bones and Joints
+P570129	Christian Grünzweig	male	Condensed Matter Physics
+P617048	Volker Gass	male	Mechanical Engineering
+P66882	Christoph Hock	male	Neurology, Psychiatry
+P24675	Alois Rutz	male	Psychology
+P22879	Franz Jung	male	Archaeology
+P22028	Andreas Altorfer	male	Psychology
+P129961	Marilyne Andersen	female	Architecture and Social urban science
+P588522	Yonatan Nissim Gez	male	Ethnology
+P546736	Daniel Kressner	male	Mathematics
+P12822	Ralph Turvey	male	Economics
+P122792	Martial Van der Linden	male	Neurology, Psychiatry
+P117083	Bernhard Waldmann	male	Legal sciences
+P792353	Francis Hermitte	male	Molecular Biology
+P31067	Norman Hardman	male	Clinical Cancer Research
+P20457	Jürg Schacher	male	Particle Physics
+P75820	Erick Carreira	male	Organic Chemistry
+P562899	Silvana Raic-Malic	female	Pharmacology, Pharmacy
+P25406	Lisa Dell'Angelo	female	Geology
+P522692	Shalini Randeria	female	Ethnology
+P33304	Mike Miles	male	Science of management
+P21943	Willhelm Felder	male	Psychology
+P10973	Jean-Jacques Livio	male	Biomedical Engineering
+P12480	M.-Francine Soubiran	female	Sociology
+P20708	Johannes Heeb	male	Sociology
+P553231	Markus Lenz	male	Pedology
+P518392	Heike Schmidt-Posthaus	female	Immunology, Immunopathology
+P27111	Henry-Bernard Jahiel	male	Economics
+P11929	Günther Ritzel	male	Social Paediatrics
+P537840	Manfred Partl	male	Civil Engineering
+P632221	Dorit Hochbaum	female	Mathematics
+P662372	Michael Zimmermann	male	Other disciplines of Environmental Sciences
+P20210	Samuel Schürch	male	Biophysics
+P540670	Ulrike Wissen Hayek	female	Other disciplines of Environmental Sciences
+P523034	Hans Rickli	male	Clinical Cardiovascular Research
+P29136	Dominik Heim	male	Surgery
+P3518	Gerhard Lang	male	Botany
+P57776	Nikhil Yawalkar	male	Dermatology
+P118682	Mahmud Nurkic	male	Medical Microbiology
+P608821	Ivan Atanassov	male	Environmental Research
+P66866	Katalin Solt	female	Astronomy, Astrophysics and Space Sciences
+P33218	Rüdiger Schnell	male	German and English languages and literature
+P57906	John Eisman	male	Nutritional Research, Vitaminology
+P519076	Seydou Niang	male	Other disciplines of Environmental Sciences
+P32005	Stefan Felder	male	Economics
+P663627	Margarete Jahrmann	female	Music, Theatre
+P705685	Christiaan Monden	male	Sociology
+P12629	Franco Stocker	male	Cardiovascular Diseases
+P656243	Fabio Wegmann	male	Pedology
+P534866	Christina Colberg	female	Education and learning sciences, subject-specific education
+P19546	Stephan Busato	male	Material Sciences
+P599527	Daniel Buncic	male	Economics
+P519321	Marcel Jakob	male	Biomedical Engineering
+P36501	Ludwig Kappos	male	Neurology, Psychiatry
+P126557	Andreas Schindler	male	Education and learning sciences, subject-specific education
+P95395	Max Maurer	male	Civil Engineering
+P508568	Udo Meinhardt	male	Paediatrics
+P23678	Bernhard Burkhardt	male	Visual arts and Art history
+P103009	Félix Baumberger	male	Condensed Matter Physics
+P2309	Claude Jaccard	male	Information Technology
+P122973	Grégory Francois	male	Other disciplines of Engineering Sciences
+P785256	Chailerd Pichitpornchai	male	Education and learning sciences, subject-specific education
+P11495	Kaj Noschis	male	Addictive Diseases
+P12583	Andreas J. Steck	male	Neurophysiology and Brain Research
+P10462	Henri Jaquet	male	Experimental Cancer Research
+P38482	Hans Peter Merkle	male	Immunology, Immunopathology
+P3808	Jean-Dominique Vassalli	male	Immunology, Immunopathology
+P562314	Alberto Felici	male	Architecture and Social urban science
+P45774	Wilhelm Richter	male	Immunology, Immunopathology
+P31220	Beat Steiner	male	Accidents
+P524252	Peter Kropf	male	Information Technology
+P10849	Niklaus P. Lang	male	Dentistry
+P51243	Khaled Ghedira	male	Information Technology
+P137642	Alexandre Caboussat	male	Mathematics
+P616187	Sandra A. Thompson	female	Romance languages and literature
+P111130	Josef Trappel	male	Sociology
+P96496	Andrea Gurtner	female	Applied psychology
+P89295	Raisa Nikolaevna Krasikova	female	Organic Chemistry
+P48089	Adrian Biland	male	Particle Physics
+P3322	Alexander Borbély	male	Neurophysiology and Brain Research
+P79428	Vadim Atsarkin	male	Condensed Matter Physics
+P552573	Kongming Wu	male	Agricultural and Forestry Sciences
+P54213	Céline Ratosovon	female	Forest Engineering
+P617134	Estomih N. Sawe	male	Social geography and ecology
+P11714	Ralph E. Pixley	male	Nuclear Physics
+P17810	Manfred Sigrist	male	Condensed Matter Physics
+P10119	Adolf Hany	male	Medical Statistics
+P2142	Michel Declercq	male	Microelectronics. Optoelectronics
+P115670	Regine Schindler	female	Education and learning sciences, subject-specific education
+P20034	Rainer Wieler	male	Geochronology
+P46212	Hans Landolt	male	Neurophysiology and Brain Research
+P663380	U Kang	male	Information Technology
+P128793	Thomas Jemmi	male	Veterinary Medicine
+P24653	Paul Corset	male	Religious studies, Theology
+P504771	Ewa Szalinska	female	Hydrology, Limnology, Glaciology
+P11411	Peter Müller	male	Molecular Biology
+P569308	Arnaud Galichet	male	Pathophysiology
+P49435	Hansjakob Achermann	male	German and English languages and literature
+P500207	Pietro Gambardella	male	Condensed Matter Physics
+P135457	Patricia Stutzmann Meier	female	Medical Microbiology
+P9300	Walter Dietl	male	Agricultural Engineering
+P62269	Andreas Hugo Zisch	male	Pharmacology, Pharmacy
+P1908	Claus Chr. Schüler	male	Physical Chemistry
+P635040	Anar Valiyev	male	Political science
+P503646	Joerg Huelsken	male	Neurophysiology and Brain Research
+P11952	Adrien Rohner	male	Clinical Immunology and Immunopathology
+P758622	Thomas Nauss	male	Ecology
+P32954	Emanuela Felley-Bosco	female	Other disciplines of Environmental Sciences
+P10620	Jürgen Kemper	male	Electrical Engineering
+P33215	Thomas Feitknecht	male	Romance languages and literature
+P537750	Florence Widmer-Schnyder	female	German and English languages and literature
+P19068	Michael Estermann	male	Condensed Matter Physics
+P627405	Antoine Lutti	male	Other disciplines of Engineering Sciences
+P508536	Raphael Guzman	male	Neurophysiology and Brain Research
+P554695	Michael Kunkel	male	Musicology
+P547734	Bert Arnrich	male	Psychology
+P533605	Mauro Pezzè	male	Information Technology
+P5213	Hanni Schwab	female	Prehistory
+P524254	Jürg Peter Buser	male	Other disciplines of Engineering Sciences
+P20468	Robert Kretz	male	Neurophysiology and Brain Research
+P4755	Hervé Kunz	male	Theoretical Physics
+P45937	Jan Beran	male	Mathematics
+P662979	Bernhard Egger	male	Information Technology
+P672876	Tim Wehling	male	Condensed Matter Physics
+P66760	Andrea Clementi	male	Information Technology
+P49662	Walter Hodel	male	Microelectronics. Optoelectronics
+P108122	Michael Hengartner	male	Botany
+P84245	Daniel Legler	male	Immunology, Immunopathology
+P9361	F.-Olivier Dubuis	male	Prehistory
+P10887	Gerhard Lebek	male	Clinical Pharmacology
+P54465	Klaus Armingeon	male	Political science
+P1778	Marcel-André Boillat	male	Occupational Medicine, Ergonomy
+P31065	Wolfgang Jaus	male	Theoretical Physics
+P678659	Dmytro Traytel	male	Information Technology
+P500163	Sandra Kuntsche	female	Psychology
+P85582	Philippe Spätig	male	Material Sciences
+P709891	Stefan Traub	male	Economics
+P692530	Jussi Parikka	male	Arts
+P18734	Lise Gern	female	Structural Research
+P41877	Jean Etienne Gruenberg	male	Cellular Biology, Cytology
+P563183	Anton Gerilovych	male	Infectious Diseases
+P542104	Gerhard Rogler	male	Internal Medicine
+P606926	Mihai Girtu	male	Physical Chemistry
+P10817	François Ladame	male	Medico-Social Problems of Youth
+P60283	Wendy Jane Harcourt	female	Social geography and ecology
+P82335	François Ansermet	male	Medico-Social Problems of Youth
+P540394	Simone Dohle	female	Psychology
+P3455	Walter Gehring	male	Embryology, Developmental Biology
+P594482	Daphné Bavelier	female	Anthropology, Primatology
+P633506	Nicholas Plumb	male	Condensed Matter Physics
+P8891	Jean Brun	male	Education and learning sciences, subject-specific education
+P744968	Peter Stücheli-Herlach	male	Applied linguistics
+P683230	Alexis Virelizier	male	Mathematics
+P522457	Ejup Cota	male	Agricultural and Forestry Sciences
+P37781	Jan Willem Nieuwenboom	male	Psychology
+P526044	Emanuele Costa	male	Hydrology, Limnology, Glaciology
+P4812	Félice Jaffé	male	Geology
+P91070	Martin Gijs	male	Surgery
+P2076	Jean Cavadini	male	Romance languages and literature
+P14041	Rolf Graf	male	Surgery
+P82387	Luca Ortelli	male	Sociology
+P27414	Elisabeth Bühler-Conrad	female	Economics
+P20374	Peter Ulrich	male	Social geography and ecology
+P644004	Martin Broome	male	Biomedical Engineering
+P10312	Stephan Horvath	male	Technical Physics
+P575020	Denis Leuba	male	Education and learning sciences, subject-specific education
+P563861	Nodar Elizbarashvili	male	Social geography and ecology
+P35283	Kai von Klitzing	male	Neurophysiology and Brain Research
+P10342	Michael Huberman	male	Education and learning sciences, subject-specific education
+P745287	Renan de Souza Rezende	male	Ecology
+P130444	Christine Künzli David	female	Education and learning sciences, subject-specific education
+P127655	Giorgi Chubua	male	Legal sciences
+P1708	Eberhard Ulich	male	Psychology
+P547330	Michael Beckmann	male	Economics
+P568463	Claudia Cavelti-Weder	female	Surgery
+P38526	Gaston H. Gonnet	male	Mathematics
+P12511	Katharina Spindler	female	Swiss history
+P523933	Nicolas Bertholet	male	Psychology
+P503509	Frédéric Dufaux	male	Information Technology
+P3526	Fedor Bachmann	male	Pathophysiology
+P662138	Ademola Johnson Ajuwon	male	Education and learning sciences, subject-specific education
+P18972	Nils Cédric Soguel	male	Political science
+P12108	Rainer Schaad	male	Science of management
+P660751	Martin Gossner	male	Ecology
+P85834	Tuan Quoc Nguyen	male	Material Sciences
+P672581	Ulf Hahnel	male	Other disciplines of Engineering Sciences
+P500493	Marianne Modak	female	Social work
+P31522	Stephan Bodis	male	Experimental Cancer Research
+P115024	Betty Sovilla	female	Civil Engineering
+P548265	Mohammad Hassouna	male	Hydrology, Limnology, Glaciology
+P31086	Cornelia Schmidli-Bless	female	Public Health and Health Services
+P63007	Anne Zanchi	female	Clinical Cardiovascular Research
+P20037	Hans Gilgen	male	Climatology. Atmospherical Chemistry, Aeronomy
+P611220	Zaminhussein Kanji	male	Climatology. Atmospherical Chemistry, Aeronomy
+P11535	Robin Ewart Offord	male	Cellular Biology, Cytology
+P71226	Mauro Oddo	male	Neurology, Psychiatry
+P603619	Flurin Condrau	male	Swiss history
+P559205	Carla Rohrer Bley	female	Biophysics
+P91077	Thomas Jung	male	Condensed Matter Physics
+P96410	Josef Perner	male	Philosophy
+P9625	Rudolf Frei	male	Occupational Medicine, Ergonomy
+P126251	Vyacheslav Em	male	Condensed Matter Physics
+P528378	Sonja Bischoff	female	Education and learning sciences, subject-specific education
+P590686	Vitalie Sochirca	male	Hydrology, Limnology, Glaciology
+P724932	Andrea Wirsching	male	General history (without pre-and early history)
+P13035	Henri Weisen	male	Electrical Engineering
+P7997	Michael Fried	male	Clinical Pathophysiology
+P574653	Marie Mirouze	female	Genetics
+P9634	François Frey	male	Civil Engineering
+P26335	Eddy Forte	male	Information Technology
+P21705	Jean-Jacques Sauvain	male	Pharmacology, Pharmacy
+P3566	Hans-Ulrich Keller	male	Immunology, Immunopathology
+P635221	Zoran Ivanovski	male	Information Technology
+P599888	Christophe Sigrist	male	Architecture and Social urban science
+P45964	Maurizio Tonetti	male	Dentistry
+P34486	Endre Sulyok	male	Paediatrics
+P106391	Stefan Wunderle	male	Other disciplines of Environmental Sciences
+P600044	Peggy Krief	female	Health
+P652188	Shiko Ben-Menahem	male	Science of management
+P7888	Eric G. Berger	male	Organic Chemistry
+P83946	Dominik Szczerba	male	Cardiovascular Research
+P546355	Béla Tuzson	male	Climatology. Atmospherical Chemistry, Aeronomy
+P505286	Michael Griesser	male	Ecology
+P23635	Peter Gahan	male	Botany
+P634473	Hans Ramseier	male	Agricultural Engineering
+P537857	Helmut Bürgmann	male	Geochemistry
+P652905	Andreas Villunger	male	Cellular Biology, Cytology
+P12072	Willy Sanders	male	German and English languages and literature
+P75138	Alexander Shengelaya	male	Condensed Matter Physics
+P58808	Klaus Neusser	male	Economics
+P31118	Hans Müller-Lemans	male	Climatology. Atmospherical Chemistry, Aeronomy
+P524107	Benjamin Schweizer	male	Mathematics
+P643273	Joop Vermeer	male	Genetics
+P21714	Gustave Riotton	male	Cancer
+P631487	Sarah Ebling	female	Interdisciplinary
+P16378	Vinzenz Morger	male	Education and learning sciences, subject-specific education
+P62222	Markus Neuenschwander	male	Education and learning sciences, subject-specific education
+P10676	Denis Knoepfler	male	Ancient history and Classical studies
+P41277	Pierre-François Erard	male	Geology
+P659210	Giovanni Pizzi	male	Material Sciences
+P12140	Peter Schawalder	male	Veterinary Medicine
+P2318	Philippe Matile	male	Agricultural and Forestry Sciences
+P11426	Marie-Louise Nabholz	female	Ethnology
+P116677	Eva Maria Belser	female	Legal sciences
+P514362	Céline Besnard	female	Physical Chemistry
+P53440	Ursula Keller	female	Other disciplines of Physics
+P26216	Donald Chambers	male	Molecular Biology
+P2172	Hans A. Michel	male	Social geography and ecology
+P47233	R.L. Fernando	male	Genetics
+P506342	Markus Rothacher	male	Geology
+P72112	Gabor Sütsch	male	Clinical Cardiovascular Research
+P702977	Matthias Sulzer	male	Mechanical Engineering
+P4604	Michel Nicolet	male	Psychology
+P11665	Walter Petter	male	Inorganic Chemistry
+P634781	Veaceslav Kulcitki	male	Organic Chemistry
+P31267	Gottfried Sondheimer	male	Addictive Diseases
+P2861	Yves Baer	male	Condensed Matter Physics
+P507877	Yann Barrandon	male	Cellular Biology, Cytology
+P94826	Barbara Müller-Frei	female	General history (without pre-and early history)
+P92979	Keith Alverson	male	Other disciplines of Environmental Sciences
+P78965	Martin U. Grüebler	male	Ecology
+P641790	Caroline Brassard	female	Economics
+P66436	Friedrich Gey	male	Pathophysiology
+P15164	György Solt	male	Material Sciences
+P40827	Hanspeter Mössenböck	male	Information Technology
+P22109	Anne Baroffio	female	Neurophysiology and Brain Research
+P576546	Dietmar J. Wetzel	male	German and English languages and literature
+P129770	Gerhard Dammann	male	Neurology, Psychiatry
+P20844	Christine Burckhardt-Seebass	female	Musicology
+P27764	Ruggero Milanese	male	Information Technology
+P511316	Guy Hutton	male	Infectious Diseases
+P705689	Stephanie von Hinke	female	Economics
+P531356	Elke Bippus	female	Architecture and Social urban science
+P70763	Jean-Marie Grether	male	Economics
+P591961	Margit Averdijk	female	Sociology
+P569437	Thorsten Schmitt	male	Theoretical Physics
+P27325	Carmen Vaucher de la Croix	female	Sociology
+P62371	Irmi Seidl	female	Hydrology, Limnology, Glaciology
+P109955	Thomas Reisch	male	Neurology, Psychiatry
+P533776	Alessia Pica	female	Clinical Cancer Research
+P57739	Arlette Gaillard	female	Mathematics
+P23189	Adrian Leuchtmann	male	Botany
+P31092	Gerhard Ziegmann	male	Mechanical Engineering
+P12195	Ines Schlienger	female	Education and learning sciences, subject-specific education
+P564608	Bokhodir Kabulov	male	Organic Chemistry
+P560685	Livia Scheller	female	Health
+P15100	Peter Schurtenberger	male	Condensed Matter Physics
+P625565	Christoph Baumberger	male	Philosophy
+P4879	Heinz Beat Heimgartner	male	Organic Chemistry
+P122444	Ivan Pantchev	male	Chemical Engineering
+P12173	Alfred Schindler	male	Religious studies, Theology
+P99705	Fritz Brugger	male	Public Health and Health Services
+P520543	Laure Weisskopf	female	Botany
+P537325	Alexis Berne	male	Other disciplines of Engineering Sciences
+P660709	Polina Lukicheva	female	Other languages and literature
+P85627	Christopher Robinson	male	Other disciplines of Environmental Sciences
+P19317	Stephan Schmid	male	German and English languages and literature
+P96495	Paul Kleihues	male	Experimental Cancer Research
+P697103	Nadav Peleg	male	Climatology. Atmospherical Chemistry, Aeronomy
+P33228	Brian Fowler	male	Metabolic Disorders
+P10890	Albert Leemann	male	Economics
+P88874	Igor Stolitchnov	male	Material Sciences
+P701094	Iskra Katic	female	Genetics
+P82118	Michael Peltenburg-Brechneff	male	Public Health and Health Services
+P2878	Thomas Binkert	male	Astronomy, Astrophysics and Space Sciences
+P40754	Ruedi Häsler	male	Agricultural and Forestry Sciences
+P711104	Marcel P. Stöckle	male	Internal Medicine
+P4691	Hans Martin Reimann	male	Mathematics
+P716237	Marie Leyder	female	General history (without pre-and early history)
+P32006	Daniel Ackermann	male	Sociology
+P515186	Erwan Bourdon	male	Geochemistry
+P666382	Danila E. Raskov	male	Economics
+P91692	Thomas Gmür	male	Material Sciences
+P54585	Josef Mooser	male	Ecclesiastical history
+P80048	Viktor Barelko	male	Physical Chemistry
+P555927	Marianne Schmid Daners	female	Experimental Cancer Research
+P13070	Bruno Wick	male	Information Technology
+P112130	Marcel Drabbels	male	Condensed Matter Physics
+P713099	Davide Robbiani	male	Molecular Biology
+P89241	Christoph Handschin	male	Molecular Biology
+P528340	Taras Gerya	male	Geophysics
+P709804	Julia Schmale	female	Climatology. Atmospherical Chemistry, Aeronomy
+P594981	Roxane Gagnon	female	Education and learning sciences, subject-specific education
+P721395	Maximilian Stadler	male	General history (without pre-and early history)
+P532897	Daniela Kühne	female	Legal sciences
+P22795	Maurice Villet	male	Economics
+P36408	Richard Iggo	male	Experimental Cancer Research
+P10080	Michael Haertel	male	Biomedical Engineering
+P11291	Sohan Modak	male	Cellular Biology, Cytology
+P117266	André Jeannin	male	Infectious Diseases
+P540764	Andreas Tunger-Zanetti	male	Religious studies, Theology
+P31723	Jürg Hammer	male	Clinical Pathophysiology
+P11007	Ellen Wiegandt	female	Social geography and ecology
+P633100	Irena Macek	female	Pedology
+P65872	Luc Bidaut	male	Information Technology
+P515397	Andreina D'Onofrio	female	Health
+P568347	Menno Pruijm	male	Clinical Pathophysiology
+P730028	Anne Ardila Brenøe	female	Economics
+P585880	Marc Spehr	male	Genetics
+P85922	Jean-Guy Schilling	male	Geochemistry
+P635433	Zdravko Kravanja	male	Other disciplines of Engineering Sciences
+P507483	Florian Steiner	male	Genetics
+P12215	Peter Schmid	male	Agricultural and Forestry Sciences
+P82187	Klaus Mezger	male	Geochronology
+P530143	Sebastian Kozerke	male	Physiology : other topics
+P24194	Anja Dobler-Mikola	female	Infectious Diseases
+P12671	Ulrich Stucky	male	Architecture and Social urban science
+P552328	Vassily Hatzimanikatis	male	Experimental Microbiology
+P666288	Francois Leulier	male	Genetics
+P57835	Hans Hagemann	male	Material Sciences
+P537457	Valérie Amiraux	female	Political science
+P568447	Junji Sakamoto	male	Organic Chemistry
+P679871	Evangelos Pournaras	male	Political science
+P41191	Angelo Garovi	male	Archaeology
+P107522	Peter Grathwohl	male	Hydrology, Limnology, Glaciology
+P635465	Ivan Indutnyi	male	Material Sciences
+P9303	Norbert Dillier	male	Psychology
+P108941	Richard Dikau	male	Civil Engineering
+P8449	Irena Backus	female	Ecclesiastical history
+P108780	Peter Bebi	male	Other disciplines of Environmental Sciences
+P541328	Simone Hieber	female	Condensed Matter Physics
+P25819	Paolo Conti	male	Information Technology
+P49081	Rudolf Moergeli	male	Chemical Engineering
+P736227	Benjamin Dillenburger	male	Architecture and Social urban science
+P91830	Nigel Howarth	male	Internal Medicine
+P593513	Luca Quaroni	male	Physical Chemistry
+P23623	Ramon Sugranyes de Franch	male	Religious studies, Theology
+P500668	Michele Mainardi	male	Social work
+P33241	Daniel Candinas	male	Surgery
+P28105	Xavier Bagnoud	male	Theoretical Physics
+P72644	Jean-Loup Chappelet	male	Economics
+P23021	Hugo Zbinden	male	Interdisciplinary
+P34217	Luc Stoppini	male	Neurophysiology and Brain Research
+P121122	Jérôme Rossier	male	Psychology
+P555842	Gebhard Schertler	male	Biophysics
+P533697	Yasser Khazaal	male	Addictive Diseases
+P16700	Mario Bargetzi	male	Internal Medicine
+P513097	Marco Archetti	male	Ecology
+P122217	Markus Ries	male	Ecclesiastical history
+P519265	Radu Tutuian	male	Internal Medicine
+P9624	Rolf Frei	male	Chemical Engineering
+P563437	Jovan Puzovic	male	Particle Physics
+P85583	David A. Spencer	male	Geology
+P8769	Georg Boner	male	Swiss history
+P121720	Julien Bailat	male	Interdisciplinary
+P8667	Dorothee Biebricher	female	Neurology, Psychiatry
+P124699	Regina Kiener	female	Legal sciences
+P515044	Yvonne Lehnherr	male	Visual arts and Art history
+P542444	Nadine Gatzert	female	Economics
+P94973	Mauro Facchini	male	Other disciplines of Engineering Sciences
+P32195	Maria-Pia Victoria-Feser	female	Economics
+P528470	Giuseppina Carbone	female	Experimental Cancer Research
+P9070	Jacques Chamay	male	Archaeology
+P573765	Cinzia Dal Zotto	female	Communication sciences
+P39455	Walter Mostert	male	Religious studies, Theology
+P9750	Laurent Gauthey	male	Geriatrics
+P4950	Alfons Baiker	male	Chemical Engineering
+P9728	André Gardel	male	Other disciplines of Engineering Sciences
+P518978	Brigitte Liebig	female	Internal Medicine
+P500174	Dirk Rieke-Zapp	male	Geology
+P9110	Heinz Clémençon	male	Botany
+P118007	Merab Eliashvili	male	Theoretical Physics
+P135516	Florian P. Schiestl	male	Ecology
+P20926	Dominique Mastrangelo	male	Internal Medicine
+P674213	Wilfred Peter	male	Infectious Diseases
+P606961	Mihai-Sorin Stupariu	male	Other disciplines of Environmental Sciences
+P112561	Christian Staerklé	male	Psychology
+P624068	Konrad Steffen	male	Other disciplines of Environmental Sciences
+P58092	Alain Kueng	male	Microelectronics. Optoelectronics
+P653535	Sonia Nimr	female	Psychology
+P574542	Laurent Roten	male	Clinical Cardiovascular Research
+P71719	Paul Kleiner	male	Information Technology
+P530621	Reto Sutter	male	Biomedical Engineering
+P576521	Rainer Albertz	male	Religious studies, Theology
+P32001	Jürg Schefer	male	Mathematics
+P9040	Fabrizio Carlevaro	male	Economics
+P10051	Pius Hättenschwiler	male	Economics
+P11975	Mario Rossi	male	Biomedical Engineering
+P7553	Béatrice Despland	female	Health
+P720253	Jean-Marie Mouesca	male	Organic Chemistry
+P46260	Georg Schulthess	male	Physiology : other topics
+P575579	Jacques F.L. Schneider	male	Surgery
+P545714	Nico Bruns	male	Material Sciences
+P126295	Zlatka Popovska	female	Science of management
+P549032	Yok-Ai Que	male	Experimental Microbiology
+P70664	Fana Randimbivololona	female	Sociology
+P75153	Marianne Schmid Mast	female	Information Technology
+P649489	Katrin Skoruppa	female	Interdisciplinary
+P50209	Andreas Brand	male	Environmental Research
+P135461	Arnold von Eckardstein	male	Respiratory Diseases
+P83989	Jürgen Margraf	male	Psychology
+P645161	Andreas Dörnbrack	male	Climatology. Atmospherical Chemistry, Aeronomy
+P48703	Ian Sanders	male	Molecular Biology
+P3624	Klaus Mosbach	male	Botany
+P531402	Regula Everts	female	Psychology
+P580188	Laurent Licata	male	Psychology
+P35499	Paul Verschure	male	Neurophysiology and Brain Research
+P634839	Lyudmyla Drobot	female	Experimental Cancer Research
+P50951	Yuko Harayama	female	Economics
+P35901	Richard Felleisen	male	Immunology, Immunopathology
+P27903	Monique Ribaut	female	Mental Disorders, Psychosomatic Diseases
+P573351	Per Davidsson	male	Science of management
+P33274	Walter Binder	male	Swiss history
+P8640	Jean Bertrand	male	Geology
+P9984	Marcel Guenin	male	Theoretical Physics
+P714892	Shin-ichi Orimo	male	Condensed Matter Physics
+P12836	Krystyna Urbanska	female	Ecology
+P501569	Claus Wolf	male	Visual arts and Art history
+P503415	Thomas Wahli	male	Experimental Microbiology
+P10710	Michel Kornmann	male	Engineering Sciences
+P100940	Denise Nardelli Haefliger	female	Cellular Biology, Cytology
+P583758	Sarah Tschudin-Sutter	female	Infectious Diseases
+P568771	Judith Burkart	female	Anthropology, Primatology
+P24162	Dominique Gros	male	Education and learning sciences, subject-specific education
+P518915	Bonaventure Sonké	male	Botany
+P12273	Kurt Schopfer	male	Medical Microbiology
+P10070	André Haeberli	male	Pathophysiology
+P122791	Olivier Cadot	male	Economics
+P122522	Jakob Zopfi	male	Other disciplines of Environmental Sciences
+P105315	Ulrich Burr	male	Fluid Dynamics
+P698382	Marieke Heers	female	Sociology
+P607497	Mirko Trajkovski	male	Cellular Biology, Cytology
+P45072	Pavel Dulguerov	male	Otorhinolaryngology
+P658507	Sarah Darby	female	Sociology
+P17147	Oscar Nierstrasz	male	Information Technology
+P514156	Gheorghe Oaie	male	Hydrology, Limnology, Glaciology
+P633416	Ulrich Wacker	male	Economics
+P700615	Lee Richter	male	Physical Chemistry
+P43923	Bernhard Freyer	male	Ecology
+P8298	Cyrus Ahmad-Zaheh	male	Molecular Biology
+P127756	Magrup Kasymdzhanov	male	Biophysics
+P19207	Robin Schäublin	male	Condensed Matter Physics
+P542340	Rudolf Hufenus	male	Material Sciences
+P49834	Ivo Galli	male	Clinical Pharmacology
+P500194	Mübeccel Akdis	female	Immunology, Immunopathology
+P46009	Soledad Perez	female	Science of management
+P12310	Dietrich Schwarz	male	Swiss history
+P718754	Christophe Hélary	male	Biomedical Engineering
+P693759	Jacqueline García Fallas	female	Economics
+P39909	Maria Mutti	female	Geology
+P8825	Jean Bovet	male	Mental Disorders, Psychosomatic Diseases
+P671512	Joy Ada Onyesoh	female	Political science
+P10763	Roland W. Kunz	male	Organic Chemistry
+P549336	Nino Popkhadze	female	Other disciplines of Earth Sciences
+P594344	Marc Ansari	male	Paediatrics
+P105986	Bernard Lathuilière	male	Palaeontology
+P117469	Koorosh Massoudi	male	Psychology
+P138183	Olaf Schenk	male	Mathematics
+P86733	Vladimir Alexandrovich Bokov	male	Social geography and ecology
+P25483	Roland Martin	male	Immunology, Immunopathology
+P10376	Michel Hô Nam - Trân	male	Clinical Pharmacology
+P606293	Pablo Marcelo Rivera Fuentes	male	Organic Chemistry
+P118282	Christian Heinis	male	Organic Chemistry
+P121025	Patrick Puhani	male	Economics
+P644645	Richard Amesbury	male	Religious studies, Theology
+P533678	Martin Aust	male	General history (without pre-and early history)
+P117933	Vadim Lebiga	male	Other disciplines of Physics
+P80318	Karl Perron	male	Experimental Microbiology
+P34823	Werner Stumm	male	Physical Chemistry
+P91683	Jean-Paul Schatz	male	Information Technology
+P503527	Thomas Gehrmann	male	Theoretical Physics
+P10058	Klaus Haake	male	Science of management
+P9700	Claudio Gadola	male	Science of management
+P62658	Yolanda Marchev	female	Ethnology
+P135342	Sylvie Ramel	female	Political science
+P633599	Anja Gampe	female	Psychology
+P4663	Agostino Paravicini	male	Swiss history
+P71945	Vitalii A. Pokrovskii	male	Geochemistry
+P9254	Karl Delhees	male	Science of management
+P603935	Aitana Lebrand	female	Infectious Diseases
+P100104	Richard Hahnloser	male	Information Technology
+P108762	Gabriella Pessi Ahrens	female	Experimental Microbiology
+P9094	Giuseppe Chiesi	male	Archaeology
+P21899	Thomas Andrew Szyperski	male	Experimental Microbiology
+P12992	Alfons Weber	male	Public Health and Health Services
+P4978	Volkmar Trommsdorff	male	Geology
+P3777	Werner Schlegel	male	Endocrinology
+P563127	Ivanka Milosevic	female	Condensed Matter Physics
+P41106	Egon Wilhelm	male	German and English languages and literature
+P545695	Justine Collier Close	female	Experimental Microbiology
+P794685	Arthur Marais	male	Other disciplines of Environmental Sciences
+P20278	Pierre Merminod	male	Other disciplines of Engineering Sciences
+P10623	Heinz Kern	male	Botany
+P539190	Giuseppe Foffi	male	Condensed Matter Physics
+P49403	Romain Zufferey	male	Neurophysiology and Brain Research
+P13224	Rolf Zinniker	male	Microelectronics. Optoelectronics
+P784988	Eike Immo Piechowiak	male	Paediatrics
+P120146	Oleksander Luik	male	Neurophysiology and Brain Research
+P607674	Sebastian Robert Ott	male	Neurology, Psychiatry
+P9758	Käthi Geering	female	Cellular Biology, Cytology
+P9988	Richard Guggenheim	male	Physical Chemistry
+P60414	Alexander Dmitriev	male	Other disciplines of Engineering Sciences
+P12770	Toni Torresani	male	Clinical Endocrinology
+P560757	Jürgen Hänggi	male	Neurophysiology and Brain Research
+P9176	Michel Crisinel	male	Civil Engineering
+P11212	Giorgio Menghini	male	Oral Preventive Medicine
+P19726	Stéphane Udry	male	Astronomy, Astrophysics and Space Sciences
+P613820	Bruce Currey	male	Methods of Epidemiology and Preventive Medicine
+P500249	Michaël Papaloïzos	male	Biomedical Engineering
+P13261	Andreas Zürcher	male	Prehistory
+P514172	Grigore Vlad	male	Hydrology, Limnology, Glaciology
+P671006	Anaïck Moisan	male	Pharmacology, Pharmacy
+P12728	Alan Tartakoff	male	Immunology, Immunopathology
+P62800	Jérôme Lacour	male	Organic Chemistry
+P12631	Roland Stocker	male	Experimental Microbiology
+P596071	Alexandra-Maria Klein	female	Ecology
+P507188	Wolfgang Brückle	male	Arts
+P9073	Francis Chaperon	male	Geophysics
+P96810	Ara Sedrakyan	male	Physics
+P116887	Thomas Keller	male	Civil Engineering
+P118149	Andrey Arkhipov	male	Molecular Biology
+P616940	Antonio Sanchez Jimenez	male	Romance languages and literature
+P23182	Jon Mathieu	male	Swiss history
+P528256	Jacques-André Schneider	male	Legal sciences
+P91948	Matti Jantunen	male	Methods of Epidemiology and Preventive Medicine
+P69710	Luciano Rossi	male	Romance languages and literature
+P130938	Bettina Vincenz	female	General history (without pre-and early history)
+P10306	Jean-Daniel Horisberger	male	Other disciplines of Engineering Sciences
+P6430	Gustave E. Marchand	male	Other disciplines of Engineering Sciences
+P17646	Volker Prasuhn	male	Agricultural Engineering
+P738142	Soon-Jae Lee	male	Ecology
+P512746	Heinz Stockinger	male	Information Technology
+P97453	Philippe Büchler	male	Interdisciplinary
+P10544	Hans-Peter Käsermann	male	Pharmacology, Pharmacy
+P117840	Zikiriya Zhandarbek	male	Humanities and Social Sciences
+P592355	Ilja Dorsner	male	Particle Physics
+P542100	Arnaud Scherberich	male	Biomedical Engineering
+P624099	Peter C. Limb	male	General history (without pre-and early history)
+P12350	Walter Schüepp	male	Environmental Toxicology
+P41050	Denis Müller	male	Religious studies, Theology
+P8355	Bert Andreas	male	General history (without pre-and early history)
+P19648	Daniel Schaerer	male	Astronomy, Astrophysics and Space Sciences
+P49728	Eduard Kissling	male	Geology
+P537975	Thierry Vincent	male	Neurology, Psychiatry
+P500325	Vahid Sandoghdar	male	Material Sciences
+P507675	Mike Martin	male	Psychology
+P72068	Maio Su Chen	female	Neurophysiology and Brain Research
+P574095	Robert Geoff Richards	male	Physiology : other topics
+P546326	Maurus Reinkowski	male	Other languages and literature
+P8227	Georges van Bogaert	male	Civil Engineering
+P12713	Stanislaw-Piotr Szlek	male	German and English languages and literature
+P55804	Bettina Wolf	female	Fluid Dynamics
+P23456	Juan Jimeno	male	Experimental Microbiology
+P75850	David Delpy	male	Biophysics
+P9896	Jean-Bernard Gouyon	male	Paediatrics
+P12142	Karl Schefold	male	Archaeology
+P26025	Urs Kohlbrenner	male	Economics
+P555945	Jean-Claude Waquet	male	General history (without pre-and early history)
+P515308	Angélique Ducray	female	Surgery
+P9250	Armand Delachaux	male	Medico-Social Problems of the Elderly
+P19213	Urs Jenal	male	Biophysics
+P11620	Claude Penel	male	Biochemistry
+P117552	Mary Kovacheva	female	Environmental Research
+P547727	Isabelle Milbert	female	Political science
+P49823	Christophe Bula	male	Medico-Social Problems of the Elderly
+P509437	Mihaela Zavolan	female	Molecular Biology
+P126419	Isabelle Peytremann Bridevaux	female	Public Health and Health Services
+P19750	Peter Robmann	male	Particle Physics
+P601800	Rainer Hirsch-Luipold	male	Ancient history and Classical studies
+P1744	Georges Redard	male	Romance languages and literature
+P10446	Philippe Jaeger	male	Clinical Pathophysiology
+P12116	Andreas Schaffner	male	Molecular Biology
+P593899	Gianluca Demartini	male	Interdisciplinary
+P22312	Mario Sartori	male	Geology
+P120682	Catherine Pluess-Suard	female	Infectious Diseases
+P645308	Bairava R. Ganesh	male	Material Sciences
+P569719	Sarah Longnus	female	Cellular Biology, Cytology
+P24136	Urs Emanuel Albrecht	male	Biochemistry
+P126163	Jürg Manser	male	Archaeology
+P514886	Thierry Ursenbacher	male	Fluid Dynamics
+P122411	Marcel Arnold	male	Clinical Cardiovascular Research
+P26478	Marco Hüttenmoser	male	Sociology
+P595496	Tobias Schlicht	male	Philosophy
+P706775	Gertrudis Penton Fernandez	female	Agricultural and Forestry Sciences
+P522295	Angela Ensslin	female	Occupational Medicine, Ergonomy
+P12290	Martin Schuler	male	Humanities and Social Sciences
+P117807	Yuri Eremin	male	Theoretical Physics
+P59870	Daniela Rubatto	female	Geochemistry
+P584617	Georg Fantner	male	Material Sciences
+P95723	Alexandre Alexakis	male	Organic Chemistry
+P706773	Jesus Suarez Hernandez	male	Agricultural and Forestry Sciences
+P3393	Fritz Hulliger	male	Condensed Matter Physics
+P521942	Alexander Pirogov	male	Condensed Matter Physics
+P9538	Reto Luzius Fetz	male	Education and learning sciences, subject-specific education
+P30431	Walter Schenkel	male	Social geography and ecology
+P551820	Joachim Blatter	male	Political science
+P11454	Elisabeth Neu	female	Education and learning sciences, subject-specific education
+P565371	Frank Ellinger	male	Microelectronics. Optoelectronics
+P75095	Farhad Rachidi	male	Cellular Biology, Cytology
+P52290	Bruno Humbel	male	Medical Microbiology
+P61022	Irena Peytcheva	female	Geochemistry
+P86711	Alexander Noskov	male	Physical Chemistry
+P11913	Howard Riezman	male	Cellular Biology, Cytology
+P565717	Anne Wilson	female	Immunology, Immunopathology
+P110193	Marc Kenis	male	Ecology
+P12174	Anne-Marie Schindler	female	Clinical Pathophysiology
+P74990	Daniel Ingold	male	Information Technology
+P110478	Nicola Patocchi	male	Agricultural and Forestry Sciences
+P506218	Daniel Aeberli	male	Clinical Immunology and Immunopathology
+P682329	Carsten Nathani	male	Human Ecology
+P75463	Lydia Bonanomi	female	Social geography and ecology
+P128213	Franz Eberhard	male	Architecture and Social urban science
+P117943	Tatyana Pystina	female	Ecology
+P14769	Giuseppe Pantaleo	male	Clinical Immunology and Immunopathology
+P78855	Markus Tolnay	male	Experimental Cancer Research
+P580111	Diego Rodríguez-Pinzón	male	Legal sciences
+P8680	Ernst Billeter	male	German and English languages and literature
+P36478	Paul-André Despland	male	Mental Disorders, Psychosomatic Diseases
+P625898	Frédérique Giuliani	female	Education and learning sciences, subject-specific education
+P40977	Arnold Marti	male	Legal sciences
+P45784	Didier Rognan	male	Biophysics
+P663390	Ryuji Shioya	male	Information Technology
+P16623	Alain Hertz	male	Mathematics
+P654101	Dieter Süss	male	Condensed Matter Physics
+P528344	André Moser	male	Legal sciences
+P49934	Klaus Büchel	male	Economics
+P528533	Angelika Güsewell	female	Music, Theatre
+P8631	Gérard Berset	male	Geophysics
+P4939	Jürgen Mlynek	male	Other disciplines of Physics
+P62809	Jürg Hodler	male	Diseases of Bones and Joints
+P55046	Fakher Assaad	male	Condensed Matter Physics
+P537124	Bernadette Oehen	female	Botany
+P26203	Jean-Pierre Jacob	male	Political science
+P9974	Hans Grütter	male	Prehistory
+P116856	Mario Pozzi	male	Romance languages and literature
+P594718	Adalgisa Caccone	female	Genetics
+P57694	Stephan te Heesen	male	Cellular Biology, Cytology
+P11764	Bernhard Prijs	male	Inorganic Chemistry
+P554618	Jan Foniok	male	Mathematics
+P137977	Till Voss	male	Clinical Cancer Research
+P601877	Anke Strüver	female	Social geography and ecology
+P30992	Erwin Hack	male	Agricultural Engineering
+P42501	Mikhail Eremin	male	Condensed Matter Physics
+P49655	Max Döbeli	male	Condensed Matter Physics
+P13549	Ludwig N. Braun	male	Hydrology, Limnology, Glaciology
+P24317	Pierre-Olivier Droz	male	Medical Statistics
+P518292	Janos Vörös	male	Embryology, Developmental Biology
+P46127	George Zellweger	male	Cellular Biology, Cytology
+P72637	Axel Murk	male	Other disciplines of Physics
+P11546	Alain Orcel	male	Humanities and Social Sciences
+P585502	Elisabetta Rapiti	female	Cancer
+P591938	Regina Kunz	female	Occupational Medicine, Ergonomy
+P54254	Patrick Wäger	male	Other disciplines of Engineering Sciences
+P644034	Klaus Dingwerth	male	Political science
+P641964	Stefan Weyer	male	Other disciplines of Environmental Sciences
+P700407	Gary McPherson	male	Psychology
+P95427	Ernest Prodolliet	male	Theatre and Cinema
+P500139	Christian Peter	male	Political science
+P40841	Philippe Kaenel	male	Romance languages and literature
+P127672	Sen Arevshatyan	male	Philosophy
+P645959	Sophie Swaton	female	Science of management
+P18554	Siegfried Derler	male	Material Sciences
+P633188	Peter Steiger	male	Sociology
+P61265	Anne van Otterlo	female	Theoretical Physics
+P603431	Ralf J. Jox	male	Philosophy
+P12059	Peter Saladin	male	Legal sciences
+P542035	Marina Richter	female	Sociology
+P519083	Nicole Borel	female	Veterinary Medicine
+P709991	Konrad Tiefenbacher	male	Physical Chemistry
+P32732	Pierre Ruterana	male	Physics
+P135469	Markus Weber	male	Neurophysiology and Brain Research
+P741539	Frédéric Brochard	male	Plasma Physics
+P22294	Marc Troyanov	male	Mathematics
+P561524	Maka Danelia	female	Rehabilitation
+P32263	Peter Heusser	male	Experimental Cancer Research
+P602462	Jay Pratt	male	Psychology
+P624160	Kai-Florian Richter	male	Information Technology
+P86831	Martin Billeter	male	Biophysics
+P7489	Thomas Perneger	male	Surgery
+P615315	Lesya Shchutska	female	Particle Physics
+P46296	Pierre-François Brevet	male	Physical Chemistry
+P585398	Christoph Schaer	male	Climatology. Atmospherical Chemistry, Aeronomy
+P706774	Mayra Guadalupe Rodriguez Hernandez	female	Agricultural and Forestry Sciences
+P23234	Martin Hergersberg	male	Genetics
+P125776	Thomas Dieterle	male	Cardiovascular Research
+P603684	Benoît Frydman	male	Legal sciences
+P6379	Jacques Gasser	male	Sociology
+P33127	Richard Müller	male	Nuclear Physics
+P12823	Ivars Udris	male	Humanities and Social Sciences
+P702827	Sebastian Wibbeling	male	Other disciplines of Environmental Sciences
+P117682	Pavel Georgiev	male	Molecular Biology
+P17953	Oskar Keller	male	Hydrology, Limnology, Glaciology
+P643286	Elvira Wakelnig	female	Philosophy
+P8754	Michel Bogdanski	male	Particle Physics
+P524210	Beat Fischer	male	Cellular Biology, Cytology
+P96769	Christophe Gironde	male	Ethnology
+P662186	Mariane Krause	female	Psychology
+P31290	Florence Weiss	female	Ethnology
+P528126	Laurent Stalder	male	Architecture and Social urban science
+P91698	Thomas Studer	male	Information Technology
+P510848	Kurt Schmidheiny	male	Economics
+P604999	Tobias Schulz	male	Political science
+P595290	Dominique Vinck	male	Information Technology
+P59337	Stefan Hulfeld	male	Theatre and Cinema
+P120609	Guy Gorochov	male	Clinical Immunology and Immunopathology
+P4667	Rolf Fenkart	male	Astronomy, Astrophysics and Space Sciences
+P127726	Ekaterina Batchvarova	female	Environmental Sciences
+P5869	Jörg Paul Müller	male	Legal sciences
+P100935	Stefan Tschanz	male	Structural Research
+P524400	Joan-Carles Suris	male	Methods of Epidemiology and Preventive Medicine
+P9622	Karl Frei	male	Experimental Cancer Research
+P588640	Thierry Currat	male	Internal Medicine
+P785514	Dinh Tran Thi	female	Social geography and ecology
+P11819	Divic Rapin	male	Particle Physics
+P117940	Svetlana Chabanenko	female	Ecology
+P635073	Dumitru Slonovschi	male	Science of management
+P563135	Valery Zhdanov	male	Theoretical Physics
+P536783	Michel Milinkovitch	male	Molecular Biology
+P13100	Otto Wildi	male	Climatology. Atmospherical Chemistry, Aeronomy
+P91660	Elke Walter	female	Immunology, Immunopathology
+P509024	Emmanuel Gallucci	male	Material Sciences
+P54651	Gabriel Sottas	male	Fluid Dynamics
+P20320	Rudolf Brändle	male	Ecclesiastical history
+P522430	Snezana Drndarevic	female	Particle Physics
+P10374	Cong Khanh Huynh	male	Pharmacology, Pharmacy
+P504870	Yves Dominique Harder	male	Surgery
+P527930	Kathrin Fenner	female	Other disciplines of Environmental Sciences
+P66818	Alain Ruegg	male	Other disciplines of Engineering Sciences
+P522047	Ravshan Sabirov	male	Pharmacology, Pharmacy
+P11687	Marcel Piérart	male	Ancient history and Classical studies
+P72206	Peter Ott	male	Medical Microbiology
+P11393	Emil Müller	male	Humanities and Social Sciences
+P672255	Dries Knapen	male	Embryology, Developmental Biology
+P517101	Jean-Paul Janssens	male	Internal Medicine
+P117439	Martin Albrecht	male	Inorganic Chemistry
+P503413	Wolfgang Belzig	male	Theoretical Physics
+P85424	Benno M. Nigg	male	Congenital Disorders
+P621119	Claudia Bank	female	Ecology
+P25326	Alexander Schwarz	male	German and English languages and literature
+P582392	Sergei Kalinin	male	Material Sciences
+P503616	Thomas Niklaus Sieber	male	Agricultural and Forestry Sciences
+P61101	Urs Stäheli	male	Communication sciences
+P542437	Lucia Floris	female	Health
+P19788	Andreas Hefti	male	Economics
+P653959	Christophe Roussel	male	Condensed Matter Physics
+P545199	Thomas Gyr	male	Clinical Immunology and Immunopathology
+P9632	Bruno S. Frey	male	Legal sciences
+P3597	Jean-Pierre Mach	male	Experimental Cancer Research
+P57868	Hervé Dedieu	male	Electrical Engineering
+P16330	Chantal Jorand Sartoretti	female	Physical Chemistry
+P556371	Esther Berner	female	Education and learning sciences, subject-specific education
+P12925	Jean-Louis Voruz	male	Prehistory
+P118079	Emilian Rosu	male	Geochemistry
+P128059	Shukhrat Ehgamberdiev	male	Astronomy, Astrophysics and Space Sciences
+P671199	Véronique Eparvier	female	Biochemistry
+P91962	Joseph-André Ghika	male	Neurology, Psychiatry
+P128863	Walter Schaeren	male	Medical Microbiology
+P85894	Maurizio Perugi	male	Ecclesiastical history
+P642184	Jan Dirk Wegner	male	Political science
+P718878	Stefanie Kurt	female	Political science
+P36330	Hans Schnyder	male	Musicology
+P570939	Franjo Weissing	male	Embryology, Developmental Biology
+P565240	Jan Beutel	male	Hydrology, Limnology, Glaciology
+P54245	Cissé Abder-Rahman	male	Economics
+P13193	Margareta Neuburger-Zehnder	female	Inorganic Chemistry
+P99938	Martin Bernhardt	male	Social geography and ecology
+P602408	Gertraud Stadler	female	Psychology
+P3534	Christophe Boesch	male	Nutritional Research, Vitaminology
+P91428	Johann Obermaier	male	Information Technology
+P510452	Robert Riener	male	Information Technology
+P515032	Lindsay Ann Turnbull	female	Environmental Research
+P568673	Philippe Block	male	Architecture and Social urban science
+P500553	Gino Isidori	male	Particle Physics
+P5557	Martin Straumann	male	Education and learning sciences, subject-specific education
+P112409	Ravindranathan Thampi	male	Material Sciences
+P3153	Franzpeter Emmenegger	male	Inorganic Chemistry
+P530345	Dirk Schübeler	male	Embryology, Developmental Biology
+P673893	Aron S Edlin	male	Economics
+P90604	Peter Nagel	male	Ecology
+P27715	Jean-Luc Wolfender	male	Botany
+P592632	Baibarac Mihaela	female	Physical Chemistry
+P69850	Emmanuel Fragnière	male	Economics
+P78064	Elisabeth Bronfen	female	General history (without pre-and early history)
+P36757	Marcel Mayor	male	Organic Chemistry
+P26166	Rodolphe Schlaepfer	male	Agricultural and Forestry Sciences
+P74664	Hans-Peter Bachmann	male	Experimental Microbiology
+P13020	Ernesto Weidmann	male	Surgery
+P117631	Ion Bivol	male	Education and learning sciences, subject-specific education
+P600355	Thomas Nelis	male	Material Sciences
+P592573	Jelena Milovanovic	female	Climatology. Atmospherical Chemistry, Aeronomy
+P107423	Manuel Oriol	male	Information Technology
+P54704	François Joliat	male	Education and learning sciences, subject-specific education
+P131889	Olaf Blanke	male	Psychology
+P112383	Christian W. A. Pfirrmann	male	Diseases of Bones and Joints
+P1812	Ernst Gehri	male	Civil Engineering
+P46262	Inès Kramers-de Quervain	female	Biomedical Engineering
+P135186	Virendra Kumar Parashar	male	Other disciplines of Engineering Sciences
+P540796	Katia Lehraus	female	Education and learning sciences, subject-specific education
+P506873	Jakub Szlachetko	male	Other disciplines of Physics
+P663515	Anna Grünebohm	female	Condensed Matter Physics
+P11611	Raffaele Peduzzi	male	Hydrology, Limnology, Glaciology
+P126177	Patrick Harries	male	General history (without pre-and early history)
+P41168	Bara Ricou	female	Internal Medicine
+P3529	Kurt Bienz	male	Immunology, Immunopathology
+P12596	Erich-A. Stein	male	Biochemistry
+P654988	Jack Williams	male	Philosophy
+P33171	Alain Jornod	male	Geophysics
+P29808	Emmanuel Sangra	male	Political science
+P43891	Hans-Dietmar Koeppel	male	Sociology
+P9618	Armin Frei	male	Mathematics
+P514077	Irina Cernisencu	female	Hydrology, Limnology, Glaciology
+P41026	Martin Funk	male	Hydrology, Limnology, Glaciology
+P503381	Victor Valderrabano	male	Surgery
+P36313	Dominique Aubert	male	Education and learning sciences, subject-specific education
+P575014	Stetsyuk Petro	male	Economics
+P661555	Grégory Verdeil	male	Cellular Biology, Cytology
+P682860	Gareth Barnes	male	Neurophysiology and Brain Research
+P10099	Michael Hall	male	Molecular Biology
+P786062	Duong Tran Anh	male	Pedology
+P95741	Burkhard Göke	male	Cellular Biology, Cytology
+P25966	Pierre-André Jaccard	male	Economics
+P13813	Stephan Egli	male	Particle Physics
+P9304	Paul Dinichert	male	Condensed Matter Physics
+P585279	Krzysztof Skuza	male	Health
+P4837	Jacques Ligou	male	Other disciplines of Physics
+P660761	Lars Kaleschke	male	Oceanography
+P58978	Joachim Kuechenhoff	male	Neurology, Psychiatry
+P674373	Raffaella Buonsanti	female	Chemical Engineering
+P788785	Erwin Rauch	male	Civil Engineering
+P106186	Luc Van Gool	male	Information Technology
+P500526	Sylvie Schuster	female	Gynaecology
+P3047	Jean-Claude Bünzli	male	Inorganic Chemistry
+P511369	Patrick Ruch	male	Medical Statistics
+P712739	Stefan Feuerriegel	male	Science of management
+P72152	James G. Brasseur	male	Internal Medicine
+P65982	Yong-Ming Yuan	male	Botany
+P115669	Ellen Stubbe	female	Education and learning sciences, subject-specific education
+P533909	Ole W. Fischer	male	Architecture and Social urban science
+P71717	Werner Lange	male	Information Technology
+P80080	Victor Storozhuk	male	Neurophysiology and Brain Research
+P10212	Jeanne Hersch	female	Philosophy
+P12639	Emil Stolic	male	Structural Research
+P112502	Bertrand Delouis	male	Geophysics
+P511353	Cornelia Franziska Hagmann	female	Paediatrics
+P75804	Michaël Stigler	male	Mental Disorders, Psychosomatic Diseases
+P90762	Andreas Wahl	male	Clinical Cardiovascular Research
+P8664	Jürg Biber	male	Physiology : other topics
+P21012	Udo Döbbeling	male	Experimental Cancer Research
+P8347	Giovanni Amoroso	male	Material Sciences
+P507939	Johannes Vogel	male	Clinical Cardiovascular Research
+P27344	Alain Clémence	male	Psychology
+P62779	Philip Hotz	male	Dermatology
+P502816	Jürg Schmidli	male	Neurology, Psychiatry
+P115411	Derek Vance	male	Geochemistry
+P683460	Rudolf Glückert	male	Neurophysiology and Brain Research
+P547537	Jeremy Samuel Arey	male	Hydrology, Limnology, Glaciology
+P16945	Aurelio Bay	male	Particle Physics
+P552770	Xinbin Feng	male	Other disciplines of Environmental Sciences
+P555107	Philippe Bonhôte	male	Mechanical Engineering
+P85194	Bruno Moulard	male	Neurophysiology and Brain Research
+P3776	Ueli Schibler	male	Molecular Biology
+P27356	Amedeo Caflisch	male	Biochemistry
+P569271	Devyani Dangoria	female	Methods of Epidemiology and Preventive Medicine
+P609185	Benoît Turquety	male	Theatre and Cinema
+P46815	Jakob Schwander	male	Climatology. Atmospherical Chemistry, Aeronomy
+P500136	Romy Günthart	female	German and English languages and literature
+P12991	Jean-Pierre Wauters	male	Surgery
+P12661	Peter Streit	male	Neurophysiology and Brain Research
+P130821	Joseph Goy	male	General history (without pre-and early history)
+P563112	Zsófia Bánfalvi	female	Botany
+P635179	Ekaterine Berishvili	female	Endocrinology
+P29541	Corinne Wacker	female	Ecology
+P126679	Zhulieta Hristova Arnaudova	female	Agricultural Engineering
+P9370	Robert Dudler	male	Embryology, Developmental Biology
+P699679	Leonardo Weller	male	General history (without pre-and early history)
+P660180	Gabriela Hug	female	Electrical Engineering
+P544773	Nicola Marzari	male	Material Sciences
+P91885	Markus Wolfensberger	male	Otorhinolaryngology
+P576095	Joseph Schwartz	male	Civil Engineering
+P4734	Thomas Liebling	male	Mathematics
+P568911	Robert Hans Andres	male	Cellular Biology, Cytology
+P97664	Stephan Christoph Ulrich Marsch	male	Psychology
+P546364	Sebastian Josef Maerkl	male	Molecular Biology
+P26186	Josef Winiger	male	Prehistory
+P663510	Bernhard Peters	male	Other disciplines of Engineering Sciences
+P26950	Andreas Klose	male	Science of management
+P57570	Andreas Kaplony	male	Other languages and literature
+P62986	Regina Hofmann-Lehmann	female	Cardiovascular Research
+P9607	Pierre Fraenkel	male	Ecclesiastical history
+P591187	Paul Guichard	male	Molecular Biology
+P9697	André Gabus	male	Economics
+P560664	Katharina Maniura	female	Other disciplines of Engineering Sciences
+P32930	Walter Bisang	male	Other languages and literature
+P126627	Ottar Johnsen	male	Information Technology
+P2389	Georg Benz	male	Embryology, Developmental Biology
+P4902	Arnold Benz	male	Astronomy, Astrophysics and Space Sciences
+P107272	Barbara Lüthi	female	General history (without pre-and early history)
+P657853	Dirk Vandermeulen	male	Information Technology
+P4907	Urs Wild	male	Physical Chemistry
+P12500	René Spiegel	male	Geriatrics
+P78904	Riccardo Pfister	male	Paediatrics
+P96812	Stefan Kunz	male	Chemical Engineering
+P20511	Konrad Grob	male	Agricultural and Forestry Sciences
+P8211	Anik de Ribaupierre	female	Sociology
+P11320	Françoise Morard	female	Religious studies, Theology
+P11965	Moshe Rosenthal	male	Clinical Immunology and Immunopathology
+P95739	Souheil Ben-Yacoub	male	Information Technology
+P72197	Michel Bader	male	Economics
+P568307	Amir Khan	male	Geophysics
+P10694	Dieter Koepplin	male	Visual arts and Art history
+P587061	Cecilia Poletto	female	Romance languages and literature
+P72890	Bernhard Bettler	male	Cellular Biology, Cytology
+P9938	Adrian Griffiths	male	Public Health and Health Services
+P12824	Kurt Uehlinger	male	Surgery
+P81275	Renato Pajarola	male	Interdisciplinary
+P507765	Yacine Aggoun	male	Paediatrics
+P514265	Bernhard Truffer	male	Social geography and ecology
+P796884	Zhengwei Mao	male	Biomedical Engineering
+P132235	Ruth Reusser	female	Legal sciences
+P604258	Uberto Motta	male	Romance languages and literature
+P3789	Bruno Speck	male	Clinical Immunology and Immunopathology
+P537692	Mario Botsch	male	Information Technology
+P503603	Alexandre Reymond	male	Genetics
+P89958	Orion Gliozheni	male	Clinical Medicine
+P549432	Christian Schori	male	Other disciplines of Physics
+P658214	David Tarkhnishvili	male	Social geography and ecology
+P130669	Marc Bühlmann	male	Political science
+P1757	Walter Rüegg	male	Education and learning sciences, subject-specific education
+P33189	Neil Philip J. Price	male	Molecular Biology
+P65261	Christian Van Delden	male	Surgery
+P94251	Eric Pierre Tardif	male	Neurophysiology and Brain Research
+P679766	Jasminka Popovic	female	Condensed Matter Physics
+P600212	Candinas von Albertini Daniel	male	Surgery
+P518161	Nicolas Von der Weid	male	Psychology
+P590688	Andrian Delinschi	male	Hydrology, Limnology, Glaciology
+P538554	Olivier Massin	male	Philosophy
+P71946	John R. Ridley	male	Geochemistry
+P584161	Daniel Hausmann-Thürig	male	Psychology
+P85850	Reto Steiner	male	Political science
+P550861	Alexandra Kaempfer-Homsy	female	Cellular Biology, Cytology
+P598290	Julian Reidy	male	German and English languages and literature
+P49496	Danilo Pescia	male	Condensed Matter Physics
+P644129	Alberto Caimo	male	Mathematics
+P73648	Paul Antony Jarvis	male	Other disciplines of Earth Sciences
+P576361	M. Laura Gemelli	female	Other languages and literature
+P689682	Sylvie Coppé	female	Education and learning sciences, subject-specific education
+P26701	Serge Rod	male	Condensed Matter Physics
+P522014	Gordana Toseva	female	Economics
+P36517	Alfred Senn	male	Structural Research
+P7631	Bernard Levrat	male	Information Technology
+P500142	Elizaveta Fasler-Kan	female	Experimental Cancer Research
+P95766	Tobias Kellenberger	male	Hydrology, Limnology, Glaciology
+P91607	Adel Bilal	male	Theoretical Physics
+P555057	Clement Fredembach	male	Information Technology
+P10356	Friedrich Hunkeler	male	Material Sciences
+P66624	Urs Jakob Sennhauser	male	Technical Physics
+P521282	Oliver Diggelmann	male	Philosophy
+P514046	Gheorghe Mustata	male	Hydrology, Limnology, Glaciology
+P4944	Albert Gyr	male	Fluid Dynamics
+P10352	Pierre Huguenin	male	Theoretical Physics
+P115431	Martin Steinrück	male	Ancient history and Classical studies
+P741445	Marion Sauter	female	Ethnology
+P9126	Paul Collart	male	Ancient history and Classical studies
+P521894	Irina Senik	female	Climatology. Atmospherical Chemistry, Aeronomy
+P32909	Berndt Müller	male	Molecular Biology
+P627465	Youssef El Chazli	male	Political science
+P127638	Valeri Silogava	male	Archaeology
+P528372	Md. Khaja Nazzeeruddin	male	Material Sciences
+P13158	Marinette Wyss	female	Clinical Cancer Research
+P519307	Kongsap Akkhavong	male	Tropical Medicine
+P575053	Christoph Müller	male	Inorganic Chemistry
+P84787	Hans Klein	male	Religious studies, Theology
+P109506	René Rickenmann	male	Education and learning sciences, subject-specific education
+P91188	Markus Glatzel	male	Neurology, Psychiatry
+P63332	Raimund Dutzler	male	Physiology : other topics
+P44880	Erika Werlen	female	Education and learning sciences, subject-specific education
+P553232	Matthias Wymann	male	Physiology : other topics
+P33332	Angelika Bischof Delaloye	female	Clinical Cardiovascular Research
+P10476	Maurice Jeannet	male	Education and learning sciences, subject-specific education
+P583676	Manfred Claassen	male	Molecular Biology
+P524101	Barbara Simovic	female	Condensed Matter Physics
+P667790	Yulya Klimenko	female	Architecture and Social urban science
+P66687	Charles E. Riva	male	Microelectronics. Optoelectronics
+P65636	Benno Schnyder	male	Immunology, Immunopathology
+P663563	Ane Nødtvedt	female	Veterinary Medicine
+P500638	Thomas Schärer	male	Arts
+P17830	Xavier Perret	male	Molecular Biology
+P12151	Pierre Schelling	male	Clinical Cardiovascular Research
+P64666	Manuel Grez	male	Paediatrics
+P25123	Jean Robert	male	Mental Disorders, Psychosomatic Diseases
+P49710	Josef Dommen	male	Climatology. Atmospherical Chemistry, Aeronomy
+P127346	Peter Rimensberger	male	Pathophysiology
+P646005	Matthias Stürmer	male	Political science
+P116918	Daniel Jositsch	male	Legal sciences
+P121549	Philippe Passeraub	male	Other disciplines of Engineering Sciences
+P96024	Rolf Holderegger	male	Botany
+P67431	Adrien Tschumy	male	General history (without pre-and early history)
+P681823	Marianna Kruithof-de Julio	female	Pathophysiology
+P8924	Jürg B. Bucher	male	Agricultural and Forestry Sciences
+P9347	Jean Nicolas Druey	male	Legal sciences
+P60695	Alicia Casalis	female	Architecture and Social urban science
+P26132	Werner Vogler	male	Swiss history
+P37747	Martine Bernstein	female	Cardiovascular Diseases
+P10827	Eric Lambert	male	Theoretical Physics
+P4936	Hans Richner	male	Climatology. Atmospherical Chemistry, Aeronomy
+P10199	Roland Henzi	male	Information Technology
+P74209	André Fedier	male	Experimental Cancer Research
+P625558	M. E. Chrissie Rey	female	Agricultural and Forestry Sciences
+P9776	Walter Gemsch	male	Archaeology
+P31162	Siegbert Melzer	male	Embryology, Developmental Biology
+P126661	Roman Inglin	male	Surgery
+P683232	Benoît Fresse	male	Mathematics
+P515632	Christoph Borner	male	Cellular Biology, Cytology
+P113186	Laurent Kaiser	male	Clinical Immunology and Immunopathology
+P117113	Ségolène Adam	female	Political science
+P9224	Pierre De Grandi	male	Methods of Epidemiology and Preventive Medicine
+P120294	Ion Giurma	male	Other disciplines of Engineering Sciences
+P54286	Erick Roth	male	Political science
+P504847	Stephan von Gunten	male	Clinical Immunology and Immunopathology
+P60457	Cordula Haas	female	Molecular Biology
+P117580	Armen Melikyan	male	Condensed Matter Physics
+P762027	Ryan Boyd	male	Psychology
+P13229	Heinrich Zoller	male	Climatology. Atmospherical Chemistry, Aeronomy
+P663381	Yoonkey Nam	male	Other disciplines of Physics
+P10353	Jürg Hulliger	male	Physical Chemistry
+P640560	Claudia Felser	female	Condensed Matter Physics
+P70659	Joseph Mbuvi	male	Environmental Sciences
+P11348	Giorgio Mossi	male	Education and learning sciences, subject-specific education
+P515230	Ruedi Baur	male	Arts
+P509351	Marc Bühler	male	Gynaecology
+P31201	Paul Ready	male	Zoology
+P2900	Hans-Ch. Siegmann	male	Condensed Matter Physics
+P85845	Dorothee Elisabeth Rippmann Tauber	female	General history (without pre-and early history)
+P18254	Ernesto Bonomi	male	Fluid Dynamics
+P3318	Wolfgang Böker	male	Neurology, Psychiatry
+P696999	Michael Woodford	male	Economics
+P608895	David Hoogewijs	male	Cellular Biology, Cytology
+P609420	Olivier Ertz	male	Information Technology
+P645343	Silke Schmid	female	Education and learning sciences, subject-specific education
+P13115	Jeremy Winter	male	Paediatrics
+P664229	Christoph Zellweger	male	Climatology. Atmospherical Chemistry, Aeronomy
+P63043	Roger-Luc Mounoud	male	Social Paediatrics
+P118434	René Jaccard	male	Infectious Diseases
+P95026	Thomas Hengartner	male	German and English languages and literature
+P85902	Gregor Ahn	male	Religious studies, Theology
+P9872	Carsten Goehrke	male	General history (without pre-and early history)
+P78664	Vincent Piguet	male	Dermatology
+P663452	Jang-Joo Kim	male	Condensed Matter Physics
+P584778	Julien Debonneville	male	Sociology
+P117152	Gabrielle Kaufmann-Kohler	female	Legal sciences
+P21479	Willy Rotzler	male	Visual arts and Art history
+P11811	John G. Ramsay	male	Geomorphology
+P46187	Amos Bairoch	male	Information Technology
+P545742	Sibylle Künzli	female	Education and learning sciences, subject-specific education
+P6009	Philippe Arrizabalaga	male	Meteorology
+P24747	Peter Bochsler	male	Astronomy, Astrophysics and Space Sciences
+P119995	Sergej Osinsky	male	Molecular Biology
+P11855	Emiel Reith	male	Psychology
+P75515	Ronan Boulic	male	Architecture and Social urban science
+P42357	François Jeanneret	male	Climatology. Atmospherical Chemistry, Aeronomy
+P595101	Rainer Bauböck	male	Political science
+P535771	Sara Lillian Gonzalez Andino	female	Neurophysiology and Brain Research
+P66407	Marc Amstutz	male	Legal sciences
+P538758	Nadine Kaufmann Didisheim	female	Neurology, Psychiatry
+P503553	Peter Vollmöller	male	Fluid Dynamics
+P562646	Ivica Zivkovic	male	Inorganic Chemistry
+P13067	Anthony M. Wheatley	male	Cardiovascular Diseases
+P122635	Michael Mrochen	male	Ophthalmology
+P528286	Filella Montserrat	female	Other disciplines of Environmental Sciences
+P19706	Hans Peter Herzig	male	Material Sciences
+P539267	Nico Sneeuw	male	Hydrology, Limnology, Glaciology
+P23582	Albert Wettstein	male	Psychology
+P590215	Julien Boccard	male	Pharmacology, Pharmacy
+P11627	Stephan M. Perren	male	Surgery
+P62374	Henner Busemann	male	Astronomy, Astrophysics and Space Sciences
+P54305	Hanspeter Liniger	male	Economics
+P664078	Aymeric Hêche	male	Legal sciences
+P133527	Sara van de Geer	female	Mathematics
+P683160	Fred Mawunyo Dzanku	male	Economics
+P71758	Helmut Köchler	male	Information Technology
+P691831	Mirko Vagnoni	male	Visual arts and Art history
+P8831	Stanley E. Bradley	male	Clinical Pharmacology
+P15967	Cécile Pasquier Piller	female	Organic Chemistry
+P535739	Gregor Rainer	male	Psychology
+P571218	Antal Rot	male	Immunology, Immunopathology
+P526243	Jordi Bascompte	male	Molecular Biology
+P571705	Mirjam Steffensky	female	Education and learning sciences, subject-specific education
+P644058	Andrés Etter	male	Environmental Research
+P622512	Björn Reineking	male	Ecology
+P111492	Jürg Wichtermann	male	Legal sciences
+P9492	Doriano Fabbro	male	Clinical Cardiovascular Research
+P120597	Laurent Bartholdi	male	Mathematics
+P12223	Willy A. Schmid	male	Other disciplines of Engineering Sciences
+P12997	Claude Weber	male	Mathematics
+P127734	Pece Ristevski	male	Environmental Sciences
+P559994	Simon Birrer	male	Political science
+P31536	Niklaus Waber	male	Geochemistry
+P12194	Wolf-Dieter Schleuning	male	Biochemistry
+P131570	Johannes Meier	male	Technical Physics
+P100894	Hanspeter Roesli	male	Meteorology
+P62716	Daniela Heimberg	female	Psychology
+P44099	Andreas J. Bircher	male	Respiratory Diseases
+P4020	Philippe Lehmann	male	Public Health and Health Services
+P691977	Johan Lorenzen	male	Physiology : other topics
+P8933	Ulrich Buergi	male	Clinical Endocrinology
+P87496	Hans-Georg von Arburg	male	German and English languages and literature
+P554091	Niklaus Schäfer	male	Experimental Cancer Research
+P90902	Fred Mast	male	Psychology
+P90020	Tomàs Glanc	male	Humanities and Social Sciences
+P22020	Bertrand Merminod	male	Physiology : other topics
+P560684	Liliane Tenenbaum	female	Molecular Biology
+P94076	Peter Ott	male	Fluid Dynamics
+P656910	Vladimir Cvjetkovic	male	Other disciplines of Engineering Sciences
+P10165	Peter Heimgartner	male	Material Sciences
+P655363	Albertino Damasceno	male	Public Health and Health Services
+P585240	Sonja Glauch	female	German and English languages and literature
+P7566	Werner Haug	male	Sociology
+P9570	Elisabeth Fivaz-Depeursinge	female	Psychology
+P40939	Rolf Jeltsch	male	Chemical Engineering
+P532708	Alke Petri-Fink	female	Material Sciences
+P24230	Gaston-Denis Guex	male	Genetics
+P88426	Rolf Schäfer	male	Biophysics
+P632200	Philippe Vonnard	male	Swiss history
+P13071	Hugo Wick	male	Metabolic Disorders
+P78508	Paul Bayili	male	Humanities and Social Sciences
+P635600	Nebojsa Andric	male	Other disciplines of Environmental Sciences
+P621922	François Jacob	male	Romance languages and literature
+P562823	Talgat Kussaiynov	male	Economics
+P7028	Bernhard Truffer	male	Ecclesiastical history
+P12801	Anastasia Tryphon	female	Psychology
+P569720	Katherine Colby Leonard	female	Meteorology
+P16519	Hans-Arno Synal	male	Nuclear Physics
+P585943	Tanja Stadler	female	Internal Medicine
+P4716	Rolf Scheffold	male	Organic Chemistry
+P18784	Peter Güntert	male	Biophysics
+P88890	Olivier Bachmann	male	Geochemistry
+P569107	Simona Alba Grano	female	Political science
+P104269	Thierry Berney	male	Clinical Immunology and Immunopathology
+P54643	Robert Stärk	male	Information Technology
+P20314	Rudolf Künzli	male	Education and learning sciences, subject-specific education
+P528272	Claude Monney	male	Condensed Matter Physics
+P82777	Jean-Pierre Bourquin	male	Cellular Biology, Cytology
+P581294	Basil Sharp	male	Economics
+P12135	Hans Schaub	male	Prehistory
+P519098	Peter Weber	male	Psychology
+P654113	Julia Košinár	female	Education and learning sciences, subject-specific education
+P66757	Marcus Schenkel	male	Civil Engineering
+P18476	Hansueli Etter	male	Immunology, Immunopathology
+P51809	Pierluigi Calanca	male	Climatology. Atmospherical Chemistry, Aeronomy
+P11331	Jean-Jacques Morf	male	Other disciplines of Engineering Sciences
+P2955	Hans-Erich Hintermann	male	Material Sciences
+P87876	Olivier Furrer	male	Science of management
+P1881	Ferenc Follath	male	Cardiovascular Research
+P52213	Monika Hediger Niessen	female	Embryology, Developmental Biology
+P548558	Nina Khanna	female	Inorganic Chemistry
+P576031	Michela Barbot	female	General history (without pre-and early history)
+P112615	Sinsin Brice	male	Ecology
+P740180	Jérome Stirnemann	male	Internal Medicine
+P10547	K.G. Kachler	male	Theatre and Cinema
+P41223	Eric Doelker	male	Experimental Cancer Research
+P25331	Friedrich-Ernst Maly	male	Immunology, Immunopathology
+P1788	Hans Oeschger	male	Other disciplines of Environmental Sciences
+P135735	Simone Ulzega	male	Physical Chemistry
+P118041	Cornel Sieber	male	Biology and Medicine
+P539257	Alexandre Alahi	male	Civil Engineering
+P606123	Stefana Petrescu	female	Immunology, Immunopathology
+P522477	Christian Schwick	male	Environmental Research
+P36421	Bertrand Bouvier	male	Religious studies, Theology
+P607526	Brian Wansink	male	Psychology
+P17783	Thierry Soldati	male	Experimental Microbiology
+P41521	Lan Zuo Gillet	female	Material Sciences
+P67211	Hans Gerber	male	Structural Research
+P522305	Borislav D. Bojanov	male	Mathematics
+P80634	Andreas Hoenger	male	Structural Research
+P11010	Hans Lutz	male	Experimental Microbiology
+P9244	Barbara Dehn	female	Pedology
+P104731	Mileva Josipovic	female	Visual arts and Art history
+P547509	Martin Wallin	male	Science of management
+P5870	Othmar Keel	male	Religious studies, Theology
+P12056	Ralph Sagelsdorff	male	Condensed Matter Physics
+P504284	Andrea Boscoboinik Bourquard	female	Ethnology
+P560118	Francesca Falk	female	General history (without pre-and early history)
+P561070	Irakli Gamkrelidze	male	Geology
+P721398	Daniel Vogler	male	Communication sciences
+P91821	Josef Zweimueller	male	Economics
+P69984	Jürg Schweizer	male	Meteorology
+P600996	William Sawyer	male	Mathematics
+P554361	Philippe Michel	male	Mathematics
+P544656	Markus Weiler	male	Hydrology, Limnology, Glaciology
+P72115	Phaik-Mooi Morgenthaler-Leong	female	Pharmacology, Pharmacy
+P95842	Raphaël Bonvin	male	Methods of Epidemiology and Preventive Medicine
+P33238	Urs Metzger	male	Legal sciences
+P16810	Damian Twerenbold	male	Particle Physics
+P19400	Lukas Rosenthaler	male	Other disciplines of Earth Sciences
+P590368	Rahel Kunz	female	Political science
+P12239	Daniel Schmutz	male	Botany
+P518976	Nathalie Boucard	female	Cellular Biology, Cytology
+P9795	Jürgen Gerhards	male	Pharmacology, Pharmacy
+P113263	Steeve Pepin	male	Botany
+P730225	Daniel Sanchez Taltavull	male	Mathematics
+P11085	Bruno Maranda	male	Physiology : other topics
+P31939	Gerhard Wider	male	Physical Chemistry
+P56221	Henri-Michel Maire	male	Mathematics
+P51224	Christophe Baumberger	male	Medical Microbiology
+P643065	Donald Glowinski	male	Music, Theatre
+P591873	Henrik Walter	male	Neurophysiology and Brain Research
+P624110	Mario Bertossa	male	Agricultural and Forestry Sciences
+P528885	Roman Aebersold	male	Arts
+P10706	Christoph Kopp	male	Civil Engineering
+P690582	Randa Nasser	female	Psychology
+P10772	Niels Kuster	male	Neurophysiology and Brain Research
+P521932	Ruben Pawlovitch Seisyan	male	Microelectronics. Optoelectronics
+P569675	Timm Schroeder	male	Interdisciplinary
+P9430	Hans Ehrengruber	male	Medical Statistics
+P10728	Félix Krauer	male	Clinical Cancer Research
+P726496	Shunsuke Yabunaka	male	Other disciplines of Physics
+P8722	Peter Blickle	male	Swiss history
+P9156	Pierre Cornu	male	Clinical Immunology and Immunopathology
+P127939	Irina A. Ogorodnikouva	female	Science of management
+P127775	Galina Stulina	female	Environmental Sciences
+P649602	Stephen Ryan	male	Science of management
+P2990	Josef Nösberger	male	Ecology
+P10397	Rolf Iberg	male	Geology
+P25196	Hugo Keller	male	Condensed Matter Physics
+P49661	Susanne Kaiser	female	Psychology
+P58074	Beat Stoll	male	Sociology
+P554833	Mohamed Bentires-Alj	male	Immunology, Immunopathology
+P9699	Jean-Claude Gabus	male	Sociology
+P574940	Thomas Hügle	male	Diseases of Bones and Joints
+P652876	Roger Kalla	male	Otorhinolaryngology
+P638838	Martin Meyer	male	Music, Theatre
+P10800	Albert Lévy	male	Sociology
+P609431	Elisabeth Rushing	female	Experimental Cancer Research
+P546033	Ezio Cadoni	male	Civil Engineering
+P606120	Amit Goyal	male	Science of management
+P122772	Franca Strologo	female	Romance languages and literature
+P569650	Thomas Ummenhofer	male	Civil Engineering
+P19855	Martin Arnold	male	Material Sciences
+P568321	Antoine Pommerol	male	Astronomy, Astrophysics and Space Sciences
+P4733	René Herb	male	Geology
+P562042	Alejandro Portes	male	Religious studies, Theology
+P642048	Ute Ariane Ludwig	female	Pathophysiology
+P95959	Michel Sickenberg	male	Experimental Cancer Research
+P82115	Konstantinos Boulouchos	male	Other disciplines of Engineering Sciences
+P584544	Christian Rohr	male	General history (without pre-and early history)
+P10367	André Hurst	male	General history (without pre-and early history)
+P10178	Barbara Helbling	female	German and English languages and literature
+P61339	Leo Meile	male	Experimental Microbiology
+P11957	Hanspeter Rolli	male	Biochemistry
+P629832	Christina Kleiser	female	Theatre and Cinema
+P558760	Beat Ruhstaller	male	Material Sciences
+P9511	Christine Fauth	female	Physiology : other topics
+P510857	Barbara Willi	female	Veterinary Medicine
+P509571	Raphaël Scharfmann	male	Molecular Biology
+P709799	Stefanie Jonas	female	Molecular Biology
+P554874	Daniela Freisler-Mühlemann	female	Education and learning sciences, subject-specific education
+P576183	Isabella Mutschler	female	Psychology
+P53935	Doris Rentsch	female	Molecular Biology
+P625906	Marc-André Rappaz	male	Psychology
+P594105	Tom Wirtz	male	Material Sciences
+P21957	Christoph Hürny	male	Experimental Cancer Research
+P2150	Martin Peter	male	Condensed Matter Physics
+P569537	Alois Woldan	male	Other languages and literature
+P87258	Reto Sorg	male	German and English languages and literature
+P1580	Pietro Balestra	male	Economics
+P8467	Peter Baertschi	male	Chemical Engineering
+P524416	Luc Bron	male	Clinical Immunology and Immunopathology
+P694485	Alejandro Jose' Vila	male	Biochemistry
+P540859	Marie Hennecke	female	Psychology
+P27059	Christian Marazzi	male	Social work
+P9043	Pio Caroni	male	Swiss history
+P565369	Jean Marc Wunderli	male	Material Sciences
+P2136	Maurice Villet	male	Economics
+P503455	Alessandro Flammini	male	Other disciplines of Physics
+P51743	Urs Lang	male	Mathematics
+P118098	Todor Donchev	male	Condensed Matter Physics
+P4894	Gerhard Furrer	male	Climatology. Atmospherical Chemistry, Aeronomy
+P563390	Károly Kocsis	male	Social geography and ecology
+P514783	Aris Xanthos	male	Anthropology, Primatology
+P9680	Jürg Fuhrer	male	Pedology
+P54612	Eliane Marti Schalch	female	Immunology, Immunopathology
+P12023	Ulrich Ruoff	male	Archaeology
+P4159	Angelo Rossi	male	Sociology
+P569355	Michela Tempia-Caliera	female	Paediatrics
+P37213	Célia Blanchet-Delozier	female	Genetics
+P519340	Kevin S. Boomsma	male	Biomedical Engineering
+P9475	Paul Erne	male	Cellular Biology, Cytology
+P591830	Patrick Oehler	male	Social work
+P3499	Kaspar Winterhalter	male	Biochemistry
+P7954	Najib Harabi	male	Economics
+P83597	Stefan Valkanover	male	Psychology
+P100455	Colin Maden	male	Hydrology, Limnology, Glaciology
+P706374	Issa A. Moumoula	male	Applied psychology
+P12434	Hans Sigrist	male	Other disciplines of Engineering Sciences
+P101131	Gerald Kerth	male	Ecology
+P107425	Hans-Ulrich Schiedt	male	Swiss history
+P788521	Eva-Maria Trüdinger	female	Political science
+P635056	Martin K. Patel	male	Science of management
+P34604	Alberto Achermann	male	Political science
+P9196	Roger Daccord	male	Other disciplines of Environmental Sciences
+P17465	Didier Froidevaux	male	Sociology
+P5562	Hans-Ulrich Schlumpf	male	Ethnology
+P3807	Arie J. van Noordwijk	male	Ecology
+P632329	Walter Jetz	male	Ecology
+P515565	Peter Hettich	male	Legal sciences
+P22285	Nicolas Zufferey	male	General history (without pre-and early history)
+P625959	Marcel Nicolaus	male	Oceanography
+P8496	Werner Baltensweiler	male	Zoology
+P12087	Roland Sauter	male	Pathophysiology
+P20306	Ruth Meyer Schweizer	female	Sociology
+P3116	Philippe Schmid	male	Condensed Matter Physics
+P46055	Rebekka Ehret	female	Sociology
+P600497	Tom Fennell	male	Condensed Matter Physics
+P535270	David Huse	male	Theoretical Physics
+P607149	Moritz Gleich	male	Architecture and Social urban science
+P54328	David Daou M'Pé	male	Tropical Medicine
+P701674	Ibrahim Matta	male	Information Technology
+P13217	Karl Gerhard Zimmermann	male	Paediatrics
+P49214	René Müri	male	Neurophysiology and Brain Research
+P135568	Paolo Merlani	male	Surgery
+P560860	Alphonse Crespo	male	Rehabilitation
+P106306	Berchtold Müller	male	Visual arts and Art history
+P507704	Artem Oganov	male	Geophysics
+P635006	Radomir Zikic	male	Condensed Matter Physics
+P27827	Claudia Ricci	female	Zoology
+P91352	Irene Hösli	female	Neurology, Psychiatry
+P62009	Manfred Morari	male	Electrical Engineering
+P22248	Edouard Battegay	male	Physiology : other topics
+P5056	Geoffrey Bodenhausen	male	Condensed Matter Physics
+P607858	Periklis Pantazis	male	Cellular Biology, Cytology
+P19755	Jean-Marc Neuhaus	male	Molecular Biology
+P508220	Hans-Christoph Askani	male	Religious studies, Theology
+P506468	Fabrice Teroni	male	Philosophy
+P511100	Alice Cibois	female	Zoology
+P10389	Heinz Hügli	male	Other disciplines of Engineering Sciences
+P663576	Sylvio May	male	Physical Chemistry
+P564294	Ryan O. Murphy	male	Sociology
+P552602	José Manuel Freddy Delgado Burgoa	male	Social geography and ecology
+P20244	Stephan Rohr	male	Microelectronics. Optoelectronics
+P10632	Peter Keusch	male	Ecology
+P85910	Peter Bossard	male	Ecology
+P28003	Penny Boyes Braem	female	Applied linguistics
+P563111	Ivana Momcilovic	female	Botany
+P1911	Bruno Walser	male	Material Sciences
+P563253	George Japaridze	male	Condensed Matter Physics
+P36307	Andreas Guski	male	German and English languages and literature
+P500317	Jean-François Csomo	male	Information Technology
+P18206	Andreas Stampfli	male	Ecology
+P522193	Siyka Angelova	female	Agricultural and Forestry Sciences
+P503370	Jenny Jermann	female	German and English languages and literature
+P65825	Dominique Genoud	male	Information Technology
+P537939	Mireille Berton	female	Visual arts and Art history
+P509877	Peter J. Edwards	male	Botany
+P135688	Nicolas Salamin	male	Botany
+P511174	Annelies Kreis	female	Education and learning sciences, subject-specific education
+P500507	Jean-Luc Falcone	male	Mineralogy
+P696464	Dmitrij Frishman	male	Experimental Cancer Research
+P23506	Carin Mussmann	female	Psychology
+P11809	Pedro Ramírez	male	Theatre and Cinema
+P12331	Wolfgang Schwitz	male	Microelectronics. Optoelectronics
+P117031	Elena Conti	female	Botany
+P10690	Christoph Koellreuter	male	Economics
+P51281	Edith Wegmüller	female	Education and learning sciences, subject-specific education
+P531791	Frank Ostermann	female	Social geography and ecology
+P27590	Markus Leuenberger	male	Other disciplines of Environmental Sciences
+P4581	Gerhard Jäger	male	Information Technology
+P14884	Romano Regazzi	male	Endocrinology
+P12002	Christian Rubi	male	Sociology
+P40183	Endre Laczko	male	Biochemistry
+P69206	Christophe Moser	male	Biomedical Engineering
+P7692	Christoph Muggli	male	Economics
+P523919	Jérôme Waser	male	Organic Chemistry
+P10401	Charles Iffland	male	Education and learning sciences, subject-specific education
+P63839	Maurice Beghetti	male	Pathophysiology
+P115081	Federica Sallusto	female	Immunology, Immunopathology
+P701582	Guilherme Lichand	male	Economics
+P12963	Marianne Wallach-Faller	female	German and English languages and literature
+P84726	Sándor Kovács	male	Science of management
+P13843	Otto Eugster	male	Astronomy, Astrophysics and Space Sciences
+P75543	Wolfgang Holzgreve	male	Biomedical Engineering
+P41115	Jean-Jacques Goy	male	Immunology, Immunopathology
+P667883	Michael Klippel	male	Civil Engineering
+P555159	Pavel Trtik	male	Civil Engineering
+P33091	Marie-Luce Bochaton-Piallat	female	Cellular Biology, Cytology
+P12952	Robert Waibel	male	Inorganic Chemistry
+P8313	Michael Allan	male	Other disciplines of Physics
+P8978	Albert Böni	male	Biochemistry
+P702109	Nicolaus Andratschke	male	Clinical Cancer Research
+P581501	Stefan Essig	male	Public Health and Health Services
+P126825	Nati Hernando	female	Physiology : other topics
+P510321	Andreas Klipstein	male	Diseases of Bones and Joints
+P13238	Martin Zulauf	male	Physical Chemistry
+P4819	Jean Charollais	male	Palaeontology
+P85445	Jörg Graf	male	Medical Microbiology
+P41462	Philippe Margot	male	Experimental Microbiology
+P617453	Herbert Muyinda	male	Ethnology
+P9440	Joseph Eigenmann	male	Education and learning sciences, subject-specific education
+P9418	Hansruedi Eggenberg	male	Astronomy, Astrophysics and Space Sciences
+P9572	Howard David Flack	male	Condensed Matter Physics
+P645275	Fabien Leprieur	male	Ecology
+P587631	Jacqueline Reber	female	German and English languages and literature
+P68963	Thomas Fehr	male	Clinical Immunology and Immunopathology
+P15931	Serge Poitry	male	Neurophysiology and Brain Research
+P8726	Peter Blome	male	Ancient history and Classical studies
+P655094	Ursula Amstutz	female	Clinical Pharmacology
+P25867	Beat Thöny	male	Biochemistry
+P14861	Hubert Rabemanantsoa	male	Civil Engineering
+P659924	Joan T. Schmit	female	Science of management
+P546242	Daniel Kalbermatten	male	Biomedical Engineering
+P27209	Gabriele Naber	female	Psychology
+P552639	Jacob Malungo	male	Public Health and Health Services
+P507852	Achim Gass	male	Neurology, Psychiatry
+P6973	Roberto Bruzzone	male	Cellular Biology, Cytology
+P584752	Stefan Sperlich	male	Mathematics
+P515235	Carel van Schaik	male	Anthropology, Primatology
+P82311	Jean-Rodolphe Widmer	male	Genetics
+P11141	Piroska Mathé	female	Swiss history
+P60551	Mircea Lazarescu	male	Clinical Medicine
+P50508	Urs Eggenberger	male	Other disciplines of Earth Sciences
+P56415	Marie-Claire Gérard-Zai	female	Ancient history and Classical studies
+P12915	Jean-Pierre Volkmer	male	Public Health and Health Services
+P86453	Jan Szolgay	male	Environmental Sciences
+P58694	Christoph Berger	male	Infectious Diseases
+P578075	Mathias Müller	male	Architecture and Social urban science
+P106403	Carol-Claudius Hasler	male	Biomedical Engineering
+P125306	Alexandre Dayer	male	Neurology, Psychiatry
+P511364	Anton Rey	male	Arts
+P25317	Hans Acha-Orbea	male	Medical Microbiology
+P57864	Gottfried Kolde	male	German and English languages and literature
+P27586	Hans R. Schäfer	male	Sociology
+P533051	Markus Lips	male	Other disciplines of Environmental Sciences
+P500187	Daniel Eberli	male	Biomedical Engineering
+P591420	Alberto Ortona	male	Mechanical Engineering
+P541288	Ana Fernandes	female	Economics
+P20548	George Sandru	male	Experimental Cancer Research
+P117433	Sergei V. Tarakanov	male	Hydrology, Limnology, Glaciology
+P6902	Pierre Bovet	male	Neurology, Psychiatry
+P538041	Raphaël Micheli	male	German and English languages and literature
+P115983	Kaspar Schindler	male	Neurology, Psychiatry
+P576010	Dorit Assaf	female	Information Technology
+P620950	Fernando Santos	male	Hydrology, Limnology, Glaciology
+P703657	Ramasubramanian Chitra	female	Interdisciplinary
+P3106	Albert Furrer	male	Condensed Matter Physics
+P571537	Valentine Cunningham	male	German and English languages and literature
+P8150	Dominique Eich-Höchli	female	Addictive Diseases
+P542171	Heinz Surbeck	male	Hydrology, Limnology, Glaciology
+P41239	Andrew Bell	male	Material Sciences
+P10168	Siegfried Heinimann	male	Romance languages and literature
+P662800	Mirjam Rachel Heldner	female	Neurology, Psychiatry
+P72148	Werner Schwizer	male	Pathophysiology
+P54686	Peter Brunner	male	Neurophysiology and Brain Research
+P517649	Mark van Kleunen	male	Ecology
+P523901	Birgit Kopainsky	female	Human Ecology
+P82271	Anthony Davison	male	Hydrology, Limnology, Glaciology
+P559067	Stefan Zumbühl	male	Arts
+P122078	Hannes A. Gamper	male	Experimental Microbiology
+P526448	Frédéric Kaplan	male	Psychology
+P2207	Stephan Müller	male	Geophysics
+P592325	Ardian Maci	male	Agricultural and Forestry Sciences
+P567518	Steve Seidel	male	Arts
+P645169	Erich Becker	male	Climatology. Atmospherical Chemistry, Aeronomy
+P82465	Martine Louis-Simonet	female	Internal Medicine
+P91622	Remo Cavalli	male	Hydrology, Limnology, Glaciology
+P126698	Eric Verrecchia	male	Geology
+P71968	Frank Müller	male	Other disciplines of Environmental Sciences
+P51942	Riccardo Graber	male	Experimental Cancer Research
+P645692	David Le Bolloc’h	male	Material Sciences
+P630669	Claire Somerville	female	Public Health and Health Services
+P135652	Adrien Paschoud	male	Romance languages and literature
+P8421	Andreas Bächtold	male	Education and learning sciences, subject-specific education
+P573822	Uwe Bovensiepen	male	Condensed Matter Physics
+P91927	Pierre Quinodoz	male	Surgery
+P13195	Antoine Zelenka	male	Astronomy, Astrophysics and Space Sciences
+P99096	Siegfried Handschuh	male	Education and learning sciences, subject-specific education
+P616124	Luca Dede'	male	Mathematics
+P547350	Imanuel Schipper	male	Music, Theatre
+P130993	Roman Mogilevskii	male	Economics
+P13310	Alfredo Alder	male	Other disciplines of Environmental Sciences
+P578688	Jieping Zhu	male	Organic Chemistry
+P26349	Ulrich Zimmermann	male	Material Sciences
+P714576	Paul Wilmes	male	Interdisciplinary
+P613790	Karolin Leukert	female	Economics
+P583308	Katherine Clark	female	Pharmacology, Pharmacy
+P528327	Simon Forstmeier	male	Psychology
+P8348	Jacques Amos	male	Education and learning sciences, subject-specific education
+P41087	Jean Vallet	male	Neurology, Psychiatry
+P10292	Alberto Holly	male	Economics
+P528402	Xiao-Dan Li	female	Biochemistry
+P72195	Heidi Bächli	female	Neurophysiology and Brain Research
+P542405	Glen Kristiansen	male	Immunology, Immunopathology
+P71658	Philippe Müllhaupt	male	Other disciplines of Engineering Sciences
+P15752	Dario Anselmetti	male	Other disciplines of Physics
+P123785	Dominic Schuhmacher	male	Mathematics
+P620675	Günther Wüsten	male	Social work
+P563907	Antoine Geissbühler	male	Genetics
+P730211	Andreas Boland	male	Organic Chemistry
+P54011	Stefan Rieder	male	Legal sciences
+P104799	Nathalie Farpour-Lambert	female	Paediatrics
+P2266	Edgar Heim	male	Mental Disorders, Psychosomatic Diseases
+P82048	Dominique Dunon	male	Cellular Biology, Cytology
+P14497	Herbert Looser	male	Clinical Nutritional Research
+P645273	Raphaëlle Bertrand	female	Psychology
+P617321	George Amoasah	male	Agricultural and Forestry Sciences
+P23907	Roland Siegwart	male	Ecology
+P522854	Meret Wandeler Kramer	female	Arts
+P27065	André Baltensperger	male	Legal sciences
+P57784	Florian Froehlich	male	Internal Medicine
+P66645	Thomas White	male	Cellular Biology, Cytology
+P122719	Eric Franklin Eikenberry	male	Condensed Matter Physics
+P11978	Edouard Rossier	male	Economics
+P62769	Christoph Ozdoba	male	Psychology
+P9271	Jean-Pierre Derendinger	male	Theoretical Physics
+P12619	Robert Stidwill	male	Embryology, Developmental Biology
+P674208	Moses Laman	male	Infectious Diseases
+P31711	Kamiar Aminian	male	Biomedical Engineering
+P8345	Rudolf Ammann	male	Biology and Medicine
+P107964	Milos Popovic	male	Neurophysiology and Brain Research
+P3500	Peter K. W. Wellauer	male	Immunology, Immunopathology
+P133841	Emre Telatar	male	Other disciplines of Engineering Sciences
+P515111	Jacques Duparc	male	Information Technology
+P73817	Winship Herr	male	Genetics
+P41060	Roland Zimmermann	male	Psychology
+P574628	Stephan Müller	male	Music, Theatre
+P554015	Pascal Couchepin	male	Archaeology
+P60334	Jörg F. Löffler	male	Material Sciences
+P70313	Georges Haour	male	Material Sciences
+P593008	Laurence De Leval	female	Experimental Cancer Research
+P8265	Jeanne Abensur	female	Neurology, Psychiatry
+P31277	Paolo Meda	male	Neurophysiology and Brain Research
+P19086	Beat Sottas	male	Economics
+P77737	Rolando Grave de Peralta Menendez	male	Neurophysiology and Brain Research
+P46526	Peter Streckeisen	male	Sociology
+P1649	Fritz Hans Schwarzenbach	male	Environmental Research
+P117158	William C. Thomlinson	male	Technical Physics
+P701971	Peter Edelsbrunner	male	Education and learning sciences, subject-specific education
+P58135	Donatella Della Porta	female	Political science
+P519807	Yves Wiaux	male	Other disciplines of Physics
+P46241	Peter Jordan	male	Geology
+P634612	Jelica Simeunovic	female	Environmental Toxicology
+P16766	Sylvia Rothenberger Aubert	male	Biochemistry
+P122732	Roger Hullin	male	Structural Research
+P17747	Anja Skrivervik	female	Other disciplines of Physics
+P12767	The Can Ton-That	female	Experimental Microbiology
+P8524	Charles A. Baud	male	Condensed Matter Physics
+P2880	Louis Schlapbach	male	Condensed Matter Physics
+P8775	Françoise Bonnet Borel	female	Archaeology
+P18482	Christoph Greub	male	Theoretical Physics
+P648631	Joseph Renes	male	Interdisciplinary
+P545604	Katerina Argyraki	female	Information Technology
+P106232	Peter Arkai	male	Mineralogy
+P522919	Laurent Marescot	male	Hydrology, Limnology, Glaciology
+P528543	Mira Sack	female	Arts
+P82351	Henriette Lapierre	female	Mineralogy
+P621092	Tamara Pascale Deluigi	female	Sociology
+P777078	Juan Carlos Hallak	male	Economics
+P139327	Christoph J. Joller	male	Architecture and Social urban science
+P57730	Gelsomina De Stasio	female	Condensed Matter Physics
+P554068	Johann-Peter Reithmaier	male	Other disciplines of Physics
+P600688	Marise Cremona	female	Legal sciences
+P600436	Navneet Kumar Dhand	male	Methods of Epidemiology and Preventive Medicine
+P11609	Mauro Pedretti	male	Other disciplines of Physics
+P33211	Pascal Louvet	male	Science of management
+P9663	E. Rudolf Froesch	male	Pathophysiology
+P135473	Annette Johnson	female	Pedology
+P139619	Emmanouil Dermitzakis	male	Genetics
+P522334	Valentin Plesu	male	Information Technology
+P547235	Alessia Caterina Neuroni Meyer	female	Political science
+P9787	Bernard Gerber	male	Microelectronics. Optoelectronics
+P9007	Fritz Büsser	male	Swiss history
+P16750	Pius Hildebrand	male	Physiology : other topics
+P521955	Lidija Basta Fleiner	female	Economics
+P551309	Marco Steenbergen	male	Political science
+P609976	Mark Smith	male	Religious studies, Theology
+P70534	Alex Mauron	male	Public Health and Health Services
+P82314	Volker Dittmann	male	Neurology, Psychiatry
+P567876	Peter Müller	male	Information Technology
+P117159	Roberte Hamayon	female	Ethnology
+P4580	Peter Läuchli	male	Organic Chemistry
+P71950	Grzegorz Pietrzak	male	Material Sciences
+P106261	Mario Howald	male	Mathematics
+P4728	Peter Buser	male	Mathematics
+P86722	Béla Szende	male	Experimental Cancer Research
+P3642	Vladimir Pliska	male	Veterinary Medicine
+P19118	Robert Hirt	male	Molecular Biology
+P533194	Peter Schmid	male	Hydrology, Limnology, Glaciology
+P22829	Werner Schmutz	male	Astronomy, Astrophysics and Space Sciences
+P500147	Jean-Daniel Tissot	male	Clinical Immunology and Immunopathology
+P710192	Silvia Mastellone	female	Electrical Engineering
+P538039	Andreas Hadjar	male	Education and learning sciences, subject-specific education
+P68694	Philipp M. Lenzlinger	male	Neurophysiology and Brain Research
+P22443	Peter Fuhr	male	Information Technology
+P80254	Franz-Otto Hofecker	male	Sociology
+P4570	George Yadigaroglu	male	Material Sciences
+P525890	Felix Klaedtke	male	Information Technology
+P709101	Annette Eicker	female	Hydrology, Limnology, Glaciology
+P98112	Marc Audard	male	Astronomy, Astrophysics and Space Sciences
+P75789	Martina Oetliker	female	Biomedical Engineering
+P131706	Pascal Gache	male	Psychology
+P609455	Philipp Schneider	male	Hydrology, Limnology, Glaciology
+P126586	Masayuki Sugimoto	male	Cellular Biology, Cytology
+P127386	Dieter Ringli	male	Ethnology
+P20000	Kurt Imhof	male	Communication sciences
+P24392	Claude Piguet	male	Inorganic Chemistry
+P44606	Margrit Hugentobler	female	Arts
+P585417	Majid Nabavi	male	Mechanical Engineering
+P8330	René Amacker	male	Romance languages and literature
+P510524	Alessandro Lomi	male	Science of management
+P12644	Gerald Stranzinger	male	Genetics
+P776386	Michael Brady	male	Environmental Research
+P23231	Felix Gurtner	male	Public Health and Health Services
+P552618	Kouakou Eliézer N'Goran	male	Methods of Epidemiology and Preventive Medicine
+P53871	Christoph Hatz	male	Tropical Medicine
+P13154	Hans Wymann	male	Education and learning sciences, subject-specific education
+P27921	Josiane Seydoux	female	Physiology : other topics
+P9486	Jean-Claude Etter	male	Pharmacology, Pharmacy
+P542090	Jean-François Molinari	male	Mechanical Engineering
+P593039	Lukas Schlagenhauf	male	Material Sciences
+P91639	Ulrich Baumann	male	Biochemistry
+P117121	Sergio Servetto	male	Information Technology
+P575952	Matthias Bannert	male	Economics
+P84688	Michael V. Ivanov	male	Environmental Research
+P94959	Andreas Kogelbauer	male	Inorganic Chemistry
+P576133	André Kunz	male	Education and learning sciences, subject-specific education
+P18242	Uyen Huynh-Do	female	Clinical Immunology and Immunopathology
+P60809	Andreas Nidecker	male	Diseases of Bones and Joints
+P537039	Michael Sander	male	Pedology
+P633825	Jérôme Yerly	male	Other disciplines of Engineering Sciences
+P575697	Roger Kirchhofer	male	Education and learning sciences, subject-specific education
+P92839	Sabine Seufert	female	Communication sciences
+P110589	Pierre-Paul Vidal	male	Neurophysiology and Brain Research
+P634868	Stanislav Vilchinsky	male	Information Technology
+P26932	Pascal Ladner	male	Swiss history
+P40982	Bruno Bernet	male	Organic Chemistry
+P569538	Duncan Alexander	male	Condensed Matter Physics
+P98017	Simon Field	male	Information Technology
+P93851	Ciaran Bryce	male	Information Technology
+P95581	Maria Koptjevksaja-Tamm	female	Other languages and literature
+P91937	Marc Wilkins	male	Biochemistry
+P36582	Ulrich Willi	male	Paediatrics
+P44988	Elisabeth Hirsch-Durrett	female	Social work
+P58231	Markus Zuber	male	Immunology, Immunopathology
+P10527	Thomas W. Jungi	male	Veterinary Medicine
+P118191	Nathalie Fokina	female	Condensed Matter Physics
+P547058	Stephane Lhuillery	male	Economics
+P711408	Adrian Rauchfleisch	male	Communication sciences
+P36398	Roland Bielmeier	male	Ancient history and Classical studies
+P676118	Rainer Körber	male	Information Technology
+P744107	Nadina Müller	female	Science of management
+P3540	Urs Bucher	male	Clinical Cancer Research
+P26319	Hans Peter Lüthi	male	Information Technology
+P641762	Johannes Gräff	male	Neurophysiology and Brain Research
+P26248	Hans H. Stassen	male	Neurology, Psychiatry
+P528273	Daniel Mathias Frey	male	Experimental Cancer Research
+P514842	Paul Martin Mai	male	Geophysics
+P1907	Piero Pino	male	Inorganic Chemistry
+P3533	André L. Blum	male	Clinical Pathophysiology
+P59177	Alessandra Antonini	female	Archaeology
+P567497	Rick van der Ploeg	male	Economics
+P592450	Milica Pejanovic-Djurisic	female	Information Technology
+P627708	Joanna Mills-Flemming	female	Mathematics
+P609490	Sabine Ammon	female	Philosophy
+P673945	Julia Blanchard	female	Ecology
+P10095	Philippe Halban	male	Endocrinology
+P522292	Stoyan Georgiev	male	Social geography and ecology
+P1896	Franz Fankhauser	male	Biomedical Engineering
+P533658	Hans Henning Wulf	male	Music, Theatre
+P66805	Michel André	male	Mathematics
+P117549	Yuri Izotov	male	Astronomy, Astrophysics and Space Sciences
+P8411	Paul Auf der Maur	male	Paediatrics
+P555095	Wayne E. Cascio	male	Occupational Medicine, Ergonomy
+P687202	Birgit Stark	female	Communication sciences
+P690353	Pierre-Olivier Lang	male	Public Health and Health Services
+P7561	Boi Faltings	male	Information Technology
+P516413	Ayala Borghini	female	Psychology
+P633507	Rainer Greifeneder	male	Psychology
+P33262	Roberta de Monticelli	female	Philosophy
+P597720	William Clark	male	Political science
+P84697	Alexander Makarov	male	Biochemistry
+P86238	Jiri Mares	male	Physics
+P72215	Charles Wyplosz	male	Economics
+P11633	Anne-Nelly Perret-Clermont	female	Communication sciences
+P624686	Philippe Tingaut	male	Material Sciences
+P95677	Michel Roulet	male	Clinical Nutritional Research
+P131453	Peter Sander	male	Medical Microbiology
+P112583	Ruth Bachmann	female	Infectious Diseases
+P576427	David Eglin	male	Biomedical Engineering
+P3302	Elisabeth Bachmann	female	Pharmacology, Pharmacy
+P648846	Frank Neubacher	male	Legal sciences
+P31507	Gabrielle Oberhänsli-Widmer	female	Religious studies, Theology
+P530323	Andreas Hirschi	male	Psychology
+P134505	Markus Bechir	male	Clinical Cardiovascular Research
+P117477	Yulian Mironovich Vysochanskii	male	Material Sciences
+P85575	Annachiara Bartolini	female	Palaeontology
+P33357	Philippe Othenin-Girard	male	Ophthalmology
+P12918	Martin Von Allmen	male	Material Sciences
+P563686	Stanislav Ogorodnyk	male	Other disciplines of Engineering Sciences
+P23420	Victor Weisskopf	male	Other disciplines of Physics
+P534701	Fabrizio Montecucco	male	Clinical Cardiovascular Research
+P61014	Thomas Vogel	male	Civil Engineering
+P8757	Marcel André Boisard	male	Sociology
+P12936	Markus Wäfler	male	Archaeology
+P654100	Manfred Albrecht	male	Condensed Matter Physics
+P12820	Dennis C. Turner	male	Ecology
+P591502	Simon Kuster	male	Material Sciences
+P63329	Karin Sadoul	female	Endocrinology
+P62920	Cathérine De Waele	female	Neurophysiology and Brain Research
+P86297	Vladimir Katanaev	male	Experimental Cancer Research
+P8109	Thomas Hammer	male	Political science
+P506414	Mihaela Nedelcu	female	Political science
+P639731	Sebastian Pfautsch	male	Environmental Research
+P12566	Peter Stamp	male	Agricultural and Forestry Sciences
+P545801	Marko Dorrestijn	male	Mechanical Engineering
+P107158	Beat Frey	male	Agricultural and Forestry Sciences
+P49451	Donat Fäh	male	Geophysics
+P535799	Anastasia Ailamaki	female	Information Technology
+P117663	Alexander Ivanovich Zhuk	male	Theoretical Physics
+P23629	Jürg Schwander	male	Endocrinology
+P528436	Steve Tanner	male	Microelectronics. Optoelectronics
+P133019	Kerstin Weber	female	Neurology, Psychiatry
+P627209	Danuta Cichocka	female	Genetics
+P127345	Achim Vollhardt	male	Particle Physics
+P13216	Georges-D. Zimmermann	male	Archaeology
+P123055	Gabriela Schaepman-Strub	female	Climatology. Atmospherical Chemistry, Aeronomy
+P522048	Romeo Florin Susan-Resiga	male	Fluid Dynamics
+P580723	Andreas Gobiet	male	Hydrology, Limnology, Glaciology
+P19258	Urs Maier	male	Condensed Matter Physics
+P95508	Burkhard Stiller	male	Information Technology
+P12508	Thomas Spillmann	male	German and English languages and literature
+P567100	Claudia Schellenberg	female	Education and learning sciences, subject-specific education
+P606446	Christoph Hugi	male	Other disciplines of Environmental Sciences
+P10379	Friedrich Höflin	male	Clinical Pathophysiology
+P8295	Roberto Ago	male	Legal sciences
+P13992	Christoph Gerber	male	Other disciplines of Physics
+P118044	Michael Stumm	male	Biology and Medicine
+P117139	Stephan Kraemer	male	Pedology
+P51452	Nat Quansah	male	Ecology
+P724910	Hermann Wentker	male	General history (without pre-and early history)
+P3800	Gilbert Thiel	male	Clinical Pathophysiology
+P111143	Rolf H. Weber	male	Legal sciences
+P622350	Anne-Lise Giraud Mamessier	female	Anthropology, Primatology
+P560235	Anne Müller	female	Infectious Diseases
+P84574	Alexander Michael Heim	male	Pedology
+P511877	Karénina Kollmar-Paulenz	female	Ethnology
+P505935	Eling de Bruin	male	Neurophysiology and Brain Research
+P5071	Hans-Jakob Lüthi	male	Mathematics
+P671759	Benoit Boulanger	male	Other disciplines of Physics
+P96719	Nicolas Müller	male	Clinical Immunology and Immunopathology
+P44764	Fritz R. Bühler	male	Clinical Cardiovascular Research
+P537825	Frank Esser	male	Sociology
+P11777	Thierry Pun	male	Neurophysiology and Brain Research
+P43422	Hans Rudolf Felix	male	Other disciplines of Engineering Sciences
+P643542	Marc Rölli	male	Arts
+P11693	Miroslaw Piechotka	male	Condensed Matter Physics
+P511227	Markus Schuppler	male	Experimental Microbiology
+P506423	Ariane Walz	female	Other disciplines of Environmental Sciences
+P129644	Sabine Attinger	female	Mathematics
+P1666	Rudolf Bruppacher	male	Social Paediatrics
+P521782	Jeannette Nötzli	female	Hydrology, Limnology, Glaciology
+P87165	Silvia Ulli-Beer	female	Other disciplines of Environmental Sciences
+P9920	Borwin Grauert	male	Geochronology
+P510699	Sandor Balog	male	Physical Chemistry
+P623376	Joanna Nowotny	female	German and English languages and literature
+P8519	Paul Bartholdi	male	Astronomy, Astrophysics and Space Sciences
+P503680	Markus Gabriel Manz	male	Experimental Microbiology
+P633323	Anthony Patt	male	Other disciplines of Environmental Sciences
+P54503	Eli Kapon	male	Theoretical Physics
+P9147	Pierre Corboud	male	Archaeology
+P11932	Guido Riva	male	Immunology, Immunopathology
+P72136	Françoise Assimacopoulos-Jeannet	female	Clinical Endocrinology
+P84027	Esther Vögelin	female	Biomedical Engineering
+P528443	Mathis Stock	male	Social geography and ecology
+P86041	Hedwige Decrey Wick	female	Occupational Medicine, Ergonomy
+P612857	David Neuhold	male	Ecclesiastical history
+P54881	Dario Spini	male	Sociology
+P768967	Jessica De Bloom	female	Psychology
+P3237	François Descoeudres	male	Civil Engineering
+P591995	Valérie Camos	female	Psychology
+P99379	Marie-Pierre Deiber	female	Psychology
+P28099	Eduard Zehnder	male	Mathematics
+P507866	Andreas Tönnesmann	male	Visual arts and Art history
+P562656	Draga Toncheva	female	Cancer
+P11879	Claude Reymond	male	Romance languages and literature
+P665122	Giovanni Ciriello	male	Genetics
+P4928	Andreas Pfaltz	male	Inorganic Chemistry
+P117319	Anita Truttmann	female	Neurology, Psychiatry
+P15838	Christian Morel	male	Physics
+P640686	Deli Salini	female	Education and learning sciences, subject-specific education
+P591343	Yaakov Benenson	male	Physical Chemistry
+P118140	Vladimir Rokhchin	male	Political science
+P9472	Karl Erismann	male	Agricultural and Forestry Sciences
+P10361	Willi Hunziker	male	Biochemistry
+P61342	Maud Frieden	female	Physiology : other topics
+P599500	Melanie Zeilinger	female	Architecture and Social urban science
+P72355	Stefan E. Spycher	male	Biochemistry
+P27123	Brigitte Pittet-Cuenod	female	Pathophysiology
+P501215	Pascal Engel	male	Philosophy
+P2896	Hans Hofer	male	Particle Physics
+P599335	Ralf Brauchler	male	Hydrology, Limnology, Glaciology
+P61311	Olivier Dériaz	male	Physiology : other topics
+P602778	Anne-Christine Tremon	female	Ethnology
+P15482	Wilfried Winkler	male	Geology
+P9146	Adrienne Corboud Fumagalli	female	Education and learning sciences, subject-specific education
+P522236	Kaspar Nipp	male	Mathematics
+P117539	Boris Merisov	male	Condensed Matter Physics
+P73029	Hamdallah Béarat	male	Archaeology
+P104023	Dietmar G. Braun	male	Pathophysiology
+P9635	Joachim Frey	male	Experimental Microbiology
+P529295	Eva Soom Ammann	female	Health
+P9782	Michel Geoffroy	male	Physical Chemistry
+P645202	Elisa Manzini	male	Climatology. Atmospherical Chemistry, Aeronomy
+P3487	Bernhard Hirt	male	Experimental Cancer Research
+P603317	Achim Bechtel	male	Other disciplines of Earth Sciences
+P19898	Werner Braun	male	Biophysics
+P12488	Ernst Specker	male	Mathematics
+P503723	Philomen Schönhagen	female	Communication sciences
+P10523	Raphaëlle Juge	female	Ecology
+P13121	Urs Witmer	male	Climatology. Atmospherical Chemistry, Aeronomy
+P653442	Declan Page	male	Other disciplines of Engineering Sciences
+P594750	Peter Hegemann	male	Biophysics
+P122437	Sun Kyu Kim	male	Condensed Matter Physics
+P4738	Peter Nüesch	male	Economics
+P10329	Hugo Huber	male	Ethnology
+P20394	Stefano Spaccapietra	male	Information Technology
+P511389	Rudolf Mahrer	male	Romance languages and literature
+P90014	Vasyl Tkach	male	Genetics

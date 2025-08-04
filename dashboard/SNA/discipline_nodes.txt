@@ -1,0 +1,148 @@
+Node_Set	Labels
+Biochemistry	Biochemistry
+Organic Chemistry	Organic Chemistry
+Molecular Biology	Molecular Biology
+Hydrology, Limnology, Glaciology	Hydrology, Limnology, Glaciology
+Civil Engineering	Civil Engineering
+Geology	Geology
+Inorganic Chemistry	Inorganic Chemistry
+Experimental Cancer Research	Experimental Cancer Research
+Climatology. Atmospherical Chemistry, Aeronomy	Climatology. Atmospherical Chemistry, Aeronomy
+Structural Research	Structural Research
+Other disciplines of Environmental Sciences	Other disciplines of Environmental Sciences
+Cardiovascular Research	Cardiovascular Research
+Material Sciences	Material Sciences
+Immunology, Immunopathology	Immunology, Immunopathology
+Cardiovascular Diseases	Cardiovascular Diseases
+Particle Physics	Particle Physics
+Chemical Engineering	Chemical Engineering
+Agricultural and Forestry Sciences	Agricultural and Forestry Sciences
+Social work	Social work
+Mathematics	Mathematics
+Paediatrics	Paediatrics
+Clinical Cancer Research	Clinical Cancer Research
+Other disciplines of Physics	Other disciplines of Physics
+Cancer	Cancer
+Physical Chemistry	Physical Chemistry
+Applied psychology	Applied psychology
+Neurophysiology and Brain Research	Neurophysiology and Brain Research
+Ecology	Ecology
+Biophysics	Biophysics
+Information Technology	Information Technology
+Health	Health
+Condensed Matter Physics	Condensed Matter Physics
+Psychology	Psychology
+Experimental Microbiology	Experimental Microbiology
+Political science	Political science
+Biomedical Engineering	Biomedical Engineering
+Neurology, Psychiatry	Neurology, Psychiatry
+Other disciplines of Engineering Sciences	Other disciplines of Engineering Sciences
+Geomorphology	Geomorphology
+Communication sciences	Communication sciences
+Ethnology	Ethnology
+Social geography and ecology	Social geography and ecology
+Microelectronics. Optoelectronics	Microelectronics. Optoelectronics
+Cellular Biology, Cytology	Cellular Biology, Cytology
+Ophthalmology	Ophthalmology
+Pedology	Pedology
+Electrical Engineering	Electrical Engineering
+Physiology : other topics	Physiology : other topics
+Diseases of Bones and Joints	Diseases of Bones and Joints
+Sociology	Sociology
+Methods of Epidemiology and Preventive Medicine	Methods of Epidemiology and Preventive Medicine
+Applied linguistics	Applied linguistics
+Economics	Economics
+Dermatology	Dermatology
+Other languages and literature	Other languages and literature
+Philosophy	Philosophy
+Public Health and Health Services	Public Health and Health Services
+Interdisciplinary	Interdisciplinary
+Legal sciences	Legal sciences
+Education and learning sciences, subject-specific education	Education and learning sciences, subject-specific education
+Pathophysiology	Pathophysiology
+Infectious Diseases	Infectious Diseases
+Fluid Dynamics	Fluid Dynamics
+Social Paediatrics	Social Paediatrics
+Genetics	Genetics
+Metabolic Disorders	Metabolic Disorders
+Arts	Arts
+Endocrinology	Endocrinology
+Clinical Pharmacology	Clinical Pharmacology
+Internal Medicine	Internal Medicine
+Mechanical Engineering	Mechanical Engineering
+German and English languages and literature	German and English languages and literature
+Pharmacology, Pharmacy	Pharmacology, Pharmacy
+Geophysics	Geophysics
+Swiss history	Swiss history
+Visual arts and Art history	Visual arts and Art history
+Clinical Pathophysiology	Clinical Pathophysiology
+Clinical Immunology and Immunopathology	Clinical Immunology and Immunopathology
+Clinical Cardiovascular Research	Clinical Cardiovascular Research
+Medical Microbiology	Medical Microbiology
+Surgery	Surgery
+Romance languages and literature	Romance languages and literature
+Humanities and Social Sciences	Humanities and Social Sciences
+Zoology	Zoology
+Nutritional Research, Vitaminology	Nutritional Research, Vitaminology
+Mental Disorders, Psychosomatic Diseases	Mental Disorders, Psychosomatic Diseases
+Medico-Social Problems of the Elderly	Medico-Social Problems of the Elderly
+Rehabilitation	Rehabilitation
+Astronomy, Astrophysics and Space Sciences	Astronomy, Astrophysics and Space Sciences
+Religious studies, Theology	Religious studies, Theology
+Embryology, Developmental Biology	Embryology, Developmental Biology
+Geochemistry	Geochemistry
+Botany	Botany
+Mineralogy	Mineralogy
+Environmental Research	Environmental Research
+Anthropology, Primatology	Anthropology, Primatology
+Addictive Diseases	Addictive Diseases
+Archaeology	Archaeology
+Architecture and Social urban science	Architecture and Social urban science
+Science of management	Science of management
+Respiratory Diseases	Respiratory Diseases
+Music, Theatre	Music, Theatre
+Accidents	Accidents
+Dentistry	Dentistry
+Biology and Medicine	Biology and Medicine
+Forest Engineering	Forest Engineering
+Nuclear Physics	Nuclear Physics
+Theoretical Physics	Theoretical Physics
+Medical Statistics	Medical Statistics
+Geochronology	Geochronology
+Veterinary Medicine	Veterinary Medicine
+Agricultural Engineering	Agricultural Engineering
+Musicology	Musicology
+Prehistory	Prehistory
+Occupational Medicine, Ergonomy	Occupational Medicine, Ergonomy
+Medico-Social Problems of Youth	Medico-Social Problems of Youth
+Other disciplines of Earth Sciences	Other disciplines of Earth Sciences
+Technical Physics	Technical Physics
+General history (without pre-and early history)	General history (without pre-and early history)
+Ancient history and Classical studies	Ancient history and Classical studies
+Ecclesiastical history	Ecclesiastical history
+Otorhinolaryngology	Otorhinolaryngology
+Geriatrics	Geriatrics
+Engineering Sciences	Engineering Sciences
+Palaeontology	Palaeontology
+Environmental Toxicology	Environmental Toxicology
+Clinical Endocrinology	Clinical Endocrinology
+Oral Preventive Medicine	Oral Preventive Medicine
+Physics	Physics
+Gynaecology	Gynaecology
+Human Ecology	Human Ecology
+Theatre and Cinema	Theatre and Cinema
+Plasma Physics	Plasma Physics
+Environmental Sciences	Environmental Sciences
+Congenital Disorders	Congenital Disorders
+Experimental Medicine	Experimental Medicine
+Ethology	Ethology
+Oceanography	Oceanography
+Clinical Medicine	Clinical Medicine
+Tropical Medicine	Tropical Medicine
+Meteorology	Meteorology
+Paleontology (biol.)	Paleontology (biol.)
+Preventive Medicine (Epidemiology/Early Diagnosis/Prevention)	Preventive Medicine (Epidemiology/Early Diagnosis/Prevention)
+Health Education	Health Education
+Clinical Nutritional Research	Clinical Nutritional Research
+Chemistry	Chemistry
+Animal Breeding	Animal Breeding

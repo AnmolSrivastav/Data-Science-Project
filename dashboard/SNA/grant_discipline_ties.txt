@@ -1,0 +1,4615 @@
+GrantNode	DisciplineNode
+G180567	Biochemistry
+G206039	Organic Chemistry
+G206026	Molecular Biology
+G189890	Hydrology, Limnology, Glaciology
+G180590	Civil Engineering
+G189882	Geology
+G206049	Inorganic Chemistry
+G200253	Experimental Cancer Research
+G180587	Climatology. Atmospherical Chemistry, Aeronomy
+G200294	Structural Research
+G186305	Other disciplines of Environmental Sciences
+G200295	Cardiovascular Research
+G183336	Material Sciences
+G200287	Experimental Cancer Research
+G183284	Immunology, Immunopathology
+G200256	Cardiovascular Diseases
+G186265	Particle Physics
+G206083	Immunology, Immunopathology
+G182972	Chemical Engineering
+G189883	Climatology. Atmospherical Chemistry, Aeronomy
+G186261	Material Sciences
+G206081	Cardiovascular Research
+G183193	Agricultural and Forestry Sciences
+G186282	Climatology. Atmospherical Chemistry, Aeronomy
+G180631	Social work
+G200237	Molecular Biology
+G200246	Biochemistry
+G180549	Mathematics
+G200277	Biochemistry
+G203431	Paediatrics
+G188408	Clinical Cancer Research
+G186312	Other disciplines of Physics
+G183062	Molecular Biology
+G200239	Cancer
+G183670	Physical Chemistry
+G203324	Applied psychology
+G200243	Paediatrics
+G183663	Chemical Engineering
+G200238	Immunology, Immunopathology
+G206045	Neurophysiology and Brain Research
+G180651	Agricultural and Forestry Sciences
+G183285	Ecology
+G183633	Hydrology, Limnology, Glaciology
+G203433	Particle Physics
+G200289	Molecular Biology
+G200298	Biophysics
+G183114	Molecular Biology
+G186313	Information Technology
+G188339	Other disciplines of Physics
+G188402	Health
+G200297	Neurophysiology and Brain Research
+G183068	Material Sciences
+G206035	Immunology, Immunopathology
+G188290	Material Sciences
+G180652	Condensed Matter Physics
+G180568	Psychology
+G206055	Experimental Microbiology
+G186301	Political science
+G188194	Condensed Matter Physics
+G206033	Biomedical Engineering
+G188350	Neurology, Psychiatry
+G180176	Physical Chemistry
+G182962	Experimental Cancer Research
+G203313	Other disciplines of Environmental Sciences
+G189880	Other disciplines of Environmental Sciences
+G206044	Experimental Microbiology
+G183656	Other disciplines of Engineering Sciences
+G186252	Ecology
+G189846	Geomorphology
+G186303	Hydrology, Limnology, Glaciology
+G180170	Condensed Matter Physics
+G206073	Neurophysiology and Brain Research
+G182969	Biochemistry
+G186296	Communication sciences
+G203299	Other disciplines of Environmental Sciences
+G186311	Ecology
+G183660	Organic Chemistry
+G202714	Ethnology
+G206059	Biomedical Engineering
+G188329	Physical Chemistry
+G183585	Other disciplines of Physics
+G202695	Social geography and ecology
+G180181	Material Sciences
+G188332	Microelectronics. Optoelectronics
+G180584	Cellular Biology, Cytology
+G182975	Ophthalmology
+G186251	Physical Chemistry
+G183587	Information Technology
+G188333	Material Sciences
+G200275	Neurophysiology and Brain Research
+G203317	Pedology
+G183651	Material Sciences
+G188173	Microelectronics. Optoelectronics
+G180625	Electrical Engineering
+G206089	Biophysics
+G188410	Material Sciences
+G206069	Physiology : other topics
+G203300	Social work
+G188341	Material Sciences
+G203310	Information Technology
+G180552	Immunology, Immunopathology
+G111949	Diseases of Bones and Joints
+G160929	Sociology
+G134805	Material Sciences
+G164155	Condensed Matter Physics
+G201184	Methods of Epidemiology and Preventive Medicine
+G4165	Mathematics
+G124653	Applied linguistics
+G143819	Applied linguistics
+G142969	Sociology
+G10767	Economics
+G160738	Dermatology
+G52893	Experimental Cancer Research
+G40679	Cellular Biology, Cytology
+G103400	Other languages and literature
+G109259	Philosophy
+G119880	Philosophy
+G129879	Philosophy
+G146433	Philosophy
+G64883	Other languages and literature
+G68080	Philosophy
+G177652	Hydrology, Limnology, Glaciology
+G139333	Public Health and Health Services
+G41059	Public Health and Health Services
+G177273	Interdisciplinary
+G51090	Neurology, Psychiatry
+G182767	Mathematics
+G127311	Legal sciences
+G135390	Social geography and ecology
+G156383	Psychology
+G156831	Legal sciences
+G166050	Education and learning sciences, subject-specific education
+G174584	Education and learning sciences, subject-specific education
+G36066	Experimental Microbiology
+G41862	Pathophysiology
+G8256	Methods of Epidemiology and Preventive Medicine
+G8973	Infectious Diseases
+G111478	Sociology
+G113693	Sociology
+G125770	Sociology
+G128919	Sociology
+G128920	Sociology
+G129922	Sociology
+G130343	Sociology
+G139520	Sociology
+G139523	Sociology
+G151000	Sociology
+G151002	Sociology
+G151004	Sociology
+G27852	Sociology
+G47869	Political science
+G48955	Sociology
+G54350	Sociology
+G58522	Political science
+G61567	Sociology
+G69226	Sociology
+G4488	Fluid Dynamics
+G8213	Social Paediatrics
+G25193	Ecology
+G27372	Ecology
+G29962	Ecology
+G30231	Ecology
+G7233	Ecology
+G7481	Ecology
+G7803	Ecology
+G8403	Ecology
+G25678	Agricultural and Forestry Sciences
+G104853	Genetics
+G157297	Physiology : other topics
+G198526	Experimental Cancer Research
+G63959	Metabolic Disorders
+G68029	Mathematics
+G176280	Cardiovascular Diseases
+G37244	Condensed Matter Physics
+G43053	Condensed Matter Physics
+G50673	Condensed Matter Physics
+G28826	Ecology
+G34876	Other disciplines of Environmental Sciences
+G37620	Ecology
+G44600	Hydrology, Limnology, Glaciology
+G47047	Ecology
+G56890	Ecology
+G101161	Arts
+G49424	Endocrinology
+G66693	Clinical Pharmacology
+G192009	Information Technology
+G35811	Education and learning sciences, subject-specific education
+G188805	Education and learning sciences, subject-specific education
+G4689	Material Sciences
+G4888	Material Sciences
+G4922	Material Sciences
+G5547	Material Sciences
+G163348	Internal Medicine
+G190190	Neurology, Psychiatry
+G113155	Physiology : other topics
+G127586	Biomedical Engineering
+G140717	Cellular Biology, Cytology
+G144435	Mechanical Engineering
+G155918	Other disciplines of Engineering Sciences
+G159744	Cellular Biology, Cytology
+G204461	Diseases of Bones and Joints
+G10002	Hydrology, Limnology, Glaciology
+G3910	Hydrology, Limnology, Glaciology
+G39144	Hydrology, Limnology, Glaciology
+G39314	Pedology
+G4607	Hydrology, Limnology, Glaciology
+G49552	Pedology
+G190880	Electrical Engineering
+G141898	Biophysics
+G43091	Biophysics
+G156690	Education and learning sciences, subject-specific education
+G172344	Applied linguistics
+G162776	Philosophy
+G160249	German and English languages and literature
+G7455	Pharmacology, Pharmacy
+G8145	Pharmacology, Pharmacy
+G8900	Pharmacology, Pharmacy
+G112677	Neurophysiology and Brain Research
+G120727	Electrical Engineering
+G139238	Internal Medicine
+G126917	Communication sciences
+G109318	Geophysics
+G143245	Geophysics
+G143605	Geophysics
+G123108	Economics
+G57230	Philosophy
+G59985	Philosophy
+G65266	Swiss history
+G31023	Visual arts and Art history
+G46864	Swiss history
+G109322	Paediatrics
+G42179	Clinical Pharmacology
+G56034	Clinical Pathophysiology
+G45348	Information Technology
+G45353	Information Technology
+G167193	Internal Medicine
+G164375	Material Sciences
+G57225	Cardiovascular Research
+G65447	Cardiovascular Research
+G108357	Biomedical Engineering
+G25550	Clinical Immunology and Immunopathology
+G27777	Clinical Cardiovascular Research
+G30265	Clinical Immunology and Immunopathology
+G36332	Clinical Cardiovascular Research
+G39763	Clinical Immunology and Immunopathology
+G40836	Experimental Microbiology
+G47099	Clinical Cardiovascular Research
+G55829	Immunology, Immunopathology
+G61321	Infectious Diseases
+G63853	Medical Microbiology
+G8944	Clinical Immunology and Immunopathology
+G8983	Clinical Pathophysiology
+G125816	Political science
+G170784	Communication sciences
+G62826	Swiss history
+G27949	Geophysics
+G105988	Clinical Cardiovascular Research
+G105991	Clinical Cardiovascular Research
+G116843	Cardiovascular Research
+G130863	Internal Medicine
+G146287	Internal Medicine
+G33445	Clinical Cardiovascular Research
+G36064	Internal Medicine
+G41955	Surgery
+G43439	Internal Medicine
+G45893	Clinical Cardiovascular Research
+G51064	Clinical Pathophysiology
+G52798	Internal Medicine
+G56749	Clinical Pathophysiology
+G56918	Clinical Cardiovascular Research
+G61773	Internal Medicine
+G137999	Social work
+G108462	Neurology, Psychiatry
+G150805	Cellular Biology, Cytology
+G27233	Romance languages and literature
+G36784	Romance languages and literature
+G51062	Romance languages and literature
+G54624	Romance languages and literature
+G148802	Infectious Diseases
+G103770	Neurology, Psychiatry
+G62642	Pedology
+G122060	Swiss history
+G154630	Swiss history
+G55355	Swiss history
+G10957	Humanities and Social Sciences
+G8227	Clinical Pathophysiology
+G61465	Geology
+G111064	Zoology
+G137772	Other disciplines of Physics
+G152554	Other disciplines of Physics
+G153556	Inorganic Chemistry
+G169623	Other disciplines of Physics
+G141610	Nutritional Research, Vitaminology
+G169691	Mathematics
+G25648	Particle Physics
+G29906	Particle Physics
+G32355	Particle Physics
+G36378	Particle Physics
+G39126	Particle Physics
+G41926	Particle Physics
+G45154	Particle Physics
+G49093	Particle Physics
+G52523	Particle Physics
+G55806	Particle Physics
+G59207	Particle Physics
+G63363	Particle Physics
+G66732	Particle Physics
+G105427	Hydrology, Limnology, Glaciology
+G113609	Hydrology, Limnology, Glaciology
+G125995	Hydrology, Limnology, Glaciology
+G61370	Hydrology, Limnology, Glaciology
+G61717	Hydrology, Limnology, Glaciology
+G68066	Hydrology, Limnology, Glaciology
+G205310	Physical Chemistry
+G45711	Biochemistry
+G1440	Psychology
+G40299	Mental Disorders, Psychosomatic Diseases
+G40387	Internal Medicine
+G50933	Surgery
+G52628	Medico-Social Problems of the Elderly
+G53736	Mental Disorders, Psychosomatic Diseases
+G63954	Neurology, Psychiatry
+G6854	Rehabilitation
+G68164	Infectious Diseases
+G136125	Philosophy
+G46947	Information Technology
+G101848	Climatology. Atmospherical Chemistry, Aeronomy
+G28779	Climatology. Atmospherical Chemistry, Aeronomy
+G33941	Climatology. Atmospherical Chemistry, Aeronomy
+G40589	Climatology. Atmospherical Chemistry, Aeronomy
+G4397	Astronomy, Astrophysics and Space Sciences
+G47039	Climatology. Atmospherical Chemistry, Aeronomy
+G4770	Astronomy, Astrophysics and Space Sciences
+G4932	Astronomy, Astrophysics and Space Sciences
+G53920	Climatology. Atmospherical Chemistry, Aeronomy
+G5540	Climatology. Atmospherical Chemistry, Aeronomy
+G65134	Climatology. Atmospherical Chemistry, Aeronomy
+G50032	Religious studies, Theology
+G66804	Immunology, Immunopathology
+G49740	Surgery
+G59087	Other disciplines of Engineering Sciences
+G59248	Material Sciences
+G120675	Psychology
+G146740	Climatology. Atmospherical Chemistry, Aeronomy
+G28999	Climatology. Atmospherical Chemistry, Aeronomy
+G37481	Climatology. Atmospherical Chemistry, Aeronomy
+G5268	Climatology. Atmospherical Chemistry, Aeronomy
+G166944	Economics
+G202225	Interdisciplinary
+G137489	Communication sciences
+G139258	Biomedical Engineering
+G126711	Inorganic Chemistry
+G39184	Embryology, Developmental Biology
+G51036	Embryology, Developmental Biology
+G57189	Hydrology, Limnology, Glaciology
+G61013	Geochemistry
+G65098	Hydrology, Limnology, Glaciology
+G61263	Botany
+G1581	Philosophy
+G101882	Geology
+G105088	Geology
+G109278	Geology
+G56842	Mineralogy
+G57038	Geology
+G64567	Geology
+G65002	Mineralogy
+G121104	Swiss history
+G62587	Molecular Biology
+G152019	Environmental Research
+G122240	Information Technology
+G125050	Psychology
+G132952	Neurophysiology and Brain Research
+G135425	Surgery
+G135653	Neurophysiology and Brain Research
+G138163	Neurology, Psychiatry
+G144260	Neurology, Psychiatry
+G180319	Interdisciplinary
+G180888	Anthropology, Primatology
+G205728	Neurophysiology and Brain Research
+G160728	Cellular Biology, Cytology
+G160910	Education and learning sciences, subject-specific education
+G179346	Internal Medicine
+G189132	Addictive Diseases
+G205609	Diseases of Bones and Joints
+G138241	Condensed Matter Physics
+G144967	Material Sciences
+G159944	Condensed Matter Physics
+G146710	Mechanical Engineering
+G112616	Neurology, Psychiatry
+G122661	Internal Medicine
+G132921	Neurophysiology and Brain Research
+G139363	Medico-Social Problems of the Elderly
+G139468	Mental Disorders, Psychosomatic Diseases
+G43588	Neurology, Psychiatry
+G43592	Neurology, Psychiatry
+G49397	Pharmacology, Pharmacy
+G61571	Pharmacology, Pharmacy
+G65869	Neurology, Psychiatry
+G67114	Neurophysiology and Brain Research
+G27018	Psychology
+G15258	Archaeology
+G15259	Archaeology
+G43635	Psychology
+G51050	Psychology
+G57106	Psychology
+G153965	Architecture and Social urban science
+G198089	Ethnology
+G122883	Mathematics
+G137146	Mathematics
+G10554	Economics
+G108432	Neurology, Psychiatry
+G135311	Psychology
+G159359	Psychology
+G159884	Legal sciences
+G205558	Molecular Biology
+G29857	Clinical Cancer Research
+G100594	Particle Physics
+G103617	Particle Physics
+G107709	Particle Physics
+G113011	Organic Chemistry
+G150709	Inorganic Chemistry
+G180544	Chemical Engineering
+G189921	Interdisciplinary
+G127978	Pharmacology, Pharmacy
+G29919	Geology
+G34107	Geology
+G127753	Ethnology
+G150090	Legal sciences
+G190372	Ethnology
+G31165	Science of management
+G127121	Psychology
+G35779	Education and learning sciences, subject-specific education
+G30013	Biomedical Engineering
+G9361	Biomedical Engineering
+G1133	Sociology
+G44662	Sociology
+G47475	Other disciplines of Engineering Sciences
+G130250	Pedology
+G138310	Immunology, Immunopathology
+G147649	Ecology
+G28128	Economics
+G10070	Social Paediatrics
+G10075	Cardiovascular Diseases
+G10344	Public Health and Health Services
+G6593	Social Paediatrics
+G7117	Social Paediatrics
+G8211	Social Paediatrics
+G8937	Infectious Diseases
+G9568	Social Paediatrics
+G140210	Civil Engineering
+G143651	Civil Engineering
+G152980	Civil Engineering
+G163394	Civil Engineering
+G151046	Mathematics
+G201006	Other disciplines of Environmental Sciences
+G107628	Biophysics
+G25322	Respiratory Diseases
+G32513	Respiratory Diseases
+G42201	Structural Research
+G52638	Structural Research
+G65352	Structural Research
+G128801	Other disciplines of Environmental Sciences
+G116382	Clinical Cardiovascular Research
+G120029	Clinical Cardiovascular Research
+G118176	Surgery
+G6430	Botany
+G7213	Botany
+G7741	Botany
+G140616	Dermatology
+G62632	Medical Microbiology
+G143110	Environmental Research
+G43535	Astronomy, Astrophysics and Space Sciences
+G50808	Astronomy, Astrophysics and Space Sciences
+G57207	Astronomy, Astrophysics and Space Sciences
+G120666	German and English languages and literature
+G40758	Nutritional Research, Vitaminology
+G109689	Other disciplines of Environmental Sciences
+G137226	Economics
+G15389	Economics
+G189195	Economics
+G35660	Economics
+G48813	Economics
+G163194	Music, Theatre
+G177138	Sociology
+G9544	Cardiovascular Diseases
+G172575	Pedology
+G129971	Education and learning sciences, subject-specific education
+G113246	Material Sciences
+G144033	Economics
+G110054	Biomedical Engineering
+G126965	Cellular Biology, Cytology
+G149614	Cellular Biology, Cytology
+G108282	Neurology, Psychiatry
+G112604	Neurology, Psychiatry
+G124115	Neurology, Psychiatry
+G128775	Neurology, Psychiatry
+G132644	Clinical Immunology and Immunopathology
+G140338	Neurology, Psychiatry
+G156860	Neurology, Psychiatry
+G160168	Clinical Immunology and Immunopathology
+G32461	Molecular Biology
+G39761	Molecular Biology
+G52841	Neurology, Psychiatry
+G63666	Neurophysiology and Brain Research
+G64885	Education and learning sciences, subject-specific education
+G125901	Civil Engineering
+G172366	Social geography and ecology
+G116819	Paediatrics
+G26545	Visual arts and Art history
+G153405	Condensed Matter Physics
+G30683	Information Technology
+G3456	Condensed Matter Physics
+G3654	Condensed Matter Physics
+G129886	Other disciplines of Engineering Sciences
+G202618	Education and learning sciences, subject-specific education
+G28658	Addictive Diseases
+G9316	Addictive Diseases
+G100756	Neurophysiology and Brain Research
+G43043	Neurophysiology and Brain Research
+G51084	Neurophysiology and Brain Research
+G6211	Experimental Cancer Research
+G37440	Immunology, Immunopathology
+G52454	Immunology, Immunopathology
+G55144	Pharmacology, Pharmacy
+G37516	Immunology, Immunopathology
+G44151	Neurophysiology and Brain Research
+G46197	Molecular Biology
+G55105	Experimental Cancer Research
+G127915	Architecture and Social urban science
+G35138	Immunology, Immunopathology
+G45013	Experimental Microbiology
+G30119	Accidents
+G129418	Information Technology
+G25614	Dentistry
+G29994	Molecular Biology
+G37618	Dentistry
+G39731	Dentistry
+G9302	Dentistry
+G38049	Information Technology
+G40936	Information Technology
+G143470	Mathematics
+G145746	Romance languages and literature
+G118030	Sociology
+G136302	Communication sciences
+G144378	Applied psychology
+G187490	Science of management
+G152360	Organic Chemistry
+G51662	Organic Chemistry
+G62161	Inorganic Chemistry
+G109236	Particle Physics
+G113378	Particle Physics
+G117672	Particle Physics
+G125500	Astronomy, Astrophysics and Space Sciences
+G129328	Astronomy, Astrophysics and Space Sciences
+G141877	Astronomy, Astrophysics and Space Sciences
+G154221	Astronomy, Astrophysics and Space Sciences
+G160830	Astronomy, Astrophysics and Space Sciences
+G166913	Astronomy, Astrophysics and Space Sciences
+G201539	Astronomy, Astrophysics and Space Sciences
+G100567	Neurophysiology and Brain Research
+G55553	Biology and Medicine
+G62429	Condensed Matter Physics
+G140239	Agricultural and Forestry Sciences
+G38183	Forest Engineering
+G146875	Social geography and ecology
+G3734	Nuclear Physics
+G4235	Particle Physics
+G4808	Particle Physics
+G101267	Condensed Matter Physics
+G101714	Theoretical Physics
+G109460	Theoretical Physics
+G117754	Theoretical Physics
+G121942	Theoretical Physics
+G131809	Theoretical Physics
+G136299	Material Sciences
+G143952	Theoretical Physics
+G155908	Theoretical Physics
+G169040	Theoretical Physics
+G47353	Condensed Matter Physics
+G48943	Theoretical Physics
+G6851	Medical Statistics
+G7331	Medical Statistics
+G7681	Medical Statistics
+G8004	Medical Statistics
+G8625	Medical Statistics
+G10595	Microelectronics. Optoelectronics
+G113883	Microelectronics. Optoelectronics
+G59953	Education and learning sciences, subject-specific education
+G100273	Geochronology
+G105220	Geochronology
+G105263	Hydrology, Limnology, Glaciology
+G107448	Geology
+G109465	Hydrology, Limnology, Glaciology
+G113746	Geology
+G118038	Geochronology
+G120539	Geology
+G121547	Geochronology
+G121853	Hydrology, Limnology, Glaciology
+G132155	Hydrology, Limnology, Glaciology
+G135317	Geology
+G135448	Geology
+G25261	Astronomy, Astrophysics and Space Sciences
+G33954	Astronomy, Astrophysics and Space Sciences
+G40459	Hydrology, Limnology, Glaciology
+G43469	Geochronology
+G47060	Hydrology, Limnology, Glaciology
+G50494	Geochemistry
+G53629	Hydrology, Limnology, Glaciology
+G53942	Geochronology
+G56892	Geochemistry
+G61498	Hydrology, Limnology, Glaciology
+G63410	Geochronology
+G65153	Geochronology
+G68191	Hydrology, Limnology, Glaciology
+G45999	Neurophysiology and Brain Research
+G162188	Information Technology
+G63244	Veterinary Medicine
+G26985	Religious studies, Theology
+G128141	Hydrology, Limnology, Glaciology
+G25565	Molecular Biology
+G135689	Pathophysiology
+G103203	German and English languages and literature
+G37173	German and English languages and literature
+G45478	German and English languages and literature
+G55716	German and English languages and literature
+G100298	Condensed Matter Physics
+G67998	Medical Microbiology
+G10752	Agricultural Engineering
+G10927	Other disciplines of Environmental Sciences
+G7804	Ecology
+G121321	Pharmacology, Pharmacy
+G27082	Physical Chemistry
+G27122	Physical Chemistry
+G32811	Condensed Matter Physics
+G152417	Political science
+G145035	Neurophysiology and Brain Research
+G150825	Cellular Biology, Cytology
+G170789	Experimental Cancer Research
+G31318	Clinical Immunology and Immunopathology
+G194023	Ecology
+G66591	Other disciplines of Environmental Sciences
+G27572	Electrical Engineering
+G30167	Electrical Engineering
+G36442	Electrical Engineering
+G40760	Electrical Engineering
+G4503	Electrical Engineering
+G4918	Electrical Engineering
+G5510	Electrical Engineering
+G31006	Romance languages and literature
+G40832	Romance languages and literature
+G42224	German and English languages and literature
+G49566	German and English languages and literature
+G55742	German and English languages and literature
+G63939	German and English languages and literature
+G117843	German and English languages and literature
+G53630	Condensed Matter Physics
+G61482	Condensed Matter Physics
+G205413	Other disciplines of Engineering Sciences
+G163305	Neurophysiology and Brain Research
+G205646	Biomedical Engineering
+G152927	Musicology
+G158104	Music, Theatre
+G137741	Psychology
+G146607	Information Technology
+G154687	Information Technology
+G724	Prehistory
+G9125	Botany
+G112103	Other disciplines of Engineering Sciences
+G122174	Mathematics
+G25663	Neurophysiology and Brain Research
+G30014	Neurophysiology and Brain Research
+G36468	Neurophysiology and Brain Research
+G41843	Neurophysiology and Brain Research
+G2522	Theoretical Physics
+G2755	Theoretical Physics
+G2920	Theoretical Physics
+G33980	Theoretical Physics
+G4016	Theoretical Physics
+G40650	Theoretical Physics
+G4437	Theoretical Physics
+G5524	Theoretical Physics
+G5600	Theoretical Physics
+G36042	Mathematics
+G162084	Information Technology
+G198011	Condensed Matter Physics
+G43309	Information Technology
+G47028	Information Technology
+G48748	Information Technology
+G53494	Information Technology
+G61275	Information Technology
+G37505	Microelectronics. Optoelectronics
+G43546	Microelectronics. Optoelectronics
+G50793	Condensed Matter Physics
+G116827	Botany
+G122953	Molecular Biology
+G127454	Molecular Biology
+G130671	Experimental Microbiology
+G133846	Structural Research
+G141942	Molecular Biology
+G146328	Other disciplines of Engineering Sciences
+G160719	Immunology, Immunopathology
+G61960	Biochemistry
+G1630	Prehistory
+G7372	Clinical Pharmacology
+G53115	Political science
+G55320	Political science
+G7130	Occupational Medicine, Ergonomy
+G7709	Occupational Medicine, Ergonomy
+G8208	Occupational Medicine, Ergonomy
+G29854	Theoretical Physics
+G32563	Theoretical Physics
+G36136	Theoretical Physics
+G39549	Theoretical Physics
+G42123	Theoretical Physics
+G45768	Theoretical Physics
+G49483	Theoretical Physics
+G52430	Theoretical Physics
+G55415	Theoretical Physics
+G58952	Theoretical Physics
+G63785	Theoretical Physics
+G66993	Theoretical Physics
+G167162	Information Technology
+G100190	Psychology
+G100557	Material Sciences
+G157740	Material Sciences
+G63663	Material Sciences
+G178317	Economics
+G173884	Arts
+G39758	Structural Research
+G42572	Medical Microbiology
+G52744	Medical Microbiology
+G113116	Cellular Biology, Cytology
+G125781	Biochemistry
+G133804	Cellular Biology, Cytology
+G141956	Cellular Biology, Cytology
+G128050	Infectious Diseases
+G108792	Internal Medicine
+G137197	Immunology, Immunopathology
+G177225	Interdisciplinary
+G183528	Physiology : other topics
+G142144	Physical Chemistry
+G8270	Medico-Social Problems of Youth
+G9501	Medico-Social Problems of Youth
+G41113	Social geography and ecology
+G44786	Sociology
+G120334	Medico-Social Problems of Youth
+G125759	Neurophysiology and Brain Research
+G158776	Neurophysiology and Brain Research
+G163120	Health
+G145143	Psychology
+G28768	Embryology, Developmental Biology
+G159678	Condensed Matter Physics
+G538	Education and learning sciences, subject-specific education
+G703	Education and learning sciences, subject-specific education
+G196328	Applied linguistics
+G182533	Mathematics
+G111150	Agricultural and Forestry Sciences
+G146775	Psychology
+G128214	Hydrology, Limnology, Glaciology
+G10277	Geology
+G26632	Other disciplines of Earth Sciences
+G31186	Other disciplines of Earth Sciences
+G120422	Surgery
+G61589	Cellular Biology, Cytology
+G1092	Romance languages and literature
+G1279	Romance languages and literature
+G1452	Romance languages and literature
+G1703	Romance languages and literature
+G1814	Romance languages and literature
+G2014	Romance languages and literature
+G2229	Romance languages and literature
+G2456	Romance languages and literature
+G26657	Romance languages and literature
+G28905	Romance languages and literature
+G31329	Romance languages and literature
+G922	Romance languages and literature
+G109906	Surgery
+G131268	Immunology, Immunopathology
+G132985	Surgery
+G150042	Surgery
+G160545	Surgery
+G169382	Surgery
+G107139	Sociology
+G10232	Economics
+G27511	Economics
+G45826	Social geography and ecology
+G159301	Biomedical Engineering
+G3306	Technical Physics
+G3525	Technical Physics
+G3756	Technical Physics
+G4005	Electrical Engineering
+G154096	Education and learning sciences, subject-specific education
+G160529	Social geography and ecology
+G110004	Neurophysiology and Brain Research
+G32330	Neurology, Psychiatry
+G49634	Neurology, Psychiatry
+G53131	Neurology, Psychiatry
+G68193	Neurology, Psychiatry
+G1574	Education and learning sciences, subject-specific education
+G112439	Education and learning sciences, subject-specific education
+G65630	Legal sciences
+G10321	Psychology
+G10657	Psychology
+G10740	Humanities and Social Sciences
+G37451	Information Technology
+G40630	Information Technology
+G6112	Public Health and Health Services
+G9556	Occupational Medicine, Ergonomy
+G187462	Economics
+G204937	Surgery
+G53950	Mathematics
+G34	Swiss history
+G163123	Psychology
+G101841	Information Technology
+G26302	Pathophysiology
+G29034	Clinical Cancer Research
+G7580	Molecular Biology
+G8083	Molecular Biology
+G202602	Information Technology
+G119456	Political science
+G27435	Economics
+G49924	Social geography and ecology
+G10137	Science of management
+G7143	Public Health and Health Services
+G204998	Ecology
+G26269	Material Sciences
+G31101	Material Sciences
+G37581	Material Sciences
+G3795	Material Sciences
+G43115	Material Sciences
+G4339	Material Sciences
+G4677	Material Sciences
+G46984	Material Sciences
+G5249	Material Sciences
+G188637	Other disciplines of Engineering Sciences
+G124519	Social work
+G156561	Health
+G35569	Sociology
+G46963	Sociology
+G56332	Sociology
+G69058	Psychology
+G100470	Experimental Cancer Research
+G160636	Clinical Cancer Research
+G113069	Civil Engineering
+G117445	Climatology. Atmospherical Chemistry, Aeronomy
+G123021	Hydrology, Limnology, Glaciology
+G29877	Public Health and Health Services
+G42515	Clinical Cardiovascular Research
+G25271	Climatology. Atmospherical Chemistry, Aeronomy
+G29826	Climatology. Atmospherical Chemistry, Aeronomy
+G37698	Climatology. Atmospherical Chemistry, Aeronomy
+G43542	Climatology. Atmospherical Chemistry, Aeronomy
+G150169	Climatology. Atmospherical Chemistry, Aeronomy
+G197149	Climatology. Atmospherical Chemistry, Aeronomy
+G110042	Cellular Biology, Cytology
+G40954	Biochemistry
+G49990	Biochemistry
+G53607	Molecular Biology
+G53672	Biophysics
+G143780	Neurology, Psychiatry
+G189969	Interdisciplinary
+G147695	Swiss history
+G163435	Biophysics
+G117610	Condensed Matter Physics
+G121344	Condensed Matter Physics
+G126651	Condensed Matter Physics
+G137917	Condensed Matter Physics
+G149713	Condensed Matter Physics
+G162512	Condensed Matter Physics
+G177630	Philosophy
+G10663	Occupational Medicine, Ergonomy
+G65598	Condensed Matter Physics
+G113802	Education and learning sciences, subject-specific education
+G183383	General history (without pre-and early history)
+G40026	Electrical Engineering
+G5464	Theoretical Physics
+G112006	Clinical Pathophysiology
+G120597	Pathophysiology
+G141144	Physiology : other topics
+G145141	Nutritional Research, Vitaminology
+G146409	Nutritional Research, Vitaminology
+G40522	Internal Medicine
+G42558	Clinical Cancer Research
+G45982	Internal Medicine
+G45998	Pathophysiology
+G54056	Internal Medicine
+G55932	Internal Medicine
+G66947	Pathophysiology
+G8556	Internal Medicine
+G205554	Genetics
+G25269	Civil Engineering
+G25466	Civil Engineering
+G25490	Information Technology
+G27589	Information Technology
+G27595	Civil Engineering
+G31092	Civil Engineering
+G34601	Civil Engineering
+G3838	Civil Engineering
+G39492	Civil Engineering
+G43306	Civil Engineering
+G48058	Civil Engineering
+G4826	Civil Engineering
+G4887	Information Technology
+G49404	Civil Engineering
+G59474	Civil Engineering
+G62290	Material Sciences
+G27911	Information Technology
+G34024	Information Technology
+G131282	Pharmacology, Pharmacy
+G177067	Respiratory Diseases
+G6253	Immunology, Immunopathology
+G6756	Immunology, Immunopathology
+G7278	Immunology, Immunopathology
+G152495	Information Technology
+G139444	Architecture and Social urban science
+G37763	Dentistry
+G26395	Paediatrics
+G36574	Paediatrics
+G52463	Paediatrics
+G134616	Other disciplines of Environmental Sciences
+G154450	Climatology. Atmospherical Chemistry, Aeronomy
+G162713	Health
+G169441	Science of management
+G5519	Organic Chemistry
+G127008	Cardiovascular Research
+G121297	Climatology. Atmospherical Chemistry, Aeronomy
+G125336	Climatology. Atmospherical Chemistry, Aeronomy
+G134611	Climatology. Atmospherical Chemistry, Aeronomy
+G166032	Ecology
+G26510	Botany
+G203536	Agricultural Engineering
+G118111	Geochemistry
+G119735	Ecology
+G125133	Other disciplines of Engineering Sciences
+G128778	Experimental Microbiology
+G130273	Ecology
+G134798	Other disciplines of Environmental Sciences
+G144498	Other disciplines of Engineering Sciences
+G153464	Ecology
+G162323	Ecology
+G169142	Hydrology, Limnology, Glaciology
+G170876	Interdisciplinary
+G2383	German and English languages and literature
+G110784	Condensed Matter Physics
+G120541	Economics
+G124614	Economics
+G29911	Climatology. Atmospherical Chemistry, Aeronomy
+G113748	Mathematics
+G198512	Genetics
+G6788	Cancer
+G193686	Interdisciplinary
+G109730	Education and learning sciences, subject-specific education
+G120665	Education and learning sciences, subject-specific education
+G131713	Psychology
+G58310	Education and learning sciences, subject-specific education
+G53417	Ancient history and Classical studies
+G100006	Geology
+G59188	Geology
+G182892	Material Sciences
+G52936	Veterinary Medicine
+G5953	Agricultural and Forestry Sciences
+G6728	Agricultural and Forestry Sciences
+G7297	Agricultural and Forestry Sciences
+G2175	Ethnology
+G30515	Ethnology
+G154328	Legal sciences
+G185603	Legal sciences
+G174540	Physical Chemistry
+G112202	Other disciplines of Physics
+G132504	Other disciplines of Physics
+G144365	Other disciplines of Physics
+G153432	Theoretical Physics
+G43474	Condensed Matter Physics
+G49298	Condensed Matter Physics
+G63980	Other disciplines of Physics
+G2213	Social geography and ecology
+G39119	Genetics
+G133790	Geology
+G156867	Other disciplines of Earth Sciences
+G56913	Clinical Cardiovascular Research
+G153894	Mechanical Engineering
+G1912	Psychology
+G4299	Inorganic Chemistry
+G4706	Inorganic Chemistry
+G5303	Inorganic Chemistry
+G152346	Organic Chemistry
+G30199	Addictive Diseases
+G25591	Condensed Matter Physics
+G27965	Condensed Matter Physics
+G30064	Condensed Matter Physics
+G32653	Condensed Matter Physics
+G36405	Condensed Matter Physics
+G3896	Condensed Matter Physics
+G39521	Condensed Matter Physics
+G4112	Condensed Matter Physics
+G42118	Condensed Matter Physics
+G4214	Condensed Matter Physics
+G45748	Condensed Matter Physics
+G4594	Condensed Matter Physics
+G4807	Condensed Matter Physics
+G49496	Condensed Matter Physics
+G5129	Condensed Matter Physics
+G53782	Condensed Matter Physics
+G5392	Condensed Matter Physics
+G5473	Condensed Matter Physics
+G101111	Cellular Biology, Cytology
+G118332	Embryology, Developmental Biology
+G64607	General history (without pre-and early history)
+G100755	Other disciplines of Environmental Sciences
+G132951	Ecology
+G154358	Economics
+G42992	Pathophysiology
+G27959	Material Sciences
+G33459	Information Technology
+G28692	Neurophysiology and Brain Research
+G147677	German and English languages and literature
+G116768	Neurology, Psychiatry
+G32252	Musicology
+G40685	Musicology
+G34278	Information Technology
+G40239	Information Technology
+G45581	Information Technology
+G105994	Infectious Diseases
+G177139	Economics
+G143206	Architecture and Social urban science
+G117872	Economics
+G63953	Economics
+G150433	Sociology
+G129970	Theoretical Physics
+G141962	Condensed Matter Physics
+G160765	Condensed Matter Physics
+G166960	Condensed Matter Physics
+G177006	Condensed Matter Physics
+G189640	Condensed Matter Physics
+G28196	Sociology
+G125925	Hydrology, Limnology, Glaciology
+G142996	Social geography and ecology
+G145040	Hydrology, Limnology, Glaciology
+G158393	Economics
+G179112	Social geography and ecology
+G56337	Environmental Research
+G139240	Neurology, Psychiatry
+G140958	Clinical Cancer Research
+G40441	Mathematics
+G44621	Botany
+G29882	Mechanical Engineering
+G1586	Education and learning sciences, subject-specific education
+G128443	Organic Chemistry
+G127188	Health
+G105382	Condensed Matter Physics
+G120047	Condensed Matter Physics
+G29543	Physical Chemistry
+G36990	Physical Chemistry
+G42986	Physical Chemistry
+G50429	Physical Chemistry
+G64695	Material Sciences
+G149095	Philosophy
+G2878	Organic Chemistry
+G53307	Organic Chemistry
+G63395	Chemical Engineering
+G100278	Religious studies, Theology
+G111923	Religious studies, Theology
+G126532	Ecclesiastical history
+G26630	Ecclesiastical history
+G33700	Ecclesiastical history
+G36116	Ecclesiastical history
+G39363	Ecclesiastical history
+G41901	Ecclesiastical history
+G48756	Religious studies, Theology
+G49631	Ecclesiastical history
+G53045	Ecclesiastical history
+G63266	Religious studies, Theology
+G63985	Religious studies, Theology
+G169461	Public Health and Health Services
+G169564	Economics
+G194003	Public Health and Health Services
+G194008	Economics
+G175388	Botany
+G135551	Other disciplines of Engineering Sciences
+G152824	Other disciplines of Engineering Sciences
+G198117	Climatology. Atmospherical Chemistry, Aeronomy
+G162112	Other languages and literature
+G170968	Other languages and literature
+G125866	Other disciplines of Environmental Sciences
+G153942	Hydrology, Limnology, Glaciology
+G153972	Hydrology, Limnology, Glaciology
+G157750	Other disciplines of Environmental Sciences
+G50440	Ecology
+G50444	Ecology
+G135287	German and English languages and literature
+G162482	Romance languages and literature
+G25940	Experimental Cancer Research
+G40827	Experimental Cancer Research
+G173679	Climatology. Atmospherical Chemistry, Aeronomy
+G109219	Metabolic Disorders
+G138521	Metabolic Disorders
+G31021	Metabolic Disorders
+G40898	Paediatrics
+G65059	Metabolic Disorders
+G38166	Economics
+G105173	Material Sciences
+G113549	Material Sciences
+G121356	Material Sciences
+G121563	Material Sciences
+G132724	Material Sciences
+G133769	Material Sciences
+G144454	Material Sciences
+G156082	Material Sciences
+G176272	Genetics
+G49306	Public Health and Health Services
+G36417	Astronomy, Astrophysics and Space Sciences
+G43998	Other disciplines of Physics
+G33405	Agricultural and Forestry Sciences
+G201369	Internal Medicine
+G100091	Mathematics
+G55326	Mathematics
+G63402	Mathematics
+G199542	General history (without pre-and early history)
+G28180	Sociology
+G108077	Geochemistry
+G163856	Economics
+G105465	Material Sciences
+G127183	Mechanical Engineering
+G52486	Material Sciences
+G61872	Material Sciences
+G68279	Material Sciences
+G39538	Ecclesiastical history
+G53877	Swiss history
+G61412	Swiss history
+G51298	Physical Chemistry
+G153491	Experimental Cancer Research
+G10087	Information Technology
+G10296	Other disciplines of Engineering Sciences
+G10808	Other disciplines of Engineering Sciences
+G145057	Condensed Matter Physics
+G203488	Molecular Biology
+G160760	Molecular Biology
+G189784	Clinical Cancer Research
+G65347	Pharmacology, Pharmacy
+G116381	Geophysics
+G120535	Geochemistry
+G123074	Geochemistry
+G125274	Geophysics
+G125307	Geochemistry
+G126832	Geophysics
+G138209	Geophysics
+G138233	Geophysics
+G143299	Geophysics
+G154380	Geophysics
+G154434	Geophysics
+G162660	Geophysics
+G205400	Climatology. Atmospherical Chemistry, Aeronomy
+G179226	Education and learning sciences, subject-specific education
+G183016	General history (without pre-and early history)
+G141721	Legal sciences
+G31175	Economics
+G32309	Economics
+G62673	Experimental Cancer Research
+G68619	Experimental Cancer Research
+G6352	Biomedical Engineering
+G5735	Cellular Biology, Cytology
+G104217	Infectious Diseases
+G136705	Health
+G136097	Religious studies, Theology
+G138807	Religious studies, Theology
+G58388	Social geography and ecology
+G152740	Pedology
+G108465	Health
+G112451	Health
+G149309	Clinical Pathophysiology
+G189087	Economics
+G135910	Genetics
+G52770	Geochemistry
+G58867	Geochemistry
+G152622	Other disciplines of Engineering Sciences
+G10799	Agricultural and Forestry Sciences
+G128713	Geochronology
+G132030	Geochemistry
+G182901	Astronomy, Astrophysics and Space Sciences
+G49410	Geochronology
+G56848	Geochronology
+G144218	Biomedical Engineering
+G159686	Biomedical Engineering
+G177080	Clinical Cancer Research
+G189776	Biomedical Engineering
+G62056	Infectious Diseases
+G36693	Architecture and Social urban science
+G905	Visual arts and Art history
+G180575	Experimental Microbiology
+G198543	Interdisciplinary
+G164264	Genetics
+G160749	Material Sciences
+G40663	Condensed Matter Physics
+G47163	Condensed Matter Physics
+G115777	Political science
+G129660	Organic Chemistry
+G187249	Political science
+G49311	Archaeology
+G139877	Hydrology, Limnology, Glaciology
+G152661	Material Sciences
+G152905	Psychology
+G37932	Otorhinolaryngology
+G6321	Biomedical Engineering
+G6827	Otorhinolaryngology
+G7694	Otorhinolaryngology
+G135531	Civil Engineering
+G1111	Ecclesiastical history
+G131539	Religious studies, Theology
+G137282	General history (without pre-and early history)
+G1462	Ecclesiastical history
+G152692	General history (without pre-and early history)
+G55942	Ecclesiastical history
+G58884	Ecclesiastical history
+G66888	Romance languages and literature
+G114166	Other disciplines of Environmental Sciences
+G143122	Environmental Research
+G64360	Agricultural Engineering
+G144535	Condensed Matter Physics
+G150164	Information Technology
+G153523	Other disciplines of Engineering Sciences
+G34355	Information Technology
+G44567	Chemical Engineering
+G182887	Architecture and Social urban science
+G197294	Civil Engineering
+G138268	Physical Chemistry
+G26496	Religious studies, Theology
+G27722	Religious studies, Theology
+G32339	Religious studies, Theology
+G49339	Religious studies, Theology
+G100948	Social work
+G156882	Surgery
+G51172	Biomedical Engineering
+G55998	Surgery
+G105446	Theoretical Physics
+G113727	Theoretical Physics
+G122041	Theoretical Physics
+G29021	Theoretical Physics
+G37512	Theoretical Physics
+G40672	Theoretical Physics
+G46918	Theoretical Physics
+G53800	Theoretical Physics
+G61470	Theoretical Physics
+G68047	Theoretical Physics
+G137474	Economics
+G160621	Sociology
+G170981	Interdisciplinary
+G185902	Condensed Matter Physics
+G57137	Other disciplines of Physics
+G61079	Other disciplines of Physics
+G40815	Neurophysiology and Brain Research
+G51406	Neurophysiology and Brain Research
+G118248	Psychology
+G122263	Neurology, Psychiatry
+G131287	Psychology
+G135406	Psychology
+G147541	Psychology
+G156515	Psychology
+G185901	Sociology
+G133810	Biophysics
+G170802	Molecular Biology
+G179369	Addictive Diseases
+G26392	Internal Medicine
+G142984	Ecology
+G166409	Ecclesiastical history
+G65262	Ecclesiastical history
+G109964	Internal Medicine
+G10683	Chemical Engineering
+G128079	Particle Physics
+G39080	Geology
+G641	Swiss history
+G171000	Interdisciplinary
+G8216	Neurology, Psychiatry
+G110980	Legal sciences
+G136243	Legal sciences
+G139262	Legal sciences
+G107557	Visual arts and Art history
+G120306	Visual arts and Art history
+G120730	Economics
+G144549	Science of management
+G53310	Other disciplines of Engineering Sciences
+G54129	Other disciplines of Engineering Sciences
+G64562	Material Sciences
+G46961	Economics
+G153099	Experimental Cancer Research
+G2415	Archaeology
+G34091	Other disciplines of Earth Sciences
+G43351	Other disciplines of Earth Sciences
+G33097	Religious studies, Theology
+G8928	Geriatrics
+G117349	Chemical Engineering
+G117365	Physical Chemistry
+G2588	Chemical Engineering
+G3626	Chemical Engineering
+G4245	Physical Chemistry
+G51558	Inorganic Chemistry
+G4475	Other disciplines of Engineering Sciences
+G139341	Internal Medicine
+G166389	Social work
+G100220	Geology
+G119785	Geomorphology
+G119912	Geomorphology
+G28600	Botany
+G62379	Theoretical Physics
+G101524	Ecology
+G137058	Embryology, Developmental Biology
+G145020	Botany
+G104193	Internal Medicine
+G59104	Surgery
+G160909	Infectious Diseases
+G142168	Other disciplines of Environmental Sciences
+G118192	Psychology
+G122407	Psychology
+G131841	Legal sciences
+G142998	Psychology
+G148992	Other disciplines of Environmental Sciences
+G156111	Geophysics
+G53879	Microelectronics. Optoelectronics
+G146955	Psychology
+G163059	Clinical Cardiovascular Research
+G176178	Clinical Cardiovascular Research
+G45329	Information Technology
+G163308	Biomedical Engineering
+G182352	Biomedical Engineering
+G131123	Religious studies, Theology
+G131124	Ecclesiastical history
+G126687	Mathematics
+G157131	Condensed Matter Physics
+G10475	Economics
+G10505	Technical Physics
+G1997	Economics
+G25524	Economics
+G43382	Economics
+G46307	Economics
+G47248	Social geography and ecology
+G48826	Sociology
+G48829	Economics
+G51776	Social geography and ecology
+G55989	Economics
+G8608	Biomedical Engineering
+G134835	Health
+G182078	Organic Chemistry
+G105869	Physiology : other topics
+G153336	Surgery
+G141849	Material Sciences
+G177995	Material Sciences
+G182881	Material Sciences
+G65614	Science of management
+G152319	Experimental Microbiology
+G203615	Medical Microbiology
+G44784	Sociology
+G127542	Information Technology
+G132615	Communication sciences
+G147611	Information Technology
+G183065	Psychology
+G197479	Psychology
+G180236	Interdisciplinary
+G156759	Environmental Research
+G104284	Respiratory Diseases
+G112661	Clinical Cardiovascular Research
+G154420	Endocrinology
+G174885	Physiology : other topics
+G185401	Infectious Diseases
+G104038	Psychology
+G105850	Psychology
+G67078	Medico-Social Problems of Youth
+G156398	Climatology. Atmospherical Chemistry, Aeronomy
+G117442	Molecular Biology
+G7885	Botany
+G137130	Psychology
+G146894	Neurology, Psychiatry
+G205182	Psychology
+G44888	Neurophysiology and Brain Research
+G57809	Neurophysiology and Brain Research
+G152361	Experimental Cancer Research
+G63753	Economics
+G45575	Immunology, Immunopathology
+G28612	Mental Disorders, Psychosomatic Diseases
+G131173	Science of management
+G31094	Swiss history
+G42036	General history (without pre-and early history)
+G2498	Geology
+G26355	Mineralogy
+G2728	Geology
+G2898	Geology
+G3097	Mineralogy
+G30973	Mineralogy
+G3592	Mineralogy
+G4031	Mineralogy
+G4486	Mineralogy
+G4755	Mineralogy
+G5571	Mineralogy
+G3363	Theoretical Physics
+G3364	Theoretical Physics
+G3570	Theoretical Physics
+G3797	Theoretical Physics
+G6380	Ecology
+G101583	Visual arts and Art history
+G109256	Visual arts and Art history
+G101595	Experimental Microbiology
+G116055	Experimental Microbiology
+G135808	Experimental Microbiology
+G10096	Engineering Sciences
+G133825	Cellular Biology, Cytology
+G160742	Experimental Cancer Research
+G138510	Infectious Diseases
+G180541	Infectious Diseases
+G197884	Anthropology, Primatology
+G129289	Education and learning sciences, subject-specific education
+G29145	Economics
+G67053	Sociology
+G109221	Botany
+G47215	Medical Microbiology
+G63775	Experimental Microbiology
+G100497	Pathophysiology
+G26500	Biochemistry
+G33807	Biochemistry
+G5819	Endocrinology
+G6560	Internal Medicine
+G7068	Internal Medicine
+G7793	Internal Medicine
+G8725	Biochemistry
+G113938	Economics
+G123122	Economics
+G135828	Economics
+G65717	Economics
+G109666	Other disciplines of Environmental Sciences
+G121861	Hydrology, Limnology, Glaciology
+G129491	Other disciplines of Environmental Sciences
+G137636	Hydrology, Limnology, Glaciology
+G160051	Hydrology, Limnology, Glaciology
+G169552	Hydrology, Limnology, Glaciology
+G202483	Hydrology, Limnology, Glaciology
+G56431	Fluid Dynamics
+G184906	Sociology
+G164072	Cellular Biology, Cytology
+G135728	Otorhinolaryngology
+G166743	Sociology
+G110997	Information Technology
+G25586	Information Technology
+G29053	Information Technology
+G33703	Information Technology
+G41671	Information Technology
+G107008	Hydrology, Limnology, Glaciology
+G142228	Other disciplines of Environmental Sciences
+G151538	Economics
+G174657	Physical Chemistry
+G44644	Ecology
+G5999	Molecular Biology
+G65658	Biophysics
+G100548	Condensed Matter Physics
+G101463	Condensed Matter Physics
+G103503	Material Sciences
+G112162	Material Sciences
+G121877	Material Sciences
+G137509	Condensed Matter Physics
+G140505	Material Sciences
+G56835	Material Sciences
+G61538	Condensed Matter Physics
+G61837	Material Sciences
+G64935	Material Sciences
+G122063	Material Sciences
+G126085	Material Sciences
+G141586	Material Sciences
+G155654	Material Sciences
+G50820	Clinical Pharmacology
+G113165	Immunology, Immunopathology
+G128813	Immunology, Immunopathology
+G58375	Science of management
+G59777	Education and learning sciences, subject-specific education
+G1184	Swiss history
+G1651	Ecclesiastical history
+G184	Swiss history
+G534	Swiss history
+G847	Swiss history
+G189310	Biomedical Engineering
+G169632	Economics
+G194005	Economics
+G35907	Geology
+G45131	Geology
+G45252	Mental Disorders, Psychosomatic Diseases
+G146777	Political science
+G4038	Organic Chemistry
+G4306	Organic Chemistry
+G128324	Other disciplines of Earth Sciences
+G185396	Paediatrics
+G103488	Palaeontology
+G61834	Palaeontology
+G156540	Psychology
+G117745	Mathematics
+G130050	Mathematics
+G140706	Mathematics
+G148810	Mathematics
+G166958	Information Technology
+G189942	Interdisciplinary
+G51307	Social geography and ecology
+G62602	Social geography and ecology
+G150768	Immunology, Immunopathology
+G154483	Immunology, Immunopathology
+G9034	Clinical Pharmacology
+G163998	Organic Chemistry
+G128740	Organic Chemistry
+G136245	Experimental Cancer Research
+G141945	Cellular Biology, Cytology
+G185898	Biochemistry
+G59673	Economics
+G164164	Religious studies, Theology
+G144395	General history (without pre-and early history)
+G62351	Other disciplines of Physics
+G151539	Experimental Microbiology
+G164289	Biochemistry
+G171630	Molecular Biology
+G38297	Physical Chemistry
+G4520	Inorganic Chemistry
+G5072	Inorganic Chemistry
+G5521	Inorganic Chemistry
+G7362	Environmental Toxicology
+G8252	Environmental Toxicology
+G9565	Environmental Toxicology
+G52464	Information Technology
+G59371	Information Technology
+G1421	Science of management
+G10704	Science of management
+G41960	Ethnology
+G128253	Political science
+G162693	Psychology
+G128894	Swiss history
+G164210	Philosophy
+G2399	Ecclesiastical history
+G38267	General history (without pre-and early history)
+G42724	Romance languages and literature
+G45773	Swiss history
+G56387	Philosophy
+G45548	Geochemistry
+G52265	Geochemistry
+G266	Science of management
+G177504	Infectious Diseases
+G126844	Information Technology
+G153565	Information Technology
+G160663	Neurophysiology and Brain Research
+G183525	Cellular Biology, Cytology
+G117086	Experimental Microbiology
+G105513	Archaeology
+G107725	Archaeology
+G1459	Swiss history
+G38864	Swiss history
+G64934	Archaeology
+G67432	Swiss history
+G46088	Experimental Microbiology
+G10375	Public Health and Health Services
+G10301	Geology
+G2501	Inorganic Chemistry
+G26479	Mineralogy
+G2672	Mineralogy
+G2789	Mineralogy
+G2944	Inorganic Chemistry
+G30155	Mineralogy
+G31182	Mineralogy
+G3320	Inorganic Chemistry
+G35991	Mineralogy
+G3739	Inorganic Chemistry
+G3766	Mineralogy
+G4226	Mineralogy
+G4293	Inorganic Chemistry
+G4700	Inorganic Chemistry
+G4771	Mineralogy
+G5286	Mineralogy
+G45830	Endocrinology
+G7052	Ophthalmology
+G7936	Clinical Endocrinology
+G128037	Condensed Matter Physics
+G33838	German and English languages and literature
+G39461	German and English languages and literature
+G49233	German and English languages and literature
+G160703	Experimental Microbiology
+G177127	Experimental Microbiology
+G205756	Other disciplines of Environmental Sciences
+G25383	Other disciplines of Engineering Sciences
+G8112	Botany
+G137475	Condensed Matter Physics
+G107989	Neurophysiology and Brain Research
+G5615	Microelectronics. Optoelectronics
+G193039	Paediatrics
+G62620	Neurophysiology and Brain Research
+G149752	Neurology, Psychiatry
+G166827	Neurology, Psychiatry
+G25324	Cellular Biology, Cytology
+G6376	Endocrinology
+G6923	Endocrinology
+G7744	Endocrinology
+G8751	Endocrinology
+G27133	Physical Chemistry
+G28586	Surgery
+G29836	Material Sciences
+G37645	Material Sciences
+G6388	Structural Research
+G62310	Other disciplines of Engineering Sciences
+G25316	Clinical Endocrinology
+G29863	Clinical Endocrinology
+G39427	Clinical Endocrinology
+G52724	Clinical Endocrinology
+G63629	Clinical Endocrinology
+G8997	Clinical Endocrinology
+G127480	Neurophysiology and Brain Research
+G105467	Civil Engineering
+G112048	Civil Engineering
+G122181	Civil Engineering
+G28939	Civil Engineering
+G39507	Civil Engineering
+G45732	Civil Engineering
+G4766	Civil Engineering
+G5265	Civil Engineering
+G56438	Civil Engineering
+G61694	Civil Engineering
+G68093	Civil Engineering
+G8658	Oral Preventive Medicine
+G100262	Astronomy, Astrophysics and Space Sciences
+G107856	Astronomy, Astrophysics and Space Sciences
+G113566	Astronomy, Astrophysics and Space Sciences
+G117400	Astronomy, Astrophysics and Space Sciences
+G121773	Astronomy, Astrophysics and Space Sciences
+G124770	Astronomy, Astrophysics and Space Sciences
+G127262	Astronomy, Astrophysics and Space Sciences
+G128722	Astronomy, Astrophysics and Space Sciences
+G130454	Astronomy, Astrophysics and Space Sciences
+G132763	Astronomy, Astrophysics and Space Sciences
+G133764	Astronomy, Astrophysics and Space Sciences
+G137719	Astronomy, Astrophysics and Space Sciences
+G140442	Astronomy, Astrophysics and Space Sciences
+G140649	Astronomy, Astrophysics and Space Sciences
+G141881	Astronomy, Astrophysics and Space Sciences
+G147475	Astronomy, Astrophysics and Space Sciences
+G150780	Astronomy, Astrophysics and Space Sciences
+G152721	Astronomy, Astrophysics and Space Sciences
+G160457	Astronomy, Astrophysics and Space Sciences
+G160655	Astronomy, Astrophysics and Space Sciences
+G166916	Astronomy, Astrophysics and Space Sciences
+G49355	Astronomy, Astrophysics and Space Sciences
+G55700	Astronomy, Astrophysics and Space Sciences
+G56430	Astronomy, Astrophysics and Space Sciences
+G63737	Astronomy, Astrophysics and Space Sciences
+G145128	Methods of Epidemiology and Preventive Medicine
+G133076	Biomedical Engineering
+G105378	Prehistory
+G1361	Prehistory
+G36213	Archaeology
+G40305	Prehistory
+G52654	Prehistory
+G56844	Prehistory
+G107012	Hydrology, Limnology, Glaciology
+G164250	Pharmacology, Pharmacy
+G7199	Immunology, Immunopathology
+G113020	Organic Chemistry
+G128746	Organic Chemistry
+G131133	Organic Chemistry
+G139117	Organic Chemistry
+G139899	Organic Chemistry
+G144953	Organic Chemistry
+G170744	Organic Chemistry
+G173720	Interdisciplinary
+G53258	Organic Chemistry
+G56415	Inorganic Chemistry
+G9221	Experimental Microbiology
+G166017	Ecology
+G185437	Arts
+G207845	Visual arts and Art history
+G3020	Geophysics
+G3537	Geophysics
+G65605	Physics
+G185005	Civil Engineering
+G62417	Molecular Biology
+G154239	Romance languages and literature
+G173670	Romance languages and literature
+G112020	Swiss history
+G116034	Swiss history
+G132484	Other disciplines of Environmental Sciences
+G154419	Swiss history
+G113359	Legal sciences
+G52990	Methods of Epidemiology and Preventive Medicine
+G66515	Romance languages and literature
+G66484	General history (without pre-and early history)
+G101467	Other disciplines of Engineering Sciences
+G111636	Other disciplines of Engineering Sciences
+G25716	Pharmacology, Pharmacy
+G33598	Physiology : other topics
+G39435	Molecular Biology
+G40060	Physiology : other topics
+G43384	Physiology : other topics
+G61966	Physiology : other topics
+G25807	Other disciplines of Engineering Sciences
+G190574	Ecology
+G167149	Information Technology
+G189972	Interdisciplinary
+G5938	Pharmacology, Pharmacy
+G6469	Pharmacology, Pharmacy
+G62314	Humanities and Social Sciences
+G137346	Particle Physics
+G147935	General history (without pre-and early history)
+G6575	Environmental Toxicology
+G33754	Religious studies, Theology
+G37301	Religious studies, Theology
+G40550	Religious studies, Theology
+G46800	Philosophy
+G100	General history (without pre-and early history)
+G601	General history (without pre-and early history)
+G107711	Astronomy, Astrophysics and Space Sciences
+G164031	Astronomy, Astrophysics and Space Sciences
+G166919	Astronomy, Astrophysics and Space Sciences
+G173596	Astronomy, Astrophysics and Space Sciences
+G193826	Interdisciplinary
+G67401	Astronomy, Astrophysics and Space Sciences
+G112284	Geophysics
+G132196	Geology
+G143467	Geophysics
+G149385	Geology
+G163153	Geophysics
+G169055	Geology
+G43444	Geophysics
+G50763	Geophysics
+G55559	Geology
+G63391	Geology
+G68158	Geophysics
+G118347	Neurology, Psychiatry
+G110977	Material Sciences
+G112541	Psychology
+G120625	Psychology
+G122613	Psychology
+G130432	Psychology
+G133004	Psychology
+G145197	Psychology
+G147614	Psychology
+G147634	Psychology
+G162724	Psychology
+G45549	Neurophysiology and Brain Research
+G131204	Physiology : other topics
+G133215	Physiology : other topics
+G138691	Other languages and literature
+G157265	General history (without pre-and early history)
+G161159	General history (without pre-and early history)
+G168429	General history (without pre-and early history)
+G2746	Civil Engineering
+G2915	Civil Engineering
+G1474	German and English languages and literature
+G40819	German and English languages and literature
+G46887	Fluid Dynamics
+G30888	Experimental Microbiology
+G47075	Biophysics
+G58759	Biophysics
+G64041	Pathophysiology
+G136	Archaeology
+G27525	Economics
+G150343	General history (without pre-and early history)
+G112529	Surgery
+G9564	Medico-Social Problems of the Elderly
+G150814	Biophysics
+G10839	Biochemistry
+G5690	Botany
+G7277	Botany
+G8312	Biochemistry
+G8736	Botany
+G62179	Archaeology
+G38162	Political science
+G120795	Medico-Social Problems of the Elderly
+G135035	Legal sciences
+G138525	Geriatrics
+G139362	Geriatrics
+G163535	Public Health and Health Services
+G166043	Legal sciences
+G121328	Molecular Biology
+G127218	Molecular Biology
+G139230	Molecular Biology
+G141735	Molecular Biology
+G182880	Molecular Biology
+G183447	Public Health and Health Services
+G100114	Particle Physics
+G100115	Particle Physics
+G100385	Particle Physics
+G103280	Particle Physics
+G103285	Particle Physics
+G104030	Particle Physics
+G107471	Particle Physics
+G107472	Particle Physics
+G107966	Particle Physics
+G111727	Particle Physics
+G111728	Particle Physics
+G111989	Particle Physics
+G115960	Particle Physics
+G115962	Particle Physics
+G116525	Particle Physics
+G119751	Particle Physics
+G124377	Particle Physics
+G124379	Particle Physics
+G124896	Particle Physics
+G129653	Particle Physics
+G134610	Particle Physics
+G134620	Particle Physics
+G141302	Particle Physics
+G146730	Particle Physics
+G45759	Particle Physics
+G52574	Particle Physics
+G59161	Particle Physics
+G59324	Particle Physics
+G59397	Particle Physics
+G66670	Particle Physics
+G66677	Particle Physics
+G66924	Particle Physics
+G171830	Ancient history and Classical studies
+G1005	Romance languages and literature
+G2471	Ethnology
+G26548	Ethnology
+G487	Romance languages and literature
+G654	Romance languages and literature
+G746	Romance languages and literature
+G83	Other languages and literature
+G26428	Clinical Pathophysiology
+G33543	Clinical Pathophysiology
+G43448	Clinical Pathophysiology
+G7325	Clinical Endocrinology
+G32401	Molecular Biology
+G42536	Clinical Pathophysiology
+G53854	Clinical Pathophysiology
+G205975	Interdisciplinary
+G107866	Geology
+G26433	Mineralogy
+G31082	Geology
+G31234	Mineralogy
+G52742	Geophysics
+G59401	Geophysics
+G67080	Geology
+G167192	Infectious Diseases
+G156641	Material Sciences
+G182948	Cellular Biology, Cytology
+G117392	Biochemistry
+G133864	Experimental Cancer Research
+G141960	Endocrinology
+G157752	Experimental Cancer Research
+G205625	Physiology : other topics
+G134520	Archaeology
+G64592	Prehistory
+G107420	Fluid Dynamics
+G120522	Clinical Cardiovascular Research
+G160107	Neurology, Psychiatry
+G69148	Sociology
+G177346	Agricultural and Forestry Sciences
+G111076	Occupational Medicine, Ergonomy
+G10213	Humanities and Social Sciences
+G10394	Sociology
+G27516	Sociology
+G62306	Theoretical Physics
+G183323	Geochemistry
+G204491	Geology
+G150776	Material Sciences
+G170748	Material Sciences
+G177011	Mechanical Engineering
+G4628	Condensed Matter Physics
+G5467	Condensed Matter Physics
+G110849	Condensed Matter Physics
+G1272	Education and learning sciences, subject-specific education
+G63893	Molecular Biology
+G110898	Social geography and ecology
+G55085	Political science
+G129073	Political science
+G182897	Political science
+G10575	Education and learning sciences, subject-specific education
+G160347	Microelectronics. Optoelectronics
+G113281	Cellular Biology, Cytology
+G151512	Medical Microbiology
+G111130	Geochemistry
+G128089	Geochemistry
+G160512	Geochemistry
+G62396	Geochemistry
+G164095	Pharmacology, Pharmacy
+G128808	Immunology, Immunopathology
+G117831	Ecology
+G128854	Agricultural and Forestry Sciences
+G6537	Clinical Pathophysiology
+G7627	Gynaecology
+G8529	Gynaecology
+G52210	Information Technology
+G57820	Agricultural and Forestry Sciences
+G119905	Clinical Immunology and Immunopathology
+G138459	Physiology : other topics
+G166765	Human Ecology
+G51445	Social geography and ecology
+G130578	Architecture and Social urban science
+G62353	Ecology
+G108787	Clinical Immunology and Immunopathology
+G147662	Immunology, Immunopathology
+G47296	Cellular Biology, Cytology
+G50329	Immunology, Immunopathology
+G62091	Medical Microbiology
+G172718	Experimental Cancer Research
+G133523	Legal sciences
+G251	German and English languages and literature
+G32440	Mental Disorders, Psychosomatic Diseases
+G49844	Neurology, Psychiatry
+G162806	Education and learning sciences, subject-specific education
+G49205	Legal sciences
+G58901	Legal sciences
+G35977	Biophysics
+G162199	Information Technology
+G33061	Mathematics
+G36173	Mathematics
+G39578	Mathematics
+G49732	Information Technology
+G53902	Information Technology
+G59966	Mathematics
+G160637	Condensed Matter Physics
+G113674	Legal sciences
+G35051	Economics
+G116767	Music, Theatre
+G143861	Music, Theatre
+G147014	Music, Theatre
+G155444	Music, Theatre
+G2788	Geophysics
+G25340	Other disciplines of Physics
+G104531	Diseases of Bones and Joints
+G52927	Surgery
+G61911	Surgery
+G145300	Condensed Matter Physics
+G149122	Theoretical Physics
+G115613	Botany
+G28169	Political science
+G1489	Prehistory
+G25376	Visual arts and Art history
+G61348	Romance languages and literature
+G145668	Genetics
+G40350	Cellular Biology, Cytology
+G2593	Inorganic Chemistry
+G3023	Inorganic Chemistry
+G3494	Inorganic Chemistry
+G3873	Inorganic Chemistry
+G3935	Inorganic Chemistry
+G124752	Mathematics
+G206161	Social geography and ecology
+G61135	Agricultural Engineering
+G62258	Condensed Matter Physics
+G105339	Nuclear Physics
+G113507	Nuclear Physics
+G121902	Nuclear Physics
+G122113	Nuclear Physics
+G128735	Nuclear Physics
+G128949	Astronomy, Astrophysics and Space Sciences
+G137532	Nuclear Physics
+G143665	Inorganic Chemistry
+G156636	Nuclear Physics
+G175653	Nuclear Physics
+G37483	Material Sciences
+G41890	Material Sciences
+G53784	Nuclear Physics
+G56629	Nuclear Physics
+G61902	Nuclear Physics
+G68018	Nuclear Physics
+G37839	Hydrology, Limnology, Glaciology
+G111771	Medical Statistics
+G42315	Environmental Toxicology
+G52938	Occupational Medicine, Ergonomy
+G116532	Embryology, Developmental Biology
+G129352	Material Sciences
+G130678	Other disciplines of Engineering Sciences
+G37967	Cellular Biology, Cytology
+G109509	Other disciplines of Physics
+G119908	Other disciplines of Physics
+G10696	Humanities and Social Sciences
+G10700	Humanities and Social Sciences
+G30227	Archaeology
+G163342	Cancer
+G137125	Occupational Medicine, Ergonomy
+G172445	Other disciplines of Engineering Sciences
+G160381	Political science
+G164209	Other disciplines of Environmental Sciences
+G174533	Psychology
+G53509	Theatre and Cinema
+G100132	Political science
+G101005	Political science
+G103295	Political science
+G108499	Political science
+G111972	Romance languages and literature
+G110912	Philosophy
+G65632	Philosophy
+G182209	Science of management
+G160078	Material Sciences
+G169277	Sociology
+G43700	Theoretical Physics
+G204378	Philosophy
+G2264	Legal sciences
+G139296	Sociology
+G155195	Sociology
+G141602	Veterinary Medicine
+G182895	Physical Chemistry
+G30555	Physics
+G103773	Neurophysiology and Brain Research
+G189448	Plasma Physics
+G103454	Mathematics
+G111737	Mathematics
+G40742	Mathematics
+G43526	Mathematics
+G50263	Mathematics
+G66779	Mathematics
+G128384	Rehabilitation
+G35886	Experimental Cancer Research
+G145074	Psychology
+G149670	Information Technology
+G32033	Biophysics
+G100789	Surgery
+G139304	Internal Medicine
+G167356	Public Health and Health Services
+G43699	Biology and Medicine
+G47122	Addictive Diseases
+G52954	Gynaecology
+G64815	Clinical Cardiovascular Research
+G201469	Particle Physics
+G201480	Particle Physics
+G36624	Physical Chemistry
+G43381	Physical Chemistry
+G46898	Physical Chemistry
+G55762	Physical Chemistry
+G135395	Climatology. Atmospherical Chemistry, Aeronomy
+G159938	Climatology. Atmospherical Chemistry, Aeronomy
+G29858	Genetics
+G46782	Neurology, Psychiatry
+G128782	Cardiovascular Research
+G141585	Legal sciences
+G107728	Sociology
+G156149	Theatre and Cinema
+G163160	Sociology
+G177360	Sociology
+G57379	Philosophy
+G30835	Nuclear Physics
+G33609	Nuclear Physics
+G37356	Nuclear Physics
+G10661	Humanities and Social Sciences
+G172453	Other disciplines of Environmental Sciences
+G62250	Molecular Biology
+G62638	Biochemistry
+G49301	Hydrology, Limnology, Glaciology
+G162170	Philosophy
+G2631	Particle Physics
+G2812	Particle Physics
+G3058	Particle Physics
+G3265	Particle Physics
+G111919	Cellular Biology, Cytology
+G112348	Ethnology
+G152034	Political science
+G177591	Political science
+G167518	Psychology
+G48412	Ethnology
+G171014	Architecture and Social urban science
+G112191	Information Technology
+G153169	Information Technology
+G130648	Economics
+G147668	Economics
+G160648	Economics
+G111909	Political science
+G154070	Information Technology
+G117250	Theatre and Cinema
+G205559	Clinical Immunology and Immunopathology
+G2761	Astronomy, Astrophysics and Space Sciences
+G33682	Astronomy, Astrophysics and Space Sciences
+G40654	Astronomy, Astrophysics and Space Sciences
+G5442	Astronomy, Astrophysics and Space Sciences
+G65650	Environmental Sciences
+G104	Legal sciences
+G1513	Legal sciences
+G46433	Political science
+G59159	Legal sciences
+G885	Legal sciences
+G150823	Structural Research
+G55895	Structural Research
+G122679	Methods of Epidemiology and Preventive Medicine
+G125486	Public Health and Health Services
+G139467	Addictive Diseases
+G148493	Addictive Diseases
+G143991	Experimental Cancer Research
+G42900	Immunology, Immunopathology
+G55155	Experimental Cancer Research
+G8275	Clinical Immunology and Immunopathology
+G9310	Clinical Immunology and Immunopathology
+G139313	Internal Medicine
+G113491	Particle Physics
+G117714	Particle Physics
+G121888	Particle Physics
+G132537	Particle Physics
+G144536	Particle Physics
+G26550	Particle Physics
+G28982	Particle Physics
+G31120	Particle Physics
+G33951	Particle Physics
+G37331	Particle Physics
+G43341	Particle Physics
+G45669	Particle Physics
+G47158	Particle Physics
+G4717	Particle Physics
+G4959	Nuclear Physics
+G50855	Particle Physics
+G5283	Nuclear Physics
+G53773	Particle Physics
+G5557	Particle Physics
+G56773	Particle Physics
+G61790	Particle Physics
+G65094	Particle Physics
+G152430	Science of management
+G128040	Theoretical Physics
+G183529	Molecular Biology
+G199110	Embryology, Developmental Biology
+G34234	Climatology. Atmospherical Chemistry, Aeronomy
+G39484	Ecology
+G61164	Immunology, Immunopathology
+G112063	Material Sciences
+G119957	Material Sciences
+G39660	Fluid Dynamics
+G112695	Ecclesiastical history
+G111135	Particle Physics
+G30135	Pharmacology, Pharmacy
+G9522	Environmental Toxicology
+G65149	Surgery
+G157143	Other disciplines of Environmental Sciences
+G183310	Organic Chemistry
+G45627	Other disciplines of Engineering Sciences
+G110940	Pharmacology, Pharmacy
+G62192	Ancient history and Classical studies
+G46016	Medical Microbiology
+G10887	Humanities and Social Sciences
+G7513	Ecology
+G164761	Embryology, Developmental Biology
+G146804	Internal Medicine
+G170755	Inorganic Chemistry
+G198127	Organic Chemistry
+G205330	Physical Chemistry
+G101589	Theoretical Physics
+G109282	Theoretical Physics
+G49857	Congenital Disorders
+G204838	Ecology
+G141636	German and English languages and literature
+G136644	Material Sciences
+G42006	Agricultural and Forestry Sciences
+G55479	Biomedical Engineering
+G160671	Communication sciences
+G156787	Economics
+G160182	Condensed Matter Physics
+G169515	Condensed Matter Physics
+G1859	Legal sciences
+G1904	Political science
+G25581	Economics
+G47204	Experimental Cancer Research
+G5732	Immunology, Immunopathology
+G6693	Immunology, Immunopathology
+G7545	Experimental Cancer Research
+G8109	Experimental Cancer Research
+G9180	Experimental Cancer Research
+G40705	Electrical Engineering
+G47172	Electrical Engineering
+G54054	Other disciplines of Engineering Sciences
+G56030	Electrical Engineering
+G105494	Physical Chemistry
+G68163	Physical Chemistry
+G155445	Education and learning sciences, subject-specific education
+G619	Prehistory
+G65728	Astronomy, Astrophysics and Space Sciences
+G127538	Neurophysiology and Brain Research
+G44047	Experimental Medicine
+G52782	Neurology, Psychiatry
+G63236	Medical Microbiology
+G101799	Ecclesiastical history
+G113981	Ecclesiastical history
+G193959	Political science
+G164207	Embryology, Developmental Biology
+G143995	Hydrology, Limnology, Glaciology
+G38089	Economics
+G3442	Inorganic Chemistry
+G58855	Inorganic Chemistry
+G63056	Social geography and ecology
+G192438	Psychology
+G135782	Nutritional Research, Vitaminology
+G8674	Ethology
+G45354	Information Technology
+G116717	Information Technology
+G132702	Electrical Engineering
+G135105	Other disciplines of Engineering Sciences
+G157249	Biomedical Engineering
+G160207	Diseases of Bones and Joints
+G185543	Other disciplines of Engineering Sciences
+G107531	Environmental Research
+G141853	Architecture and Social urban science
+G160814	Particle Physics
+G10493	Education and learning sciences, subject-specific education
+G10732	Education and learning sciences, subject-specific education
+G57562	Material Sciences
+G2534	Inorganic Chemistry
+G27570	Inorganic Chemistry
+G3128	Inorganic Chemistry
+G3561	Inorganic Chemistry
+G3963	Inorganic Chemistry
+G4983	Inorganic Chemistry
+G130441	Embryology, Developmental Biology
+G166420	Economics
+G119879	Ecology
+G133067	Ecology
+G136184	Botany
+G149807	Ecology
+G51598	Organic Chemistry
+G137458	Physical Chemistry
+G149843	General history (without pre-and early history)
+G117360	Organic Chemistry
+G126268	Condensed Matter Physics
+G128747	Physical Chemistry
+G141825	Physical Chemistry
+G150760	Organic Chemistry
+G157687	Inorganic Chemistry
+G157777	Inorganic Chemistry
+G25567	Climatology. Atmospherical Chemistry, Aeronomy
+G27640	Ecology
+G27670	Social geography and ecology
+G30094	Social geography and ecology
+G30197	Agricultural and Forestry Sciences
+G32558	Pedology
+G32567	Environmental Research
+G33410	Climatology. Atmospherical Chemistry, Aeronomy
+G39685	Ecology
+G44783	Environmental Sciences
+G44551	Experimental Microbiology
+G57836	Experimental Microbiology
+G57837	Experimental Microbiology
+G6359	Surgery
+G62223	Education and learning sciences, subject-specific education
+G141668	Material Sciences
+G155736	Material Sciences
+G137426	Climatology. Atmospherical Chemistry, Aeronomy
+G113808	Information Technology
+G179182	Education and learning sciences, subject-specific education
+G125135	Psychology
+G130358	Architecture and Social urban science
+G139235	Psychology
+G139936	Particle Physics
+G140910	Information Technology
+G144992	Other disciplines of Engineering Sciences
+G150828	Structural Research
+G159968	Information Technology
+G171656	Music, Theatre
+G185897	Neurophysiology and Brain Research
+G189989	Interdisciplinary
+G138361	Diseases of Bones and Joints
+G10646	Civil Engineering
+G49829	Biomedical Engineering
+G55651	Biomedical Engineering
+G111679	Other disciplines of Engineering Sciences
+G119788	Other disciplines of Engineering Sciences
+G137577	Chemical Engineering
+G146237	Chemical Engineering
+G119292	Education and learning sciences, subject-specific education
+G165550	Other disciplines of Physics
+G162297	Condensed Matter Physics
+G103878	Hydrology, Limnology, Glaciology
+G111730	Hydrology, Limnology, Glaciology
+G30923	Hydrology, Limnology, Glaciology
+G33363	Climatology. Atmospherical Chemistry, Aeronomy
+G37621	Hydrology, Limnology, Glaciology
+G39145	Hydrology, Limnology, Glaciology
+G7039	Medical Microbiology
+G8134	Medical Microbiology
+G8761	Medical Microbiology
+G137285	General history (without pre-and early history)
+G153079	General history (without pre-and early history)
+G67026	Swiss history
+G33902	Clinical Pathophysiology
+G6137	Immunology, Immunopathology
+G6718	Biochemistry
+G173450	Philosophy
+G30911	Geophysics
+G29324	Political science
+G64423	Sociology
+G3768	Mathematics
+G4875	Mathematics
+G106998	Hydrology, Limnology, Glaciology
+G104010	Hydrology, Limnology, Glaciology
+G113503	Hydrology, Limnology, Glaciology
+G119721	Hydrology, Limnology, Glaciology
+G119781	Hydrology, Limnology, Glaciology
+G127197	Hydrology, Limnology, Glaciology
+G153927	Civil Engineering
+G162444	Hydrology, Limnology, Glaciology
+G162502	Hydrology, Limnology, Glaciology
+G34232	Climatology. Atmospherical Chemistry, Aeronomy
+G63770	Hydrology, Limnology, Glaciology
+G120631	Surgery
+G32228	Education and learning sciences, subject-specific education
+G127962	Economics
+G177106	Cellular Biology, Cytology
+G168980	Neurophysiology and Brain Research
+G155433	Experimental Cancer Research
+G46295	Biochemistry
+G49416	Biophysics
+G54010	Cellular Biology, Cytology
+G59031	Internal Medicine
+G27486	Economics
+G45061	Architecture and Social urban science
+G39501	Particle Physics
+G4384	Condensed Matter Physics
+G134989	Health
+G26214	Other disciplines of Physics
+G28926	Other disciplines of Physics
+G28978	Material Sciences
+G30925	Other disciplines of Physics
+G33696	Other disciplines of Physics
+G3394	Other disciplines of Physics
+G34085	Material Sciences
+G3505	Other disciplines of Physics
+G3567	Other disciplines of Physics
+G37495	Material Sciences
+G3830	Other disciplines of Physics
+G3981	Other disciplines of Physics
+G4334	Other disciplines of Physics
+G4464	Other disciplines of Physics
+G4682	Other disciplines of Physics
+G4930	Other disciplines of Physics
+G5054	Material Sciences
+G5254	Other disciplines of Physics
+G5505	Other disciplines of Physics
+G5546	Material Sciences
+G160667	Oceanography
+G204852	Civil Engineering
+G122696	Information Technology
+G130224	Information Technology
+G132167	Information Technology
+G147693	Information Technology
+G109948	Gynaecology
+G36593	Inorganic Chemistry
+G57479	Inorganic Chemistry
+G113970	Medical Statistics
+G153437	Molecular Biology
+G183149	Science of management
+G197485	Science of management
+G65395	Botany
+G116917	Architecture and Social urban science
+G45327	Information Technology
+G302	Philosophy
+G743	Philosophy
+G6447	Structural Research
+G59460	Geophysics
+G169848	Paediatrics
+G53901	Mental Disorders, Psychosomatic Diseases
+G135807	Clinical Cardiovascular Research
+G125744	Physiology : other topics
+G158771	Physiology : other topics
+G30785	Clinical Pathophysiology
+G39737	Clinical Pharmacology
+G46523	Physiology : other topics
+G65397	Physiology : other topics
+G8571	Clinical Pathophysiology
+G9486	Clinical Pathophysiology
+G122221	Experimental Cancer Research
+G43244	Experimental Cancer Research
+G2945	Material Sciences
+G116433	Clinical Cardiovascular Research
+G122366	Psychology
+G132023	Psychology
+G156155	Psychology
+G35701	Sociology
+G37604	Psychology
+G43160	Psychology
+G47751	Sociology
+G58534	Sociology
+G58536	Sociology
+G68261	Sociology
+G42071	Dermatology
+G124114	Neurology, Psychiatry
+G146886	Geochemistry
+G170193	Neurophysiology and Brain Research
+G123028	Hydrology, Limnology, Glaciology
+G103697	Particle Physics
+G103702	Particle Physics
+G107560	Particle Physics
+G107562	Particle Physics
+G112169	Particle Physics
+G112174	Particle Physics
+G112246	Particle Physics
+G116632	Particle Physics
+G116726	Particle Physics
+G116737	Particle Physics
+G119808	Particle Physics
+G119967	Particle Physics
+G119968	Particle Physics
+G120262	Particle Physics
+G124439	Particle Physics
+G125035	Particle Physics
+G125293	Particle Physics
+G129890	Particle Physics
+G130045	Particle Physics
+G130202	Particle Physics
+G130218	Particle Physics
+G134622	Particle Physics
+G134940	Particle Physics
+G135989	Particle Physics
+G141096	Particle Physics
+G141288	Particle Physics
+G141290	Particle Physics
+G141547	Particle Physics
+G147468	Particle Physics
+G147470	Particle Physics
+G152784	Particle Physics
+G154217	Particle Physics
+G154222	Particle Physics
+G160433	Particle Physics
+G160434	Particle Physics
+G166208	Particle Physics
+G166914	Particle Physics
+G166925	Particle Physics
+G173598	Particle Physics
+G173600	Particle Physics
+G41807	Particle Physics
+G45454	Particle Physics
+G49517	Particle Physics
+G52604	Particle Physics
+G53293	Particle Physics
+G170176	Other disciplines of Environmental Sciences
+G129833	Mechanical Engineering
+G143968	Mechanical Engineering
+G59103	Neurophysiology and Brain Research
+G151548	Molecular Biology
+G40001	Embryology, Developmental Biology
+G6687	Molecular Biology
+G7163	Molecular Biology
+G8400	Genetics
+G122442	Biochemistry
+G122686	Biochemistry
+G141832	Biochemistry
+G150766	Biophysics
+G180345	Interdisciplinary
+G129547	Methods of Epidemiology and Preventive Medicine
+G143252	Theatre and Cinema
+G107387	Climatology. Atmospherical Chemistry, Aeronomy
+G109189	Climatology. Atmospherical Chemistry, Aeronomy
+G119612	Climatology. Atmospherical Chemistry, Aeronomy
+G137635	Other disciplines of Environmental Sciences
+G155906	Other disciplines of Physics
+G44603	Climatology. Atmospherical Chemistry, Aeronomy
+G107331	German and English languages and literature
+G47622	Surgery
+G58663	Clinical Medicine
+G6305	Clinical Cardiovascular Research
+G27822	Neurophysiology and Brain Research
+G6036	Neurophysiology and Brain Research
+G8741	Neurophysiology and Brain Research
+G66467	General history (without pre-and early history)
+G128031	Botany
+G152473	Endocrinology
+G38249	Ecology
+G44774	Other disciplines of Environmental Sciences
+G58272	Other disciplines of Environmental Sciences
+G58284	Political science
+G65596	Agricultural Engineering
+G117447	Embryology, Developmental Biology
+G174258	General history (without pre-and early history)
+G180545	Electrical Engineering
+G147428	Material Sciences
+G159198	Other disciplines of Physics
+G189924	Interdisciplinary
+G52891	Otorhinolaryngology
+G68282	Neurophysiology and Brain Research
+G131971	Civil Engineering
+G149102	Civil Engineering
+G173412	Architecture and Social urban science
+G179095	Architecture and Social urban science
+G43404	Mathematics
+G5032	Mathematics
+G55637	Other disciplines of Engineering Sciences
+G5566	Mathematics
+G58977	Mathematics
+G63848	Mathematics
+G128124	Cellular Biology, Cytology
+G149734	Psychology
+G67197	Cardiovascular Research
+G121322	Molecular Biology
+G122552	Molecular Biology
+G137065	Molecular Biology
+G189910	Interdisciplinary
+G27701	Prehistory
+G162807	Other disciplines of Engineering Sciences
+G64332	Science of management
+G101698	Other languages and literature
+G120133	Religious studies, Theology
+G122504	Cardiovascular Research
+G42486	Immunology, Immunopathology
+G49605	Immunology, Immunopathology
+G52844	Infectious Diseases
+G1577	Ecclesiastical history
+G1870	General history (without pre-and early history)
+G2245	Ecclesiastical history
+G170794	Molecular Biology
+G177086	Cellular Biology, Cytology
+G183393	Cellular Biology, Cytology
+G10359	Economics
+G131273	Biomedical Engineering
+G138122	Inorganic Chemistry
+G143667	Biomedical Engineering
+G159783	Biomedical Engineering
+G167577	Organic Chemistry
+G45262	Other languages and literature
+G103522	Information Technology
+G64984	Information Technology
+G6252	Embryology, Developmental Biology
+G7428	Embryology, Developmental Biology
+G109255	Astronomy, Astrophysics and Space Sciences
+G115890	Astronomy, Astrophysics and Space Sciences
+G2767	Astronomy, Astrophysics and Space Sciences
+G49343	Astronomy, Astrophysics and Space Sciences
+G53060	Astronomy, Astrophysics and Space Sciences
+G58827	Astronomy, Astrophysics and Space Sciences
+G66875	Astronomy, Astrophysics and Space Sciences
+G139776	General history (without pre-and early history)
+G176315	Information Technology
+G35908	Physical Chemistry
+G3807	Physical Chemistry
+G41825	Physical Chemistry
+G44060	Physical Chemistry
+G4652	Condensed Matter Physics
+G28736	Geriatrics
+G7365	Geriatrics
+G108176	Paediatrics
+G139303	Paediatrics
+G143754	Chemical Engineering
+G160780	Molecular Biology
+G105359	Sociology
+G109692	Sociology
+G113598	Sociology
+G1138	Psychology
+G115928	Sociology
+G44074	Neurophysiology and Brain Research
+G53119	Psychology
+G61869	Geriatrics
+G625	Psychology
+G695	Religious studies, Theology
+G6105	Clinical Immunology and Immunopathology
+G54000	Information Technology
+G59169	Information Technology
+G138032	Economics
+G46003	Neurology, Psychiatry
+G154511	Geophysics
+G157133	Geophysics
+G172508	Geophysics
+G197369	Geophysics
+G1365	Visual arts and Art history
+G2286	Visual arts and Art history
+G172751	Romance languages and literature
+G139260	Cellular Biology, Cytology
+G6618	Public Health and Health Services
+G7971	Surgery
+G198632	Interdisciplinary
+G103853	Paediatrics
+G120437	Paediatrics
+G130353	Social geography and ecology
+G147622	Social geography and ecology
+G111872	Legal sciences
+G156901	Romance languages and literature
+G173917	Romance languages and literature
+G27490	Clinical Immunology and Immunopathology
+G31316	Internal Medicine
+G36278	Pathophysiology
+G42431	Clinical Immunology and Immunopathology
+G6596	Cardiovascular Diseases
+G7375	Cancer
+G117756	Information Technology
+G129607	Information Technology
+G130326	Genetics
+G133797	Molecular Biology
+G51797	Clinical Medicine
+G128704	Other disciplines of Physics
+G160500	Social geography and ecology
+G130135	Political science
+G207585	Political science
+G10334	Education and learning sciences, subject-specific education
+G30950	Molecular Biology
+G108795	Surgery
+G134267	Clinical Immunology and Immunopathology
+G148512	Clinical Immunology and Immunopathology
+G167048	Organic Chemistry
+G173545	Internal Medicine
+G177522	Clinical Immunology and Immunopathology
+G201385	Clinical Immunology and Immunopathology
+G64085	Neurophysiology and Brain Research
+G152397	Condensed Matter Physics
+G139968	Surgery
+G153268	Psychology
+G118625	Philosophy
+G165738	Philosophy
+G141388	Psychology
+G162948	Political science
+G187219	Cellular Biology, Cytology
+G162384	German and English languages and literature
+G101569	Condensed Matter Physics
+G109468	Condensed Matter Physics
+G117621	Condensed Matter Physics
+G128769	Condensed Matter Physics
+G53281	Condensed Matter Physics
+G57126	Condensed Matter Physics
+G164241	Mathematics
+G204315	Other disciplines of Earth Sciences
+G133383	Other languages and literature
+G173105	Education and learning sciences, subject-specific education
+G28049	Condensed Matter Physics
+G110917	Economics
+G34137	Structural Research
+G40676	Structural Research
+G66564	Environmental Toxicology
+G33990	Information Technology
+G36522	Information Technology
+G39567	Information Technology
+G42248	Information Technology
+G45728	Information Technology
+G49509	Information Technology
+G63744	Experimental Cancer Research
+G54073	Hydrology, Limnology, Glaciology
+G53697	Theoretical Physics
+G56803	Theoretical Physics
+G61901	Theoretical Physics
+G65045	Theoretical Physics
+G124796	Information Technology
+G10281	Material Sciences
+G141311	Technical Physics
+G141312	Technical Physics
+G143782	Material Sciences
+G149137	Philosophy
+G106996	Hydrology, Limnology, Glaciology
+G49039	Fluid Dynamics
+G2683	Theoretical Physics
+G2955	Theoretical Physics
+G3148	Theoretical Physics
+G3350	Theoretical Physics
+G3598	Theoretical Physics
+G3776	Theoretical Physics
+G3984	Theoretical Physics
+G4313	Theoretical Physics
+G4436	Theoretical Physics
+G4691	Theoretical Physics
+G4980	Theoretical Physics
+G5263	Theoretical Physics
+G5544	Theoretical Physics
+G59941	Ancient history and Classical studies
+G189398	Ethnology
+G328	Ancient history and Classical studies
+G110831	Climatology. Atmospherical Chemistry, Aeronomy
+G41751	Molecular Biology
+G52619	Molecular Biology
+G169270	Political science
+G65627	Archaeology
+G113775	Material Sciences
+G6787	Clinical Cancer Research
+G7642	Clinical Cancer Research
+G110020	Tropical Medicine
+G150710	Inorganic Chemistry
+G170724	Mechanical Engineering
+G183495	Interdisciplinary
+G198105	Inorganic Chemistry
+G110708	Religious studies, Theology
+G62589	Religious studies, Theology
+G153830	Education and learning sciences, subject-specific education
+G156730	Education and learning sciences, subject-specific education
+G102445	Neurology, Psychiatry
+G185544	Physiology : other topics
+G205629	Biophysics
+G108612	Education and learning sciences, subject-specific education
+G135684	Physiology : other topics
+G152998	Physiology : other topics
+G44987	Cellular Biology, Cytology
+G109986	Clinical Cardiovascular Research
+G110023	Experimental Cancer Research
+G51143	Experimental Cancer Research
+G59550	Experimental Cancer Research
+G63870	Particle Physics
+G67112	Experimental Cancer Research
+G10317	Education and learning sciences, subject-specific education
+G164093	Molecular Biology
+G183478	Interdisciplinary
+G197642	Immunology, Immunopathology
+G111677	Condensed Matter Physics
+G164062	Architecture and Social urban science
+G49628	Microelectronics. Optoelectronics
+G52964	Ophthalmology
+G57045	Ophthalmology
+G59194	Ophthalmology
+G61685	Ophthalmology
+G65093	Ophthalmology
+G50482	Immunology, Immunopathology
+G162316	Veterinary Medicine
+G112438	Arts
+G116379	Arts
+G40714	Molecular Biology
+G45921	Genetics
+G7100	Clinical Cardiovascular Research
+G40487	Paediatrics
+G55165	Paediatrics
+G56440	Paediatrics
+G27065	Mental Disorders, Psychosomatic Diseases
+G108095	Climatology. Atmospherical Chemistry, Aeronomy
+G120524	Organic Chemistry
+G135243	Climatology. Atmospherical Chemistry, Aeronomy
+G140851	Environmental Research
+G141278	Climatology. Atmospherical Chemistry, Aeronomy
+G149002	Climatology. Atmospherical Chemistry, Aeronomy
+G152907	Climatology. Atmospherical Chemistry, Aeronomy
+G159851	Climatology. Atmospherical Chemistry, Aeronomy
+G166325	Environmental Research
+G169334	Pathophysiology
+G160897	Political science
+G171831	German and English languages and literature
+G172351	Communication sciences
+G187477	Legal sciences
+G149918	Legal sciences
+G181013	Other disciplines of Engineering Sciences
+G105830	Botany
+G111137	Botany
+G112265	Botany
+G127155	Botany
+G66852	Botany
+G43753	General history (without pre-and early history)
+G47705	General history (without pre-and early history)
+G58240	General history (without pre-and early history)
+G177126	Pathophysiology
+G30755	Agricultural and Forestry Sciences
+G9376	Agricultural and Forestry Sciences
+G595	Legal sciences
+G44770	Architecture and Social urban science
+G27606	Swiss history
+G37986	Cardiovascular Diseases
+G39770	Surgery
+G47219	Cancer
+G49847	Methods of Epidemiology and Preventive Medicine
+G57104	Methods of Epidemiology and Preventive Medicine
+G2492	Theoretical Physics
+G103565	Climatology. Atmospherical Chemistry, Aeronomy
+G117987	Climatology. Atmospherical Chemistry, Aeronomy
+G2563	Meteorology
+G3925	Meteorology
+G55783	Climatology. Atmospherical Chemistry, Aeronomy
+G67051	Climatology. Atmospherical Chemistry, Aeronomy
+G5184	Information Technology
+G105300	Experimental Cancer Research
+G149092	Agricultural and Forestry Sciences
+G1166	Archaeology
+G1606	Archaeology
+G626	Visual arts and Art history
+G39205	Embryology, Developmental Biology
+G65061	Surgery
+G61654	Medical Microbiology
+G120651	Paediatrics
+G127159	Medical Microbiology
+G146151	Experimental Microbiology
+G146679	Paediatrics
+G148522	Internal Medicine
+G167079	Infectious Diseases
+G167359	Infectious Diseases
+G62373	Political science
+G31330	Methods of Epidemiology and Preventive Medicine
+G40302	Gynaecology
+G45720	Medical Microbiology
+G52892	Medical Microbiology
+G9495	Cancer
+G62657	Other disciplines of Engineering Sciences
+G111050	Condensed Matter Physics
+G62195	Condensed Matter Physics
+G196255	Psychology
+G25386	Climatology. Atmospherical Chemistry, Aeronomy
+G25689	Botany
+G30033	Other disciplines of Environmental Sciences
+G36486	Other disciplines of Environmental Sciences
+G39	Archaeology
+G5831	Ecology
+G8904	Ecology
+G9096	Ecology
+G9188	Ecology
+G162190	Other disciplines of Physics
+G128724	Physical Chemistry
+G26299	Condensed Matter Physics
+G27868	Microelectronics. Optoelectronics
+G28730	Condensed Matter Physics
+G30109	Condensed Matter Physics
+G30681	Condensed Matter Physics
+G32712	Microelectronics. Optoelectronics
+G33631	Condensed Matter Physics
+G5237	Condensed Matter Physics
+G5466	Other disciplines of Physics
+G54881	Material Sciences
+G5506	Condensed Matter Physics
+G59320	Other disciplines of Physics
+G44782	Environmental Sciences
+G10574	Education and learning sciences, subject-specific education
+G129267	Arts
+G129654	Gynaecology
+G30063	Zoology
+G2567	Condensed Matter Physics
+G26169	Condensed Matter Physics
+G2734	Condensed Matter Physics
+G28074	Condensed Matter Physics
+G2975	Condensed Matter Physics
+G56641	Condensed Matter Physics
+G119158	General history (without pre-and early history)
+G30178	Fluid Dynamics
+G39762	Neurology, Psychiatry
+G43082	Neurology, Psychiatry
+G173607	Economics
+G189785	Cellular Biology, Cytology
+G143928	Information Technology
+G7341	Paediatrics
+G163075	Climatology. Atmospherical Chemistry, Aeronomy
+G42546	Social Paediatrics
+G62449	Infectious Diseases
+G53328	German and English languages and literature
+G50791	Religious studies, Theology
+G15172	General history (without pre-and early history)
+G2267	Swiss history
+G27613	Swiss history
+G32447	Other languages and literature
+G39599	General history (without pre-and early history)
+G39961	Other languages and literature
+G44265	German and English languages and literature
+G53905	Ethnology
+G68581	Swiss history
+G112618	Dermatology
+G162230	Condensed Matter Physics
+G208423	Sociology
+G137100	Legal sciences
+G15044	Visual arts and Art history
+G3619	Geomorphology
+G3635	Geophysics
+G103977	Information Technology
+G114466	Molecular Biology
+G128807	Biochemistry
+G37687	Biochemistry
+G48993	Biophysics
+G49669	Molecular Biology
+G52974	Biochemistry
+G121220	Education and learning sciences, subject-specific education
+G137229	Education and learning sciences, subject-specific education
+G10675	Meteorology
+G116189	Astronomy, Astrophysics and Space Sciences
+G120091	Astronomy, Astrophysics and Space Sciences
+G29868	Astronomy, Astrophysics and Space Sciences
+G32591	Astronomy, Astrophysics and Space Sciences
+G36358	Astronomy, Astrophysics and Space Sciences
+G39550	Astronomy, Astrophysics and Space Sciences
+G41920	Astronomy, Astrophysics and Space Sciences
+G45603	Astronomy, Astrophysics and Space Sciences
+G49418	Astronomy, Astrophysics and Space Sciences
+G50697	Astronomy, Astrophysics and Space Sciences
+G52340	Astronomy, Astrophysics and Space Sciences
+G55574	Astronomy, Astrophysics and Space Sciences
+G58882	Astronomy, Astrophysics and Space Sciences
+G61088	Astronomy, Astrophysics and Space Sciences
+G63306	Astronomy, Astrophysics and Space Sciences
+G68053	Other disciplines of Physics
+G2335	Psychology
+G105691	Climatology. Atmospherical Chemistry, Aeronomy
+G140254	Political science
+G100745	Neurophysiology and Brain Research
+G127118	Other disciplines of Physics
+G52603	Information Technology
+G61480	Legal sciences
+G105193	Fluid Dynamics
+G162430	Inorganic Chemistry
+G189644	Condensed Matter Physics
+G40761	Cardiovascular Diseases
+G42555	Surgery
+G43463	Dentistry
+G47316	Biomedical Engineering
+G9528	Internal Medicine
+G63617	Ophthalmology
+G113470	Other disciplines of Environmental Sciences
+G133832	Material Sciences
+G139135	Microelectronics. Optoelectronics
+G49682	Other disciplines of Physics
+G56957	Other disciplines of Physics
+G57085	Other disciplines of Physics
+G64950	Other disciplines of Physics
+G115787	Psychology
+G26396	Neurophysiology and Brain Research
+G166658	Pharmacology, Pharmacy
+G25531	Surgery
+G31017	Clinical Pathophysiology
+G5880	Surgery
+G6362	Dentistry
+G8282	Surgery
+G38182	Economics
+G58275	Environmental Sciences
+G164305	Legal sciences
+G134496	Mathematics
+G45360	Information Technology
+G203794	Visual arts and Art history
+G8304	Clinical Pharmacology
+G45753	Organic Chemistry
+G127101	Psychology
+G128826	Neurophysiology and Brain Research
+G139147	Material Sciences
+G144998	Neurophysiology and Brain Research
+G157658	Cardiovascular Research
+G177088	Biochemistry
+G200184	Molecular Biology
+G204993	Education and learning sciences, subject-specific education
+G177587	Environmental Research
+G156661	Ecology
+G58414	Legal sciences
+G29975	Clinical Cardiovascular Research
+G7634	Clinical Pathophysiology
+G7735	Endocrinology
+G8697	Experimental Cancer Research
+G9499	Clinical Cardiovascular Research
+G119775	Mathematics
+G107165	Other disciplines of Engineering Sciences
+G107173	Architecture and Social urban science
+G44758	Other disciplines of Engineering Sciences
+G51479	Other disciplines of Engineering Sciences
+G58373	Sociology
+G26164	Mathematics
+G26581	Mathematics
+G28479	Mathematics
+G28774	Mathematics
+G3043	Mathematics
+G30851	Mathematics
+G31247	Mathematics
+G3356	Mathematics
+G33699	Mathematics
+G33704	Mathematics
+G36074	Mathematics
+G37367	Mathematics
+G37390	Mathematics
+G3810	Mathematics
+G3997	Mathematics
+G40421	Mathematics
+G4272	Mathematics
+G42933	Mathematics
+G4389	Mathematics
+G4659	Mathematics
+G46657	Mathematics
+G4923	Mathematics
+G50529	Mathematics
+G5262	Mathematics
+G53689	Mathematics
+G5494	Mathematics
+G56807	Mathematics
+G61327	Mathematics
+G62477	Mathematics
+G64869	Mathematics
+G67839	Mathematics
+G125900	Political science
+G105505	Geochemistry
+G113658	Geochemistry
+G68189	Geochemistry
+G8739	Biochemistry
+G66985	Technical Physics
+G55802	Meteorology
+G63656	Meteorology
+G42019	Psychology
+G52707	Psychology
+G104283	Respiratory Diseases
+G10355	Public Health and Health Services
+G8538	Public Health and Health Services
+G183774	Physiology : other topics
+G30204	Clinical Endocrinology
+G9369	Clinical Endocrinology
+G137161	German and English languages and literature
+G173369	German and English languages and literature
+G53325	German and English languages and literature
+G59984	German and English languages and literature
+G156803	Experimental Cancer Research
+G114405	Psychology
+G120417	Clinical Cancer Research
+G51827	Humanities and Social Sciences
+G55928	Physiology : other topics
+G127177	Molecular Biology
+G53347	Fluid Dynamics
+G160454	Other disciplines of Engineering Sciences
+G10851	Material Sciences
+G160366	Public Health and Health Services
+G134925	German and English languages and literature
+G152977	German and English languages and literature
+G103293	Sociology
+G108500	Sociology
+G111481	Sociology
+G117885	Social geography and ecology
+G28204	Sociology
+G42471	Sociology
+G43130	Sociology
+G51717	Sociology
+G69065	Sociology
+G466	Psychology
+G7653	Neurology, Psychiatry
+G8214	Mental Disorders, Psychosomatic Diseases
+G8579	Neurology, Psychiatry
+G9033	Mental Disorders, Psychosomatic Diseases
+G9312	Neurology, Psychiatry
+G58645	Chemical Engineering
+G120161	Material Sciences
+G122355	Immunology, Immunopathology
+G130414	Other disciplines of Physics
+G138365	Cellular Biology, Cytology
+G139226	Cellular Biology, Cytology
+G144257	Other disciplines of Physics
+G146249	Immunology, Immunopathology
+G159847	Cellular Biology, Cytology
+G103903	Genetics
+G37579	Zoology
+G59144	Zoology
+G56757	Biophysics
+G189521	Swiss history
+G8630	Paediatrics
+G9500	Paediatrics
+G58273	Humanities and Social Sciences
+G152743	Other disciplines of Environmental Sciences
+G154478	Romance languages and literature
+G127964	Economics
+G105323	Ecclesiastical history
+G113379	Ecclesiastical history
+G172	Swiss history
+G46748	Ecclesiastical history
+G53575	Ecclesiastical history
+G61423	Ecclesiastical history
+G68154	Ecclesiastical history
+G753	Swiss history
+G133786	Meteorology
+G170761	Other disciplines of Earth Sciences
+G167060	Internal Medicine
+G167121	Experimental Microbiology
+G177146	Genetics
+G196348	Infectious Diseases
+G4374	Organic Chemistry
+G49047	Biophysics
+G111709	Geochemistry
+G116359	Fluid Dynamics
+G194139	Political science
+G102134	Clinical Immunology and Immunopathology
+G103935	Clinical Immunology and Immunopathology
+G116562	Clinical Immunology and Immunopathology
+G120376	Cellular Biology, Cytology
+G143462	Cellular Biology, Cytology
+G170090	Endocrinology
+G61873	Clinical Immunology and Immunopathology
+G53500	Information Technology
+G25436	Education and learning sciences, subject-specific education
+G157745	Cellular Biology, Cytology
+G133879	Economics
+G15077	Prehistory
+G40516	Palaeontology
+G143962	Psychology
+G159362	Psychology
+G160416	Education and learning sciences, subject-specific education
+G50530	Civil Engineering
+G40796	Immunology, Immunopathology
+G103558	Climatology. Atmospherical Chemistry, Aeronomy
+G125957	Other disciplines of Environmental Sciences
+G201792	Interdisciplinary
+G54060	Climatology. Atmospherical Chemistry, Aeronomy
+G57249	Climatology. Atmospherical Chemistry, Aeronomy
+G66760	Climatology. Atmospherical Chemistry, Aeronomy
+G10057	Other disciplines of Engineering Sciences
+G10282	Material Sciences
+G10852	Material Sciences
+G11059	Condensed Matter Physics
+G27119	Physical Chemistry
+G27199	Condensed Matter Physics
+G30089	Material Sciences
+G30517	Physics
+G31145	Condensed Matter Physics
+G37593	Material Sciences
+G37655	Condensed Matter Physics
+G65220	Science of management
+G28017	Cardiovascular Research
+G33867	Cardiovascular Diseases
+G38757	Clinical Cardiovascular Research
+G39342	Medical Microbiology
+G52198	Clinical Immunology and Immunopathology
+G6074	Clinical Pharmacology
+G6572	Clinical Pharmacology
+G7078	Clinical Pharmacology
+G7118	Clinical Cardiovascular Research
+G7982	Clinical Cardiovascular Research
+G109690	Embryology, Developmental Biology
+G131617	General history (without pre-and early history)
+G59767	Ecology
+G197398	Internal Medicine
+G433	Theatre and Cinema
+G127513	Experimental Cancer Research
+G27567	Immunology, Immunopathology
+G8488	Immunology, Immunopathology
+G29809	Other disciplines of Environmental Sciences
+G31253	Hydrology, Limnology, Glaciology
+G4776	Climatology. Atmospherical Chemistry, Aeronomy
+G5021	Hydrology, Limnology, Glaciology
+G5514	Hydrology, Limnology, Glaciology
+G134771	Physical Chemistry
+G58712	Biology and Medicine
+G190535	Civil Engineering
+G142216	Immunology, Immunopathology
+G107169	Environmental Research
+G143440	Political science
+G42163	Religious studies, Theology
+G142493	Psychology
+G130016	Experimental Microbiology
+G157747	Structural Research
+G174691	Cellular Biology, Cytology
+G205686	Cellular Biology, Cytology
+G40769	Material Sciences
+G49315	Structural Research
+G111079	Mathematics
+G49595	Structural Research
+G110988	Experimental Microbiology
+G25507	Clinical Pharmacology
+G65231	Medical Microbiology
+G7412	Neurophysiology and Brain Research
+G11024	Pedology
+G56285	Visual arts and Art history
+G125513	Science of management
+G146439	Science of management
+G101480	Religious studies, Theology
+G110413	Religious studies, Theology
+G15426	Archaeology
+G1880	Religious studies, Theology
+G26586	Archaeology
+G10088	Condensed Matter Physics
+G133255	Ethnology
+G164064	Ethnology
+G172807	Ethnology
+G147576	General history (without pre-and early history)
+G127933	Geology
+G152392	Geology
+G183124	Communication sciences
+G123119	Economics
+G125332	Meteorology
+G146647	Geomorphology
+G149329	Hydrology, Limnology, Glaciology
+G169641	Hydrology, Limnology, Glaciology
+G140829	Mathematics
+G153647	Mathematics
+G175755	Mathematics
+G167563	Pedology
+G49662	Pharmacology, Pharmacy
+G122107	Methods of Epidemiology and Preventive Medicine
+G137137	Legal sciences
+G137149	Legal sciences
+G100628	Particle Physics
+G103830	Particle Physics
+G107834	Particle Physics
+G27918	Particle Physics
+G30166	Particle Physics
+G32650	Particle Physics
+G49503	Particle Physics
+G52586	Particle Physics
+G55708	Particle Physics
+G59348	Particle Physics
+G63813	Particle Physics
+G67063	Particle Physics
+G109231	Other disciplines of Earth Sciences
+G120098	Other disciplines of Earth Sciences
+G120378	Visual arts and Art history
+G157900	General history (without pre-and early history)
+G163313	General history (without pre-and early history)
+G143174	Political science
+G171176	Political science
+G172838	Political science
+G25696	Botany
+G8514	Botany
+G9241	Botany
+G109402	Cellular Biology, Cytology
+G7845	Pharmacology, Pharmacy
+G59769	Botany
+G196059	Mathematics
+G7030	Physiology : other topics
+G121270	Physical Chemistry
+G66427	Biophysics
+G105209	Mathematics
+G39867	Mathematics
+G36065	Medical Microbiology
+G153449	Neurophysiology and Brain Research
+G145210	Agricultural and Forestry Sciences
+G134123	Arts
+G10922	Civil Engineering
+G171188	Psychology
+G113602	Neurophysiology and Brain Research
+G26489	Electrical Engineering
+G42438	Neurophysiology and Brain Research
+G4698	Electrical Engineering
+G5272	Electrical Engineering
+G111073	Microelectronics. Optoelectronics
+G186271	Interdisciplinary
+G189807	Cellular Biology, Cytology
+G205624	Cellular Biology, Cytology
+G9513	Clinical Cancer Research
+G67572	Swiss history
+G6346	Clinical Immunology and Immunopathology
+G6825	Internal Medicine
+G65707	Science of management
+G65663	Environmental Sciences
+G157926	Science of management
+G40693	Ecology
+G45626	Ecology
+G55899	Ecology
+G8820	Agricultural and Forestry Sciences
+G10292	Geology
+G134994	Condensed Matter Physics
+G27697	Condensed Matter Physics
+G30312	Condensed Matter Physics
+G31279	Condensed Matter Physics
+G32571	Condensed Matter Physics
+G32781	Condensed Matter Physics
+G36389	Condensed Matter Physics
+G39289	Condensed Matter Physics
+G42354	Condensed Matter Physics
+G49370	Condensed Matter Physics
+G59651	Condensed Matter Physics
+G60971	Condensed Matter Physics
+G61820	Condensed Matter Physics
+G62580	Physical Chemistry
+G162172	Psychology
+G42605	Psychology
+G53123	Psychology
+G44832	Sociology
+G170809	Immunology, Immunopathology
+G35633	Sociology
+G159871	Diseases of Bones and Joints
+G173081	Otorhinolaryngology
+G159350	Music, Theatre
+G160011	Other languages and literature
+G182845	Other languages and literature
+G189709	Other languages and literature
+G2101	Sociology
+G27341	Social geography and ecology
+G27849	Social geography and ecology
+G31123	Architecture and Social urban science
+G37869	Social geography and ecology
+G128734	Civil Engineering
+G141724	Science of management
+G154092	Romance languages and literature
+G141315	Civil Engineering
+G136627	Material Sciences
+G136688	Inorganic Chemistry
+G133827	Astronomy, Astrophysics and Space Sciences
+G147030	Astronomy, Astrophysics and Space Sciences
+G165684	Astronomy, Astrophysics and Space Sciences
+G178847	Astronomy, Astrophysics and Space Sciences
+G10951	Geology
+G2623	Palaeontology
+G2947	Oceanography
+G3089	Palaeontology
+G3485	Palaeontology
+G3558	Geology
+G4136	Geology
+G4360	Geology
+G4957	Oceanography
+G5064	Oceanography
+G138830	Religious studies, Theology
+G161763	Pathophysiology
+G65269	Experimental Cancer Research
+G103734	Other disciplines of Engineering Sciences
+G107388	Physical Chemistry
+G107885	Other disciplines of Engineering Sciences
+G109398	Other disciplines of Engineering Sciences
+G116669	Fluid Dynamics
+G127180	Mechanical Engineering
+G135514	Mechanical Engineering
+G137771	Mechanical Engineering
+G146483	Mechanical Engineering
+G149500	Mechanical Engineering
+G153109	Mechanical Engineering
+G174833	Mechanical Engineering
+G49299	Fluid Dynamics
+G158182	General history (without pre-and early history)
+G166334	Ethnology
+G169676	Climatology. Atmospherical Chemistry, Aeronomy
+G189000	Swiss history
+G45428	General history (without pre-and early history)
+G57048	Ancient history and Classical studies
+G11000	German and English languages and literature
+G2110	German and English languages and literature
+G26494	German and English languages and literature
+G102256	Experimental Microbiology
+G113785	Ecology
+G41663	Agricultural and Forestry Sciences
+G44548	Biochemistry
+G25630	Biochemistry
+G32180	Biochemistry
+G7817	Biochemistry
+G154142	Theatre and Cinema
+G160442	Theatre and Cinema
+G144120	Material Sciences
+G8629	Physiology : other topics
+G167054	Veterinary Medicine
+G164276	Molecular Biology
+G124499	Education and learning sciences, subject-specific education
+G135328	Psychology
+G127300	Molecular Biology
+G141913	Molecular Biology
+G157884	Botany
+G156242	Psychology
+G163490	Psychology
+G172929	Material Sciences
+G26445	Condensed Matter Physics
+G2674	Condensed Matter Physics
+G27196	Condensed Matter Physics
+G2859	Condensed Matter Physics
+G28956	Condensed Matter Physics
+G3062	Condensed Matter Physics
+G31243	Condensed Matter Physics
+G3219	Condensed Matter Physics
+G34044	Condensed Matter Physics
+G37595	Condensed Matter Physics
+G3947	Condensed Matter Physics
+G4328	Condensed Matter Physics
+G4447	Condensed Matter Physics
+G4498	Condensed Matter Physics
+G4680	Condensed Matter Physics
+G4929	Condensed Matter Physics
+G5238	Condensed Matter Physics
+G5509	Condensed Matter Physics
+G135348	Other languages and literature
+G118646	German and English languages and literature
+G133617	German and English languages and literature
+G53126	German and English languages and literature
+G56190	German and English languages and literature
+G66306	German and English languages and literature
+G66457	German and English languages and literature
+G68540	German and English languages and literature
+G15401	Economics
+G10054	Chemical Engineering
+G112581	Clinical Immunology and Immunopathology
+G173464	Biochemistry
+G200906	Psychology
+G117954	Social work
+G58304	Political science
+G1017	Swiss history
+G108281	Legal sciences
+G116766	Legal sciences
+G1699	Legal sciences
+G404	General history (without pre-and early history)
+G568	Swiss history
+G128754	Material Sciences
+G147635	Methods of Epidemiology and Preventive Medicine
+G193847	Interdisciplinary
+G1983	Economics
+G2280	Economics
+G173578	Other disciplines of Physics
+G54157	Mathematics
+G57151	Mathematics
+G62407	Condensed Matter Physics
+G32104	Geomorphology
+G4348	Climatology. Atmospherical Chemistry, Aeronomy
+G4749	Geochronology
+G4967	Geochronology
+G8471	Paleontology (biol.)
+G128097	Social geography and ecology
+G115891	Pedology
+G120289	Climatology. Atmospherical Chemistry, Aeronomy
+G128759	Climatology. Atmospherical Chemistry, Aeronomy
+G145041	Other disciplines of Environmental Sciences
+G44596	Ecology
+G138295	Immunology, Immunopathology
+G162548	Immunology, Immunopathology
+G39590	Veterinary Medicine
+G108338	Archaeology
+G33858	Prehistory
+G438	Prehistory
+G6720	Botany
+G7538	Botany
+G977	Prehistory
+G27508	Sociology
+G52415	Social geography and ecology
+G135466	Paediatrics
+G57373	Genetics
+G112685	Biomedical Engineering
+G105406	Cellular Biology, Cytology
+G118468	Cardiovascular Research
+G127005	Internal Medicine
+G135200	Cardiovascular Research
+G148474	Clinical Cardiovascular Research
+G159589	Cardiovascular Research
+G136907	Social work
+G160602	Social work
+G31014	Biochemistry
+G6230	Biochemistry
+G6847	Internal Medicine
+G6975	Biochemistry
+G7434	Biochemistry
+G7750	Biochemistry
+G8281	Biochemistry
+G8323	Biochemistry
+G8334	Biophysics
+G8390	Biophysics
+G9423	Biophysics
+G10792	Economics
+G107330	Psychology
+G179299	Education and learning sciences, subject-specific education
+G155891	Hydrology, Limnology, Glaciology
+G162447	Hydrology, Limnology, Glaciology
+G177295	Applied psychology
+G201261	Applied psychology
+G44079	Other disciplines of Engineering Sciences
+G50405	Infectious Diseases
+G8125	Biochemistry
+G110999	Ecology
+G59556	Zoology
+G62292	Zoology
+G103972	Swiss history
+G112154	Swiss history
+G120265	Swiss history
+G137495	Swiss history
+G64010	Swiss history
+G204475	Political science
+G205436	Science of management
+G142020	Political science
+G54324	Sociology
+G141308	Ethnology
+G41956	Ecology
+G9228	Zoology
+G9231	Embryology, Developmental Biology
+G151055	Ecology
+G140887	Legal sciences
+G129789	General history (without pre-and early history)
+G37874	Zoology
+G5779	Ecology
+G6448	Ecology
+G5962	Pathophysiology
+G2361	Sociology
+G25426	Sociology
+G28563	Sociology
+G30	Sociology
+G35637	Preventive Medicine (Epidemiology/Early Diagnosis/Prevention)
+G104992	Condensed Matter Physics
+G10856	Material Sciences
+G2526	Condensed Matter Physics
+G26501	Condensed Matter Physics
+G2685	Condensed Matter Physics
+G28880	Condensed Matter Physics
+G30536	Physics
+G30846	Condensed Matter Physics
+G33452	Condensed Matter Physics
+G39179	Condensed Matter Physics
+G40283	Microelectronics. Optoelectronics
+G40423	Condensed Matter Physics
+G45660	Condensed Matter Physics
+G46910	Condensed Matter Physics
+G4732	Condensed Matter Physics
+G4991	Condensed Matter Physics
+G5291	Condensed Matter Physics
+G53909	Condensed Matter Physics
+G54178	Material Sciences
+G5475	Condensed Matter Physics
+G61566	Condensed Matter Physics
+G64813	Condensed Matter Physics
+G67846	Condensed Matter Physics
+G44877	Sociology
+G140862	Condensed Matter Physics
+G152734	Condensed Matter Physics
+G162626	Condensed Matter Physics
+G134286	Theoretical Physics
+G158111	Architecture and Social urban science
+G38118	Tropical Medicine
+G175514	Information Technology
+G10066	Paediatrics
+G10068	Paediatrics
+G113438	Neurophysiology and Brain Research
+G114012	Neurophysiology and Brain Research
+G116074	Neurology, Psychiatry
+G124574	Psychology
+G129668	Clinical Pathophysiology
+G134591	Neurology, Psychiatry
+G138497	Neurology, Psychiatry
+G140696	Neurophysiology and Brain Research
+G156937	Neurology, Psychiatry
+G169789	Neurophysiology and Brain Research
+G179667	Clinical Cardiovascular Research
+G64894	Information Technology
+G68097	Neurology, Psychiatry
+G127135	Surgery
+G57042	Visual arts and Art history
+G111870	Geophysics
+G152406	Condensed Matter Physics
+G28511	Zoology
+G102190	Neurology, Psychiatry
+G114110	Neurology, Psychiatry
+G125482	Clinical Immunology and Immunopathology
+G135060	Psychology
+G49741	Gynaecology
+G141116	Electrical Engineering
+G155971	Chemical Engineering
+G51028	Biomedical Engineering
+G57811	Neurophysiology and Brain Research
+G62025	Biomedical Engineering
+G52921	Physiology : other topics
+G109479	Condensed Matter Physics
+G121262	Organic Chemistry
+G121303	Plasma Physics
+G122708	Condensed Matter Physics
+G136038	Condensed Matter Physics
+G35180	Electrical Engineering
+G64922	Biophysics
+G164087	Cellular Biology, Cytology
+G119109	Molecular Biology
+G127572	Molecular Biology
+G37290	Botany
+G45051	Agricultural and Forestry Sciences
+G147401	Religious studies, Theology
+G127488	Philosophy
+G144403	Philosophy
+G150265	Philosophy
+G166795	Philosophy
+G176364	Philosophy
+G105588	Zoology
+G194088	Paleontology (biol.)
+G25572	Other disciplines of Engineering Sciences
+G27037	Other disciplines of Engineering Sciences
+G4367	Technical Physics
+G4646	Other disciplines of Engineering Sciences
+G5138	Other disciplines of Engineering Sciences
+G162320	Physical Chemistry
+G150820	Sociology
+G152033	Social geography and ecology
+G177386	Ecology
+G177585	Social geography and ecology
+G201205	Social geography and ecology
+G59602	Sociology
+G113976	Microelectronics. Optoelectronics
+G130477	Microelectronics. Optoelectronics
+G25352	Cardiovascular Research
+G49392	Cardiovascular Research
+G62462	Cardiovascular Research
+G8417	Ecology
+G50803	Ecology
+G67014	Ecology
+G116152	Applied linguistics
+G147734	Other languages and literature
+G10275	Material Sciences
+G10850	Material Sciences
+G128058	Condensed Matter Physics
+G32220	German and English languages and literature
+G100658	Information Technology
+G30055	Ecology
+G39431	Ecology
+G111010	Agricultural and Forestry Sciences
+G66463	German and English languages and literature
+G54018	Information Technology
+G139450	Visual arts and Art history
+G104147	Botany
+G122590	Ecology
+G39661	Ecology
+G43132	Prehistory
+G43172	Agricultural and Forestry Sciences
+G43182	Botany
+G43392	Ecology
+G44123	Ecology
+G44626	Ecology
+G44636	Environmental Research
+G44639	Zoology
+G46761	Ecology
+G64116	Ecology
+G122433	Botany
+G125240	Botany
+G134931	Genetics
+G149508	Ecology
+G162604	Ecology
+G131199	Education and learning sciences, subject-specific education
+G136131	Education and learning sciences, subject-specific education
+G137942	Mineralogy
+G173572	Experimental Cancer Research
+G26274	Psychology
+G47015	Theatre and Cinema
+G52272	Romance languages and literature
+G55439	Theatre and Cinema
+G28894	Microelectronics. Optoelectronics
+G4049	Condensed Matter Physics
+G5199	Microelectronics. Optoelectronics
+G139418	Botany
+G10356	Economics
+G10598	Economics
+G10635	Economics
+G10748	Economics
+G28224	Economics
+G129369	Social geography and ecology
+G100226	Other disciplines of Environmental Sciences
+G103829	Other disciplines of Environmental Sciences
+G105123	Climatology. Atmospherical Chemistry, Aeronomy
+G107554	Other disciplines of Environmental Sciences
+G111699	Other disciplines of Environmental Sciences
+G116540	Other disciplines of Environmental Sciences
+G122102	Astronomy, Astrophysics and Space Sciences
+G125116	Other disciplines of Environmental Sciences
+G126816	Climatology. Atmospherical Chemistry, Aeronomy
+G132646	Geochemistry
+G133817	Geochemistry
+G135152	Other disciplines of Environmental Sciences
+G136273	Climatology. Atmospherical Chemistry, Aeronomy
+G136295	Environmental Research
+G147174	Other disciplines of Physics
+G147674	Geochemistry
+G159563	Other disciplines of Physics
+G173691	Other disciplines of Environmental Sciences
+G198227	Climatology. Atmospherical Chemistry, Aeronomy
+G51620	Climatology. Atmospherical Chemistry, Aeronomy
+G103551	Information Technology
+G109510	Information Technology
+G34299	Information Technology
+G34372	Information Technology
+G61454	Information Technology
+G67996	Information Technology
+G1068	Sociology
+G164099	Biochemistry
+G33151	Environmental Sciences
+G34859	Pedology
+G170992	Interdisciplinary
+G10504	Economics
+G15366	Social geography and ecology
+G15375	Social geography and ecology
+G29308	Political science
+G45359	Information Technology
+G177022	Organic Chemistry
+G1191	Education and learning sciences, subject-specific education
+G118231	Pathophysiology
+G180272	Interdisciplinary
+G113128	Immunology, Immunopathology
+G118210	Cardiovascular Research
+G133373	Immunology, Immunopathology
+G137079	Experimental Cancer Research
+G137087	Immunology, Immunopathology
+G137127	Immunology, Immunopathology
+G141773	Immunology, Immunopathology
+G145038	Immunology, Immunopathology
+G173586	Immunology, Immunopathology
+G182168	Economics
+G1112	German and English languages and literature
+G50139	Science of management
+G100342	Astronomy, Astrophysics and Space Sciences
+G101288	Material Sciences
+G55561	Astronomy, Astrophysics and Space Sciences
+G59037	Astronomy, Astrophysics and Space Sciences
+G63581	Astronomy, Astrophysics and Space Sciences
+G64929	Other disciplines of Earth Sciences
+G66791	Astronomy, Astrophysics and Space Sciences
+G101115	Biomedical Engineering
+G107697	Gynaecology
+G114410	Embryology, Developmental Biology
+G119722	Clinical Cancer Research
+G49834	Embryology, Developmental Biology
+G58664	Legal sciences
+G59214	Gynaecology
+G59275	Gynaecology
+G64834	Immunology, Immunopathology
+G207498	Civil Engineering
+G125184	Civil Engineering
+G30796	Cellular Biology, Cytology
+G40372	Cellular Biology, Cytology
+G50568	Cellular Biology, Cytology
+G61336	Cellular Biology, Cytology
+G112437	Inorganic Chemistry
+G120158	Inorganic Chemistry
+G26329	Clinical Cancer Research
+G28605	Experimental Cancer Research
+G9142	Experimental Cancer Research
+G136120	Other disciplines of Physics
+G34071	Physical Chemistry
+G40398	Physical Chemistry
+G4403	Physical Chemistry
+G47212	Physical Chemistry
+G4944	Physical Chemistry
+G53568	Physical Chemistry
+G5480	Physical Chemistry
+G67485	Physical Chemistry
+G5927	Biochemistry
+G6124	Clinical Immunology and Immunopathology
+G6329	Internal Medicine
+G6773	Pathophysiology
+G167233	Public Health and Health Services
+G185592	Internal Medicine
+G127288	Physiology : other topics
+G104635	Diseases of Bones and Joints
+G2862	Physical Chemistry
+G2609	Palaeontology
+G27699	Geology
+G29023	Geology
+G2936	Geology
+G32368	Geology
+G3574	Geology
+G37335	Geology
+G42382	Geochemistry
+G4359	Geology
+G50644	Geology
+G52901	Medical Microbiology
+G42322	Experimental Microbiology
+G52847	Experimental Microbiology
+G147350	Ethnology
+G21	Education and learning sciences, subject-specific education
+G2542	Astronomy, Astrophysics and Space Sciences
+G26391	Astronomy, Astrophysics and Space Sciences
+G3183	Astronomy, Astrophysics and Space Sciences
+G34082	Astronomy, Astrophysics and Space Sciences
+G34120	Astronomy, Astrophysics and Space Sciences
+G3741	Astronomy, Astrophysics and Space Sciences
+G4276	Astronomy, Astrophysics and Space Sciences
+G4988	Astronomy, Astrophysics and Space Sciences
+G3338	Condensed Matter Physics
+G3940	Condensed Matter Physics
+G4444	Condensed Matter Physics
+G4668	Condensed Matter Physics
+G164294	Ecology
+G154677	German and English languages and literature
+G176596	German and English languages and literature
+G50893	Neurophysiology and Brain Research
+G109288	Ancient history and Classical studies
+G121883	Ancient history and Classical studies
+G43705	Archaeology
+G160206	Clinical Pharmacology
+G107500	Biochemistry
+G119982	Molecular Biology
+G180257	Interdisciplinary
+G33897	Biochemistry
+G43380	Biochemistry
+G54183	Biochemistry
+G66953	Biochemistry
+G160635	Science of management
+G123907	Public Health and Health Services
+G8426	Cellular Biology, Cytology
+G134495	Mathematics
+G114099	Anthropology, Primatology
+G114107	Economics
+G116848	Ethology
+G117789	Anthropology, Primatology
+G130383	Anthropology, Primatology
+G133040	Ecology
+G47315	Genetics
+G53849	Genetics
+G180	Swiss history
+G51725	Clinical Medicine
+G119937	Other disciplines of Earth Sciences
+G121365	Geology
+G137924	Other disciplines of Earth Sciences
+G143966	Other disciplines of Earth Sciences
+G166251	Other disciplines of Earth Sciences
+G197247	Other disciplines of Earth Sciences
+G58291	Other disciplines of Engineering Sciences
+G139223	Ancient history and Classical studies
+G48953	Romance languages and literature
+G10349	Public Health and Health Services
+G51260	Environmental Sciences
+G167398	Infectious Diseases
+G138527	Biomedical Engineering
+G125469	Neurology, Psychiatry
+G128821	Neurophysiology and Brain Research
+G135554	Neurology, Psychiatry
+G145631	Health Education
+G164091	Genetics
+G105992	Arts
+G132261	Music, Theatre
+G133001	Theatre and Cinema
+G166416	Arts
+G127182	Medical Microbiology
+G37155	Immunology, Immunopathology
+G46858	Pathophysiology
+G53771	Immunology, Immunopathology
+G40703	German and English languages and literature
+G43245	German and English languages and literature
+G49553	German and English languages and literature
+G59278	German and English languages and literature
+G28272	Sociology
+G166764	Other disciplines of Environmental Sciences
+G177481	Other disciplines of Environmental Sciences
+G136197	Biomedical Engineering
+G162533	Biomedical Engineering
+G161571	Mechanical Engineering
+G190688	Economics
+G25707	Experimental Cancer Research
+G110712	Hydrology, Limnology, Glaciology
+G62127	Material Sciences
+G108454	Neurology, Psychiatry
+G8596	Mental Disorders, Psychosomatic Diseases
+G160833	German and English languages and literature
+G124089	Neurology, Psychiatry
+G140332	Neurophysiology and Brain Research
+G169379	Neurology, Psychiatry
+G187246	Information Technology
+G147495	Hydrology, Limnology, Glaciology
+G177198	Interdisciplinary
+G26222	Condensed Matter Physics
+G27185	Condensed Matter Physics
+G2969	Condensed Matter Physics
+G3018	Condensed Matter Physics
+G33369	Condensed Matter Physics
+G3580	Condensed Matter Physics
+G3919	Condensed Matter Physics
+G42928	Condensed Matter Physics
+G4322	Condensed Matter Physics
+G4939	Condensed Matter Physics
+G53372	Condensed Matter Physics
+G65120	Condensed Matter Physics
+G131053	German and English languages and literature
+G61323	Addictive Diseases
+G119802	Hydrology, Limnology, Glaciology
+G34043	Material Sciences
+G40567	Material Sciences
+G129	Romance languages and literature
+G1412	Romance languages and literature
+G241	German and English languages and literature
+G2422	Romance languages and literature
+G28653	Romance languages and literature
+G33735	Romance languages and literature
+G880	Romance languages and literature
+G211848	Neurology, Psychiatry
+G125333	Clinical Nutritional Research
+G39706	Neurophysiology and Brain Research
+G130409	Ecology
+G49614	Hydrology, Limnology, Glaciology
+G61758	Hydrology, Limnology, Glaciology
+G62659	Mathematics
+G134685	Arts
+G160092	Visual arts and Art history
+G163460	Experimental Microbiology
+G117909	Psychology
+G118708	Education and learning sciences, subject-specific education
+G10902	Geophysics
+G10903	Geophysics
+G10907	Geophysics
+G29488	Geophysics
+G37661	Geophysics
+G3911	Geophysics
+G4537	Geophysics
+G46915	Geophysics
+G137328	Agricultural and Forestry Sciences
+G128954	Arts
+G49852	Internal Medicine
+G64940	Internal Medicine
+G52355	Hydrology, Limnology, Glaciology
+G108141	Geology
+G116825	Ecology
+G137994	Other disciplines of Environmental Sciences
+G149853	Other disciplines of Environmental Sciences
+G45625	Other disciplines of Environmental Sciences
+G39161	Experimental Cancer Research
+G169753	Material Sciences
+G149165	Romance languages and literature
+G173929	Romance languages and literature
+G10130	Education and learning sciences, subject-specific education
+G56137	Education and learning sciences, subject-specific education
+G59718	Education and learning sciences, subject-specific education
+G52957	Surgery
+G3211	Astronomy, Astrophysics and Space Sciences
+G52693	Climatology. Atmospherical Chemistry, Aeronomy
+G147033	Mathematics
+G124778	Music, Theatre
+G134846	Music, Theatre
+G63273	Other disciplines of Environmental Sciences
+G32778	Condensed Matter Physics
+G36480	Material Sciences
+G180241	Interdisciplinary
+G145096	Economics
+G153275	Psychology
+G58357	Education and learning sciences, subject-specific education
+G33823	Neurology, Psychiatry
+G101878	Economics
+G116357	Mathematics
+G122610	Economics
+G125157	Economics
+G139514	Economics
+G150997	Economics
+G157027	Economics
+G1775	Economics
+G53567	Economics
+G57244	Public Health and Health Services
+G64845	Economics
+G163449	Biochemistry
+G122429	Immunology, Immunopathology
+G122512	Other disciplines of Engineering Sciences
+G143704	Other disciplines of Engineering Sciences
+G68059	Other disciplines of Engineering Sciences
+G43973	Other disciplines of Physics
+G137527	Mathematics
+G147477	Social work
+G105755	Genetics
+G109304	Information Technology
+G118638	Information Technology
+G120758	Genetics
+G130046	Information Technology
+G141300	Information Technology
+G198134	Organic Chemistry
+G58523	Political science
+G104611	Paediatrics
+G104850	Diseases of Bones and Joints
+G159289	Communication sciences
+G27067	Mental Disorders, Psychosomatic Diseases
+G9512	Neurology, Psychiatry
+G49241	Cellular Biology, Cytology
+G145138	Clinical Nutritional Research
+G156521	Psychology
+G147278	Agricultural and Forestry Sciences
+G100476	Ecology
+G100604	Other disciplines of Engineering Sciences
+G100641	Other disciplines of Engineering Sciences
+G112150	Information Technology
+G125017	Information Technology
+G125773	Other disciplines of Engineering Sciences
+G130023	Hydrology, Limnology, Glaciology
+G135050	Information Technology
+G145133	Information Technology
+G59236	Other disciplines of Engineering Sciences
+G133981	Arts
+G44254	Legal sciences
+G134274	Internal Medicine
+G138498	Methods of Epidemiology and Preventive Medicine
+G43086	Cellular Biology, Cytology
+G100455	Condensed Matter Physics
+G63788	Condensed Matter Physics
+G200	Economics
+G101849	Psychology
+G25248	Theoretical Physics
+G27460	Theoretical Physics
+G31125	Theoretical Physics
+G33964	Theoretical Physics
+G37653	Theoretical Physics
+G40395	Theoretical Physics
+G43111	Theoretical Physics
+G52301	Theoretical Physics
+G5382	Theoretical Physics
+G9128	Embryology, Developmental Biology
+G100416	Biomedical Engineering
+G103933	Biomedical Engineering
+G104752	Surgery
+G105880	Diseases of Bones and Joints
+G109401	Biomedical Engineering
+G141167	Rehabilitation
+G159743	Ecology
+G162766	Other disciplines of Engineering Sciences
+G192211	Neurology, Psychiatry
+G62006	Biomedical Engineering
+G64951	Biomedical Engineering
+G27977	Biology and Medicine
+G55296	Immunology, Immunopathology
+G66521	Cellular Biology, Cytology
+G7714	Molecular Biology
+G135451	Other disciplines of Engineering Sciences
+G156669	Information Technology
+G124578	Information Technology
+G160798	Genetics
+G101793	Psychology
+G108270	Biomedical Engineering
+G120586	Psychology
+G124925	Biomedical Engineering
+G141051	Biomedical Engineering
+G149557	Psychology
+G169808	Biomedical Engineering
+G131244	Music, Theatre
+G138888	Music, Theatre
+G134559	Archaeology
+G111854	Material Sciences
+G113046	Material Sciences
+G121844	Mineralogy
+G125149	Condensed Matter Physics
+G134806	Mineralogy
+G137871	Material Sciences
+G153173	Mineralogy
+G165527	Material Sciences
+G10306	Material Sciences
+G196852	Immunology, Immunopathology
+G204226	Immunology, Immunopathology
+G8226	Neurology, Psychiatry
+G129987	Clinical Endocrinology
+G30211	Dermatology
+G42539	Dermatology
+G38181	Economics
+G44777	Economics
+G58282	Economics
+G65055	Ethnology
+G104146	Neurophysiology and Brain Research
+G57112	Neurophysiology and Brain Research
+G59341	Information Technology
+G172860	Sociology
+G6442	Environmental Research
+G67826	Technical Physics
+G187447	Education and learning sciences, subject-specific education
+G204987	Education and learning sciences, subject-specific education
+G40951	Political science
+G132821	Other disciplines of Physics
+G141283	Electrical Engineering
+G25560	Geology
+G27571	Geology
+G31115	Geology
+G32616	Geology
+G36524	Hydrology, Limnology, Glaciology
+G37269	Geology
+G43372	Hydrology, Limnology, Glaciology
+G50484	Geology
+G5179	Geology
+G56640	Geology
+G152274	Environmental Toxicology
+G202276	Interdisciplinary
+G122693	Other disciplines of Physics
+G189967	Interdisciplinary
+G8361	Experimental Microbiology
+G4160	Condensed Matter Physics
+G6311	Pathophysiology
+G6830	Clinical Cancer Research
+G9552	Diseases of Bones and Joints
+G9589	Diseases of Bones and Joints
+G10145	Condensed Matter Physics
+G10146	Condensed Matter Physics
+G31062	Condensed Matter Physics
+G32777	Condensed Matter Physics
+G37594	Condensed Matter Physics
+G41535	Material Sciences
+G41849	Condensed Matter Physics
+G43127	Condensed Matter Physics
+G5438	Condensed Matter Physics
+G57525	Chemistry
+G63719	Condensed Matter Physics
+G1568	Archaeology
+G100101	Theoretical Physics
+G107490	Theoretical Physics
+G116318	Theoretical Physics
+G124447	Theoretical Physics
+G55605	Theoretical Physics
+G62165	Theoretical Physics
+G63576	Theoretical Physics
+G186364	Interdisciplinary
+G187724	Theoretical Physics
+G133835	Information Technology
+G113296	Hydrology, Limnology, Glaciology
+G119854	Geomorphology
+G146316	Arts
+G50812	Mineralogy
+G59154	Geophysics
+G177391	Sociology
+G201208	Economics
+G55509	Architecture and Social urban science
+G66705	Architecture and Social urban science
+G40431	Condensed Matter Physics
+G46673	Condensed Matter Physics
+G50612	Condensed Matter Physics
+G53556	Condensed Matter Physics
+G164779	Other disciplines of Physics
+G140240	Legal sciences
+G140188	Methods of Epidemiology and Preventive Medicine
+G2599	Other disciplines of Physics
+G3152	Other disciplines of Physics
+G30998	Science of management
+G49357	Science of management
+G31281	Pathophysiology
+G5802	Endocrinology
+G5903	Endocrinology
+G6578	Internal Medicine
+G7116	Internal Medicine
+G103768	Pedology
+G107105	Other disciplines of Environmental Sciences
+G102231	Genetics
+G160741	Physiology : other topics
+G166591	Paediatrics
+G111091	Information Technology
+G122278	Political science
+G10590	Microelectronics. Optoelectronics
+G130	Swiss history
+G362	Ecclesiastical history
+G419	Ecclesiastical history
+G759	Swiss history
+G81	Swiss history
+G40604	Physiology : other topics
+G110880	Economics
+G128917	Political science
+G140265	Political science
+G144578	Religious studies, Theology
+G107267	Public Health and Health Services
+G125408	Neurology, Psychiatry
+G127323	Neurology, Psychiatry
+G52908	Neurology, Psychiatry
+G169503	Information Technology
+G61917	Ethnology
+G67796	Ethnology
+G3130	Organic Chemistry
+G33651	Information Technology
+G34279	Information Technology
+G3527	Chemical Engineering
+G39422	Information Technology
+G4021	Organic Chemistry
+G4427	Organic Chemistry
+G45565	Material Sciences
+G56959	Mathematics
+G64949	Mathematics
+G107878	Mathematics
+G117898	Mathematics
+G25493	Mathematics
+G31071	Mathematics
+G46921	Mathematics
+G52346	Mathematics
+G57534	Mathematics
+G51300	Experimental Cancer Research
+G31334	Veterinary Medicine
+G5772	Biochemistry
+G158956	Molecular Biology
+G130083	Hydrology, Limnology, Glaciology
+G149835	Hydrology, Limnology, Glaciology
+G149964	Zoology
+G66536	Environmental Sciences
+G102040	Astronomy, Astrophysics and Space Sciences
+G112183	Astronomy, Astrophysics and Space Sciences
+G116090	Astronomy, Astrophysics and Space Sciences
+G124924	Climatology. Atmospherical Chemistry, Aeronomy
+G130406	Other disciplines of Physics
+G132553	Astronomy, Astrophysics and Space Sciences
+G139119	Astronomy, Astrophysics and Space Sciences
+G147561	Meteorology
+G149182	Climatology. Atmospherical Chemistry, Aeronomy
+G149663	Astronomy, Astrophysics and Space Sciences
+G157150	Climatology. Atmospherical Chemistry, Aeronomy
+G162926	Astronomy, Astrophysics and Space Sciences
+G163206	Climatology. Atmospherical Chemistry, Aeronomy
+G169241	Climatology. Atmospherical Chemistry, Aeronomy
+G49146	Astronomy, Astrophysics and Space Sciences
+G68171	Climatology. Atmospherical Chemistry, Aeronomy
+G102293	Clinical Immunology and Immunopathology
+G159979	Education and learning sciences, subject-specific education
+G111782	Neurophysiology and Brain Research
+G159682	Information Technology
+G59319	Neurophysiology and Brain Research
+G68041	Neurophysiology and Brain Research
+G46427	Sociology
+G52327	Material Sciences
+G67738	Material Sciences
+G119846	Information Technology
+G147383	Astronomy, Astrophysics and Space Sciences
+G160759	Astronomy, Astrophysics and Space Sciences
+G120671	Psychology
+G64926	Cellular Biology, Cytology
+G65572	Ethnology
+G25472	Swiss history
+G41749	Ethnology
+G47942	Sociology
+G52111	Sociology
+G56245	Sociology
+G100297	Inorganic Chemistry
+G101263	Physical Chemistry
+G164019	Inorganic Chemistry
+G36001	Inorganic Chemistry
+G122528	Arts
+G132570	Arts
+G133967	Architecture and Social urban science
+G135479	Mechanical Engineering
+G144397	Mechanical Engineering
+G2410	Romance languages and literature
+G28778	Romance languages and literature
+G112456	Science of management
+G118688	Communication sciences
+G147666	Science of management
+G160627	Economics
+G192549	Science of management
+G27743	Genetics
+G6853	Veterinary Medicine
+G8671	Genetics
+G9163	Animal Breeding
+G43764	Methods of Epidemiology and Preventive Medicine
+G123900	Methods of Epidemiology and Preventive Medicine
+G38948	Ethology
+G260	Education and learning sciences, subject-specific education
+G698	Education and learning sciences, subject-specific education
+G5727	Physiology : other topics
+G5974	Physiology : other topics
+G6387	Physiology : other topics
+G7210	Physiology : other topics
+G8182	Neurophysiology and Brain Research
+G9152	Neurophysiology and Brain Research
+G25715	Pharmacology, Pharmacy
+G8483	Pharmacology, Pharmacy
+G126753	Mechanical Engineering
+G140506	Mechanical Engineering
+G171018	Interdisciplinary
+G175535	Mechanical Engineering
+G131286	Material Sciences
+G155593	Biochemistry
+G55423	Molecular Biology
+G61831	Information Technology
+G183215	Economics
+G187229	Economics
+G190870	Economics
+G50127	Environmental Research
+G62618	Experimental Microbiology
+G53285	Inorganic Chemistry
+G146864	Education and learning sciences, subject-specific education
+G188899	Education and learning sciences, subject-specific education
+G115662	Pedology
+G127568	Other disciplines of Environmental Sciences
+G129476	Other disciplines of Environmental Sciences
+G149283	Geochemistry
+G136877	Education and learning sciences, subject-specific education
+G135721	Communication sciences
+G42344	Neurophysiology and Brain Research
+G160497	Information Technology
+G101716	Swiss history
+G109351	General history (without pre-and early history)
+G1311	Romance languages and literature
+G131750	General history (without pre-and early history)
+G149597	General history (without pre-and early history)
+G15251	General history (without pre-and early history)
+G177	Swiss history
+G179	Swiss history
+G1922	Ancient history and Classical studies
+G2133	Ancient history and Classical studies
+G2231	Swiss history
+G2396	General history (without pre-and early history)
+G26236	Romance languages and literature
+G26347	Ancient history and Classical studies
+G313	Ancient history and Classical studies
+G36948	Religious studies, Theology
+G37306	General history (without pre-and early history)
+G38653	Ecclesiastical history
+G40377	Other languages and literature
+G444	General history (without pre-and early history)
+G46758	Other languages and literature
+G49156	Swiss history
+G49157	Swiss history
+G49652	Swiss history
+G50991	General history (without pre-and early history)
+G53562	Other languages and literature
+G56655	Other languages and literature
+G6	Swiss history
+G603	Ancient history and Classical studies
+G61996	Swiss history
+G63867	Swiss history
+G64923	Other languages and literature
+G68048	General history (without pre-and early history)
+G749	Swiss history
+G776	Swiss history
+G104003	Organic Chemistry
+G111781	Organic Chemistry
+G33616	Organic Chemistry
+G63475	Organic Chemistry
+G132102	Condensed Matter Physics
+G137833	Condensed Matter Physics
+G54537	Information Technology
+G61405	Information Technology
+G53650	Other languages and literature
+G110992	Paediatrics
+G112658	Social work
+G35672	Sociology
+G39509	Immunology, Immunopathology
+G116803	Veterinary Medicine
+G28810	Experimental Microbiology
+G39733	Experimental Microbiology
+G50745	Medical Microbiology
+G64102	Medical Microbiology
+G197518	Communication sciences
+G43142	Ancient history and Classical studies
+G55103	Other languages and literature
+G166809	Information Technology
+G197633	Science of management
+G8628	Clinical Cancer Research
+G27894	Information Technology
+G33905	Information Technology
+G40838	Information Technology
+G167143	Neurophysiology and Brain Research
+G103669	Neurology, Psychiatry
+G42171	Neurology, Psychiatry
+G61578	Neurology, Psychiatry
+G122235	Experimental Cancer Research
+G127490	Experimental Cancer Research
+G112326	Civil Engineering
+G3717	Inorganic Chemistry
+G33626	Clinical Pathophysiology
+G37486	Physiology : other topics
+G67559	Archaeology
+G128944	Economics
+G137348	Information Technology
+G150519	Mathematics
+G166526	Ecology
+G40427	Endocrinology
+G50776	Endocrinology
+G111074	Social geography and ecology
+G30108	Biomedical Engineering
+G8278	Ophthalmology
+G116396	Music, Theatre
+G43406	Mathematics
+G62178	Astronomy, Astrophysics and Space Sciences
+G6843	Paediatrics
+G7140	Paediatrics
+G7367	Paediatrics
+G124954	Occupational Medicine, Ergonomy
+G167381	Public Health and Health Services
+G100310	Information Technology
+G101498	Civil Engineering
+G105287	Information Technology
+G105455	Information Technology
+G109257	Civil Engineering
+G117670	Civil Engineering
+G126385	Civil Engineering
+G127386	Information Technology
+G26997	Other disciplines of Engineering Sciences
+G27591	Information Technology
+G32503	Information Technology
+G34269	Information Technology
+G39379	Civil Engineering
+G45311	Information Technology
+G45416	Civil Engineering
+G49116	Information Technology
+G50766	Information Technology
+G52462	Information Technology
+G54114	Civil Engineering
+G5609	Civil Engineering
+G5630	Information Technology
+G59189	Information Technology
+G59213	Information Technology
+G65013	Civil Engineering
+G68155	Information Technology
+G68200	Information Technology
+G135260	Psychology
+G135213	Psychology
+G53022	Philosophy
+G139466	Political science
+G62334	Biochemistry
+G51218	Physics
+G44241	Economics
+G123089	Communication sciences
+G137148	Communication sciences
+G140475	Ethnology
+G176	Psychology
+G44439	Psychology
+G61111	Education and learning sciences, subject-specific education
+G66323	Education and learning sciences, subject-specific education
+G157086	Material Sciences
+G53737	Clinical Nutritional Research
+G154138	Medical Microbiology
+G170811	Experimental Microbiology
+G68488	Medical Microbiology
+G62439	Infectious Diseases
+G152035	Biomedical Engineering
+G161639	Biomedical Engineering
+G185917	Medical Microbiology
+G5729	Pharmacology, Pharmacy
+G6407	Pharmacology, Pharmacy
+G7197	Pharmacology, Pharmacy
+G201542	Legal sciences
+G117169	Religious studies, Theology
+G162680	Psychology
+G169822	Psychology
+G100318	Clinical Cardiovascular Research
+G111015	Material Sciences
+G62149	Other disciplines of Physics
+G55573	Palaeontology
+G63762	Palaeontology
+G31297	Ophthalmology
+G53750	Ophthalmology
+G65250	Ophthalmology
+G10830	Material Sciences
+G128178	Other disciplines of Engineering Sciences
+G26160	Other disciplines of Physics
+G28858	Other disciplines of Physics
+G32113	Other disciplines of Physics
+G135745	Clinical Cardiovascular Research
+G66707	Civil Engineering
+G10430	Sociology
+G1070	Archaeology
+G6080	Ecology
+G150088	Material Sciences
+G50811	Endocrinology
+G154516	Experimental Cancer Research
+G173923	Organic Chemistry
+G125896	Political science
+G66283	Social geography and ecology
+G154157	Environmental Research
+G32377	Agricultural and Forestry Sciences
+G33553	Agricultural and Forestry Sciences
+G38911	Agricultural and Forestry Sciences
+G38965	Agricultural and Forestry Sciences
+G39498	Agricultural and Forestry Sciences
+G45036	Agricultural and Forestry Sciences
+G122169	Mechanical Engineering
+G125041	Mechanical Engineering
+G149507	Agricultural and Forestry Sciences
+G166654	Botany
+G101920	Geophysics
+G105352	Archaeology
+G109177	Geophysics
+G121229	Swiss history
+G125016	Civil Engineering
+G126690	Geophysics
+G129562	Geophysics
+G133759	Geophysics
+G171017	Interdisciplinary
+G63542	Archaeology
+G64544	Geophysics
+G62239	Theoretical Physics
+G37314	Endocrinology
+G67146	Psychology
+G149578	Neurology, Psychiatry
+G154372	Genetics
+G119844	Particle Physics
+G125551	Particle Physics
+G129914	Particle Physics
+G135188	Particle Physics
+G135453	Particle Physics
+G141140	Particle Physics
+G146644	Particle Physics
+G159948	Particle Physics
+G994	Archaeology
+G110942	Fluid Dynamics
+G146761	Hydrology, Limnology, Glaciology
+G57753	Information Technology
+G1183	German and English languages and literature
+G47325	Otorhinolaryngology
+G210596	Education and learning sciences, subject-specific education
+G26478	Clinical Pathophysiology
+G15410	Legal sciences
+G130594	Other disciplines of Physics
+G146619	Physical Chemistry
+G44021	Condensed Matter Physics
+G44023	Condensed Matter Physics
+G112280	Pedology
+G113737	Pedology
+G150150	Other disciplines of Environmental Sciences
+G66910	Pedology
+G38159	Ecology
+G29032	Clinical Pathophysiology
+G30254	Clinical Pathophysiology
+G37468	Clinical Pathophysiology
+G41958	Clinical Immunology and Immunopathology
+G42192	Internal Medicine
+G49773	Immunology, Immunopathology
+G52445	Internal Medicine
+G52538	Immunology, Immunopathology
+G7990	Clinical Pathophysiology
+G9321	Clinical Pathophysiology
+G101733	Legal sciences
+G105762	Communication sciences
+G109297	Legal sciences
+G126744	Legal sciences
+G140462	Legal sciences
+G54544	Information Technology
+G58507	Sociology
+G117953	Pedology
+G115756	Ethnology
+G127156	Religious studies, Theology
+G185123	Neurophysiology and Brain Research
+G176284	Other disciplines of Physics
+G196245	Internal Medicine
+G25468	Clinical Cardiovascular Research
+G29275	Cardiovascular Research
+G30315	Clinical Pathophysiology
+G9006	Clinical Cardiovascular Research
+G9541	Clinical Cardiovascular Research
+G105282	Information Technology
+G109377	Information Technology
+G111643	Information Technology
+G119770	Information Technology
+G119906	Information Technology
+G121635	Information Technology
+G121842	Information Technology
+G122036	Information Technology
+G127334	Information Technology
+G135038	Mathematics
+G140392	Information Technology
+G26538	Information Technology
+G28994	Information Technology
+G34170	Information Technology
+G37821	Genetics
+G45699	Information Technology
+G52439	Information Technology
+G5496	Information Technology
+G61493	Information Technology
+G64837	Information Technology
+G66648	Information Technology
+G34893	Other disciplines of Engineering Sciences
+G44749	Pedology
+G157206	Arts
+G32697	Condensed Matter Physics
+G40569	Condensed Matter Physics
+G5347	Condensed Matter Physics
+G108383	Experimental Microbiology
+G122530	Experimental Microbiology
+G121728	Other disciplines of Environmental Sciences
+G121755	Other disciplines of Environmental Sciences
+G103863	Mathematics
+G9551	Social Paediatrics
+G136279	Hydrology, Limnology, Glaciology
+G153944	Other disciplines of Environmental Sciences
+G3491	Geochronology
+G184635	Physical Chemistry
+G205750	German and English languages and literature
+G25548	Astronomy, Astrophysics and Space Sciences
+G30291	Astronomy, Astrophysics and Space Sciences
+G32528	Astronomy, Astrophysics and Space Sciences
+G36179	Astronomy, Astrophysics and Space Sciences
+G39404	Astronomy, Astrophysics and Space Sciences
+G5123	Astronomy, Astrophysics and Space Sciences
+G64553	Astronomy, Astrophysics and Space Sciences
+G108352	Experimental Microbiology
+G117395	Immunology, Immunopathology
+G212010	Other disciplines of Environmental Sciences
+G100692	Theoretical Physics
+G107932	Condensed Matter Physics
+G109523	Theoretical Physics
+G117412	Condensed Matter Physics
+G128678	Condensed Matter Physics
+G40345	Condensed Matter Physics
+G42324	Condensed Matter Physics
+G43346	Other disciplines of Physics
+G47105	Condensed Matter Physics
+G1117	Archaeology
+G1326	Archaeology
+G1535	Archaeology
+G792	Archaeology
+G6715	Immunology, Immunopathology
+G7548	Immunology, Immunopathology
+G7103	Clinical Endocrinology
+G169231	Biomedical Engineering
+G116181	Social geography and ecology
+G118006	Social geography and ecology
+G51045	Occupational Medicine, Ergonomy
+G145052	Ecclesiastical history
+G194077	Religious studies, Theology
+G198726	Religious studies, Theology
+G58535	Psychology
+G58537	Economics
+G201113	Psychology
+G100739	Civil Engineering
+G26443	Other disciplines of Engineering Sciences
+G3761	Civil Engineering
+G4000	Civil Engineering
+G40545	Other disciplines of Engineering Sciences
+G4219	Civil Engineering
+G42390	Geology
+G5059	Other disciplines of Engineering Sciences
+G50769	Civil Engineering
+G54050	Civil Engineering
+G57128	Civil Engineering
+G59256	Mathematics
+G162392	Psychology
+G56777	Psychology
+G105171	Mathematics
+G41819	Mathematics
+G52269	Mathematics
+G65014	Mathematics
+G114391	Visual arts and Art history
+G118473	Visual arts and Art history
+G127949	Cancer
+G1206	Romance languages and literature
+G2037	Swiss history
+G209872	Genetics
+G113058	Inorganic Chemistry
+G133766	Organic Chemistry
+G29843	Organic Chemistry
+G66941	Organic Chemistry
+G124101	Neurology, Psychiatry
+G130769	Neurophysiology and Brain Research
+G140334	Neurology, Psychiatry
+G163064	Neurophysiology and Brain Research
+G182332	Neurophysiology and Brain Research
+G208141	Neurophysiology and Brain Research
+G160684	Education and learning sciences, subject-specific education
+G62416	Political science
+G44750	Agricultural and Forestry Sciences
+G6994	Biochemistry
+G141113	Physiology : other topics
+G45074	Biochemistry
+G170132	Pathophysiology
+G118623	Philosophy
+G132849	Philosophy
+G2776	Particle Physics
+G40931	Particle Physics
+G50631	Particle Physics
+G53840	Particle Physics
+G57188	Particle Physics
+G61788	Particle Physics
+G140450	Hydrology, Limnology, Glaciology
+G149128	Hydrology, Limnology, Glaciology
+G105936	Physiology : other topics
+G141689	Ethnology
+G39182	Geology
+G42132	Geology
+G4230	Geology
+G45714	Geology
+G49558	Geology
+G5452	Geology
+G10982	Education and learning sciences, subject-specific education
+G111041	Mathematics
+G62171	Condensed Matter Physics
+G46131	Archaeology
+G53982	Pathophysiology
+G115557	Veterinary Medicine
+G53525	Medical Microbiology
+G65517	Tropical Medicine
+G8518	Molecular Biology
+G168865	Health
+G188869	Arts
+G29006	Physical Chemistry
+G2929	Physical Chemistry
+G3141	Physical Chemistry
+G3365	Physical Chemistry
+G33883	Physical Chemistry
+G3555	Physical Chemistry
+G3811	Physical Chemistry
+G3991	Physical Chemistry
+G4285	Physical Chemistry
+G4405	Physical Chemistry
+G4711	Physical Chemistry
+G4985	Physical Chemistry
+G5553	Physical Chemistry
+G30952	Experimental Cancer Research
+G40726	Experimental Cancer Research
+G52769	Experimental Cancer Research
+G8754	Experimental Cancer Research
+G9432	Experimental Cancer Research
+G156110	Other disciplines of Earth Sciences
+G25174	Biophysics
+G4264	Mathematics
+G4546	Mathematics
+G115727	Communication sciences
+G7288	Ecology
+G4541	Climatology. Atmospherical Chemistry, Aeronomy
+G158633	Other disciplines of Engineering Sciences
+G188991	Biophysics
+G63394	Condensed Matter Physics
+G2025	Economics
+G1302	Ethnology
+G405	Ethnology
+G66816	Information Technology
+G66915	Information Technology
+G201115	Romance languages and literature
+G51825	Genetics

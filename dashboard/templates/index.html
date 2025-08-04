@@ -1,0 +1,312 @@
+{% extends "layouts/base.html" %}
+{% load static %}
+
+{% block title %}SNSF Dashboard{% endblock %}
+
+{% block content %}
+<style>
+  .blur-background .card {
+    filter: blur(4px);
+    transition: filter 0.3s ease;
+  }
+  .no-blur .card {
+    filter: none !important;
+  }
+  .chart-modal {
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+  #fullChartCanvas {
+    width: 100% !important;
+    height: 400px !important;
+  }
+  .card canvas {
+    min-height: 250px;
+  }
+
+  select.form-control, select.form-control option {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+  }
+</style>
+
+<div class="content">
+  <div class="row">
+    <div class="col-md-12">
+      <div id="insights" class="section">
+        <ul class="nav nav-tabs mb-4" id="insightsTabs">
+          <li class="nav-item">
+            <a class="nav-link active" href="#" onclick="switchInsightsSubtab('charts')">Charts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" onclick="switchInsightsSubtab('sna')">SNA</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" onclick="switchInsightsSubtab('diversity_Charts')">Diversity Charts</a>
+          </li>
+        </ul>
+
+        <div id="charts" class="insights-subtab">
+          <div class="row">
+            {% for chart_id, title in chart_configs %}
+            <div class="col-md-6 mb-4" onclick="showChart('{{ chart_id }}')">
+              <div class="card h-100">
+                <div class="card-body">
+                  <h6 class="text-center">{{ title }}</h6>
+                  <canvas id="{{ chart_id }}"></canvas>
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div id="sna" class="insights-subtab" style="display:none;">
+          <div class="row">
+            <div class="col-md-12">
+              <h4 class="title text-white">Social Network Graphs</h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-12 mb-4">
+              <h5 class="text-info">Grant vs Person</h5>
+              <div id="graph1" class="border rounded bg-white p-2"></div>
+            </div>
+            <div class="col-md-12 mb-4">
+              <h5 class="text-info">Grant vs Discipline</h5>
+              <div id="graph2" class="border rounded bg-white p-2"></div>
+            </div>
+            <div class="col-md-12 mb-4">
+              <h5 class="text-info">Person vs Institution</h5>
+              <div id="graph3" class="border rounded bg-white p-2"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="diversity_Charts" class="insights-subtab" style="display:none;">
+          <div class="row" id="diversity-charts">
+            <!-- Chart cards will be dynamically injected by diversity_chart.js -->
+          </div>
+        </div>
+      </div>
+
+      <div id="nlp" class="section" style="display:none">
+        <div class="card">
+          <div class="card-body nlp-section">
+            <h5 class="card-title">Natural Language Processing</h5>
+            <img src="{% static 'images/nlp_cloud.png' %}" alt="NLP Cloud">
+            <input type="text" id="nlpSearch" class="form-control" placeholder="Search keywords or titles">
+
+            <div class="row mt-3">
+              <div class="col-md-4">
+                <label>Discipline Filter</label>
+                <select class="form-control" id="disciplineFilter" onchange="applyNlpFilters()">
+                  <option value="all">All</option>
+                  {% for discipline in disciplines %}
+                    <option value="{{ discipline }}">{{ discipline }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label>Year Filter</label>
+                <select class="form-control" id="yearFilter" onchange="applyNlpFilters()">
+                  <option value="all">All</option>
+                  {% for year in years %}
+                    <option value="{{ year }}">{{ year }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label>NLP Model</label>
+                <select class="form-control" id="modelSelector" onchange="applyNlpFilters()">
+                  <option value="tfidf">TF-IDF</option>
+                  <option value="rake">RAKE</option>
+                  <option value="lda">LDA</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <table class="table">
+                <thead><tr><th>Keyword</th><th>Main Discipline</th><th>Title</th></tr></thead>
+                <tbody id="nlpTableBody">
+                  {% for row in keyword_matches %}
+                  <tr>
+                    <td>{{ row.Keyword }}</td>
+                    <td>{{ row.MainDiscipline }}</td>
+                    <td>{{ row.Title }}</td>
+                  </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+<script>
+  document.getElementById("nlpSearch").addEventListener("input", function () {
+    const search = this.value.toLowerCase();
+    document.querySelectorAll("#nlpTableBody tr").forEach(row => {
+      const text = row.textContent.toLowerCase();
+      row.style.display = text.includes(search) ? "" : "none";
+    });
+  });
+
+  function applyNlpFilters() {
+    const year = document.getElementById("yearFilter").value;
+    const discipline = document.getElementById("disciplineFilter").value;
+    const model = document.getElementById("modelSelector").value;
+
+    fetch(`/nlp-data?year=${year}&discipline=${discipline}&model=${model}`)
+      .then(response => response.json())
+      .then(data => {
+        const tbody = document.getElementById("nlpTableBody");
+        tbody.innerHTML = "";
+        data.forEach(row => {
+          tbody.innerHTML += `<tr>
+            <td>${row.Keyword}</td>
+            <td>${row.MainDiscipline}</td>
+            <td>${row.Title}</td>
+          </tr>`;
+        });
+      });
+  }
+</script>
+
+    </div>
+  </div>
+</div>
+
+<div id="fullChartModal" class="modal fade" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content chart-modal">
+      <div class="modal-header">
+        <h5 class="modal-title" id="chartModalTitle">Chart View</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div id="dynamicFilters" class="mb-3"></div>
+        <canvas id="fullChartCanvas" height="400" style="width:100%; max-height:400px;"></canvas>
+        <div class="mt-3" id="chartSummary"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('.section');
+  let chartsInitialized = false;
+  let diversityChartsInitialized = false;
+  let currentChartInstance = null;
+
+  function switchTab(id) {
+    sections.forEach(sec => sec.style.display = 'none');
+    const target = document.getElementById(id);
+    if (target) {
+      target.style.display = 'block';
+      if (id === 'insights') {
+        switchInsightsSubtab('charts');
+        if (!chartsInitialized) {
+          setTimeout(() => {
+            loadAllCharts();
+            chartsInitialized = true;
+          }, 200);
+        }
+      }
+    }
+  }
+
+  function switchInsightsSubtab(tabId) {
+    document.querySelectorAll('.insights-subtab').forEach(tab => tab.style.display = 'none');
+    document.getElementById(tabId).style.display = 'block';
+    document.querySelectorAll('#insightsTabs .nav-link').forEach(link => link.classList.remove('active'));
+    const clicked = Array.from(document.querySelectorAll('#insightsTabs .nav-link'))
+      .find(link => link.textContent.trim().toLowerCase().includes(tabId.split('_')[0]));
+    if (clicked) clicked.classList.add('active');
+
+    if (tabId === 'diversity_Charts' && !diversityChartsInitialized) {
+      setTimeout(() => {
+        if (typeof loadDiversityCharts === 'function') loadDiversityCharts();
+        diversityChartsInitialized = true;
+      }, 200);
+    }
+  }
+
+  function resolveDataKey(chartId) {
+    const map = {
+      'fundingChart': 'funding_over_time',
+      'institutionsChart': 'institution_trend',
+      'disciplineChart': 'discipline_distribution',
+      'avgFundingChart': 'avg_funding',
+      'grantsPerYearChart': 'grants_per_year',
+      'topResearchersChart': 'top_researchers',
+      'topInstitutionsChart': 'top_institutions'
+    };
+    return map[chartId];
+  }
+
+  function showChart(chartId) {
+    document.querySelectorAll('#charts .card').forEach(card => card.classList.add('blur-background'));
+    document.getElementById(chartId).closest('.card').classList.add('no-blur');
+
+    const modal = new bootstrap.Modal(document.getElementById('fullChartModal'));
+
+    const oldCanvas = document.getElementById('fullChartCanvas');
+    if (oldCanvas) oldCanvas.remove();
+
+    const newCanvas = document.createElement('canvas');
+    newCanvas.id = 'fullChartCanvas';
+    newCanvas.height = 400;
+    newCanvas.style.maxHeight = '400px';
+    newCanvas.style.width = '100%';
+    document.querySelector('#fullChartModal .modal-body').insertBefore(newCanvas, document.getElementById('chartSummary'));
+
+    document.getElementById('fullChartModal').dataset.chartId = chartId;
+
+    let filterHTML = '';
+    if (["fundingChart", "avgFundingChart", "grantsPerYearChart"].includes(chartId)) {
+      filterHTML = `<label for='yearRange'>Year Range</label><select id='yearRange' class='form-select' onchange='applyFilter()'><option value='all'>All Years</option><option value='2015-2017'>2015 - 2017</option><option value='2018-2020'>2018 - 2020</option><option value='2021-2023'>2021 - 2023</option></select>`;
+    } else if (["institutionsChart", "topInstitutionsChart"].includes(chartId)) {
+      const options = Object.keys(fullData.institution_trend).map(inst => `<option value="${inst}">${inst}</option>`).join('');
+      filterHTML = `<label for='institutionSelect'>Institution</label><select id='institutionSelect' class='form-select' onchange='applyFilter()'><option value='all'>All Institutions</option>${options}</select>`;
+    } else if (chartId === 'disciplineChart') {
+      const options = fullData.discipline_distribution.map(d => `<option value="${d.MainDiscipline}">${d.MainDiscipline}</option>`).join('');
+      filterHTML = `<label for='disciplineSelect'>Discipline</label><select id='disciplineSelect' class='form-select' onchange='applyFilter()'><option value='all'>All Disciplines</option>${options}</select>`;
+    } else if (chartId === 'topResearchersChart') {
+      const options = fullData.top_researchers.labels.map(r => `<option value="${r}">${r}</option>`).join('');
+      filterHTML = `<label for='researcherSelect'>Researcher</label><select id='researcherSelect' class='form-select' onchange='applyFilter()'><option value='all'>All Researchers</option>${options}</select>`;
+    }
+    document.getElementById('dynamicFilters').innerHTML = filterHTML;
+
+    modal.show();
+    setTimeout(() => {
+      const dataAvailable = fullData && Object.keys(fullData).length && fullData[resolveDataKey(chartId)];
+      if (dataAvailable && (Array.isArray(dataAvailable) ? dataAvailable.length : Object.keys(dataAvailable).length)) {
+        drawFilteredChart(chartId, 'all');
+      } else {
+        document.getElementById('fullChartCanvas').style.display = 'none';
+        document.getElementById('chartSummary').innerHTML = `<div class="alert alert-warning text-center">No data available for this chart.</div>`;
+      }
+    }, 100);
+  }
+
+  function applyFilter() {
+    const chartId = document.getElementById('fullChartModal').dataset.chartId;
+    const selected = document.querySelector('#dynamicFilters select')?.value || 'all';
+    drawFilteredChart(chartId, selected);
+  }
+
+  document.getElementById('fullChartModal').addEventListener('hidden.bs.modal', () => {
+    document.querySelectorAll('#charts .card').forEach(card => card.classList.remove('blur-background', 'no-blur'));
+  });
+
+  window.onload = () => {
+    switchTab('insights');
+  };
+</script>
+
+<script src="{% static 'assets/js/diversity_chart.js' %}"></script>
+
+{% endblock content %}

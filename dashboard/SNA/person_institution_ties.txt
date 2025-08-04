@@ -1,0 +1,2067 @@
+PersonNode	InstitutionNode
+P713247	Department of Chemistry Faculty of Science University of Zagreb
+P796800	Room 302 Shanghai Institute of Materia Medica Chinese Academy of Sciences
+P776407	CNRS Institut des sciences végétales Bât. 23;Département de Biologie Végétale Faculté des Sciences Université de Genève;School of Life Sciences  Sun Yat-sen University
+P746137	Institute of Tibetan Plateau Research Chinese Academy of Sciences
+P711141	Faculty of Civil Engineering Department of Materials University of Zagreb
+P746121	Institute of Hydraulic Structures Department of Hydraulic Engineering Tsinghua University
+P789325	State Key Lab. of Magn. Reson. Innov. Acad. for Prec.Meas. Sci. &amp; Tech. Chinese Academy of Sciences
+P775250	Postgraduate Institute of Medical Education and Research (PGIMER) Chandigarh
+P713240	Department of Geophysics  University of Zagreb
+P720957	UM-DAE-Center for Excellence in BasicScience University of Mumbai &amp; Department of Atomic Energy
+P735975	Institute of Geosciences Fluminense Federal University
+P774505	CSIR-Central Drug Research Institute
+P724127	Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR)
+P775305	Department of Neurochemistry NIMHANS - National Institute of Mental Health and Neurosciences
+P719336	Amrita Centre for Nanosciences Amrita Institute of Medical Science
+P776125	Public Health Foundation of India (PHFI)
+P735901	Federal University of Juiz de Fora
+P788235	Cheng lab School of Life Sciences Xiamen University
+P633075	Department of Chemical Engineering Indian Institute of Technology Madras
+P746122	College Of Environmental Sciences Peking University
+P669872	Pontifícia Universidade Católica do Rio PUC
+P796991	THE UNIVERSITY OF HONG KONG SHENZHEN INSTITUTE OF RESEARCH AND INNOVATION
+P720249	National Institute of Plant Genome Research
+P735938	Instituto de Pesquisa Ambiental da Amazônia
+P712882	Institute of Social Sciences Ivo Pilar
+P735966	Department of Microbiology &amp; Cell Biology Indian Institute of Science New Biological Sciences Building
+P554779	All India Institute of Medical Sciences Department of Biotechnology
+P714325	Department of Mathematics Faculty of Science University of Zagreb
+P594818	Centre of Social Medicine &amp; Community Health School of Social Sciences Jawaharlal Nehru University
+P653394	School of medicine Vietnam National University HCMC
+P740583	Yonsei University Health System
+P735996	Universidade de São Paulo Instituto de Físi
+P548295	Human Genetics Division CSIR-Indian Institute of Chemical Biology
+P776010	Indraprastha Institute of Information Technology
+P714866	University  Yamanashi
+P786069	Department of Agricultural Economics and Pol Faculty of Economics and Rural Development Vietnam National University of Agriculture
+P776017	JIPMER Department of Medical Oncology
+P726944	Thermal Engineering Laboratory Academy of Science and Technology Hiroshima University
+P776009	National Institutes of Health National Institute of Research in Tuberculos
+P792307	Laboratory of Functional Neural Circuitry Institute of Neuroscience Center for Excellence in Brain Science and I
+P715244	Department of Biology Faculty of Science University of Zagreb
+P541818	M.S. Swaminathan Research Foundation
+P598745	Graduate School of Environmental Studies  Nagoya University
+P778125	Faculty of Physics Nuclear Physcis Department VNU University of Science
+P776245	Department of Microbiology &amp; Cell Biology Indian Institute of Science
+P776288	Indian Institute of Technology Kanpur Biological Sciences and Bioengineering
+P723698	?National Institute of Plant Genome Research
+P736002	Instituto Alberto Luiz Coimbra de Pós-Gradu. Universidade Federal do Rio de Janeiro
+P740305	Soft Matter nano-Assembly group Deaprtment of Chemistry KAIST
+P740558	Data Frameworks and Platforms Lab  Halla University
+P548292	Department for Neurobiology National Centre for Biological Sciences
+P531841	Department of Textile Technology Indian Institute of Technology (IIT) Delhi
+P796778	Room A103, Teaching Building School of Medicine Zhejiang University
+P738939	KITECH (Korea Institute of Industrial Techno
+P122457	Faculty of Natural Sciences Department of Physics University of Zagreb
+P715442	Department of Psychology Faculty of Humanities and Social Sciences University of Zagreb
+P796853	Jiangsu Key Laboratory of Zoonosis  Yangzhou University
+P735963	Pontifícia Universidade Católica do Rio PUC
+P511625	Dept. of Molecular Science and Technology  Ajou University
+P796758	Shenyang Pharmaceutical University
+P740326	Seoul National University Hospital Department of Nuclear Medicine
+P714910	Energy System Division Research Center for Advanced Sci &amp; Tech University of Tokyo
+P723315	CSIR-Indian Institute of Integrative Medicin Division of Cancer Pharmacology
+P786054	Environmental Chemistry and Ecotoxicology Re Faculty of Biotechnology, Chemistry and Envi PHENIKAA University
+P746108	Beijing Academy of Agriculture and Forestry Beijing Agro-Biotechnology  Research Center
+P796818	Laboratory of Environmental Microbiology College of Engineering Peking University
+P726920	Smart Materials Laboratory Mechanical Engineering Shibaura Institute of Technology
+P735840	Fundação Oswaldo Cruz FIOCRUZ
+P746014	Room, 725 Department of Chemistry Zhejiang University
+P735971	Laboratory of phytogeography and evolutionar Departamento de Ciências Florestais Universidade Federal de Lavras
+P710499	Shibaura Institute of Technology (SIT) Dept. of Engineering Science and Mechanics
+P796935	Institute of Laboratory Animal Science Chinese Academy of Medical Science and Peking Union Medical College
+P548296	Bose Institute
+P735962	Unknown
+P779655	Faculty of Computer Science and Engineering Ho Chi Minh City University of Technology
+P735995	University of Vila Velha
+P554887	Genome Dynamics Project Department of Genome Medicine Tokyo Metropolitan Inst. of Medical Science
+P785561	Institute of Cultural Studies Vietnam Academy of Social Sciences Vietnam National Institute of Culture and Ar
+P796883	Zhejiang University
+P740298	Chemical Dynamics &amp; Nanomaterials Lab. Department of Chemistry Korea Adv. Institute of Science &amp; Technology
+P726494	Graduate School of Arts and Sciences  The University of Tokyo
+P784366	Vietnam National University of Agriculture
+P714954	Faculty of Engineering Department of Applied Chemistry Kyushu University
+P740301	Yonsei Institute of Convergence Technology School of Integrated Technology Yonsei University
+P717441	Ruder Boškovic Institute Division of Molecular Biology Laboratory of cell biophysics
+P723465	Narayana Nethralaya,
+P735837	Department of Fundamental Chemistry  Federal University of Pernambuco
+P726501	Principles of Software Engineering and Prog. Languages Kyushu University
+P649549	Kaist Department of Chemical and Biomolecular Engineering
+P775255	Indian Spinal Injuries Centre Sector C, Vasant Kunj New Delhi
+P784076	Education for Sustainable Development School of Biotechnology International University
+P726916	Okinawa Institute of Science and Technology
+P739134	Institute of Advanced Optics and Photonics School of Basic Sciences Hanbat National University
+P631937	HPC Architecture and Application Res. Cent. Faculty Electrical Engineering and Computing University of Zagreb
+P797116	The Brain Cognition and Brain Disease Instit School of Life and Health Sciences Shenzhen Institute of Advanced Technology,Ch
+P650226	Hanjang University
+P796912	Shanghai Jiao Tong University School of Agriculture and Biology B513
+P783738	University Fac.Health Social Sciences and Behavior Hanoi University of Public Health
+P740306	Jang Lab  KAIST
+P786043	Faculty of Computer Science and Engineering Ho Chi Minh City University of Technology
+P717397	Department of Histology &amp; Embryology Faculty of Medicine Rijeka University of Rijeka
+P524217	Klinik für Orthopädie &amp; Traumatologie Inselspital Bern Universität Bern
+P617276	Université Alassane Ouattara Bouaké
+P584370	Laboratory of Advanced Fibers Department of Functional Materials Empa
+P596138	School of Chemistry University of Sydney
+P509906	Fachhochschule Nordwestschweiz Hochschule für Life Sciences
+P4900	Departement Mathematik ETH Zürich
+P542291	Departement Angewandte Linguistik Institut für Übersetzen und Dolmetschen Zürcher Hochschule für Angew. Wissenschaften
+P566947	Institute of Sociology Bulgarian Academy of Sciences
+P57760	Klinik und Poliklinik für Dermatologie Inselspital
+P3773	Anatomisches Institut Universität Basel
+P117830	Institut für Islamwissenschaft und Neuere Orientalische Philologie Universität Bern
+P654353	GeoForschungsZentrum Potsdam Sektion 5.4
+P44869	Geriatrische Universitätsklinik Bern C.L. Lory-Haus Inselspital
+P573105	Institut für Soziologie Albert-Ludwigs-Universität
+P85811	Laboratoire du Sommeil Hôpital Belle Idée
+P720870	Département de Mathématiques Université Catholique de Louvain
+P502346	Centre interfacultaire en droits de l'enfant  Université de Genève
+P9623	Unknown
+P26091	Centre de recherche LINES Faculté des sciences sociales et politiques Université de Lausanne
+P8862	Inst. de travaux hydrauliques (ITH) Département de Génie civil EPF - Ecublens
+P4420	Gruppe Arbeitsphysiologie/Arbeitsmedizin Institut für Hygiene und Arbeitsphysiologie ETH-Zentrum NW
+P3588	Institut für Integrative Biologie Departement Umweltwissenschaften ETHZ
+P20512	Université de Bordeaux II Laboratoire d'Histologie et d'Embryologie
+P76689	Departement Biomedizin Universität Basel
+P135467	Krebsforschung Schweiz
+P702274	Team 4 Cardiovascular Epidemiology &amp; Sudden Cardiovascular Research Center (PARCC) Paris Descartes University
+P39914	Laboratorium für Festkörperphysik ETH Zürich
+P28039	Department of Biology University of Bergen
+P502307	Institut f. Theorie der Gestaltung &amp; Kunst Zürcher Hochschule der Künste Zürcher Fachhochschule
+P82190	Lindenhofspital Bern
+P751970	Jožef Stefan Institute
+P50565	Centre Vaudois de Recherches Pédagogiques
+P737334	Institut Spezielle Pädagogik und Psychologie Pädagogische Hochschule der FHNW
+P3374	Institut de Métallurgie Structurale Université de Neuchâtel
+P108789	Service de Neurologie Département des Neurosciences Cliniques CHUV
+P510360	Institut für Biomechanik ETH Zürich
+P9692	Abteilung Oberflächengewässer EAWAG
+P748334	Institut für Integrierte Systeme ETH Zürich
+P93696	Abteilung Strukturbiologie und Biophysik Biozentrum Universität Basel
+P558355	Institute of Communication and Public Policy Fac. of Communication, Culture &amp; Society USI Università della Svizzera italiana
+P512218	Institut für Politikwissenschaft Universität Zürich
+P131010	Schweizerdeutsches Wörterbuch
+P9027	Eidg. Technische Hochschule
+P86971	Comprehensive Cancer Center Zürich Univerity Hospital Zürich
+P44889	WSL - Institut für Schnee- und Lawinenforschung SLF
+P518936	ISTeP  Université Pierre et Marie Curie
+P537956	Departement für Ökonomie Universität Zürich
+P11694	Unknown
+P28055	Musée International d'Horlogerie
+P67376	Abteilung Anästhesie Universität Kinderspital beider Basel
+P15692	Unknown
+P690678	Institut für Hausarztmedizin UniversitätsSpital Zürich Universität Zürich
+P671865	CNRS
+P24558	HerzKlinik Hirslanden Klinik Hirslanden
+P93755	UniversitätsSpital Zürich Klinik für Angiologie
+P8157	Service de Médecine Interne Département de Médecine CHUV
+P26987	Institute for Public Communication (ICP) Università della Svizzera italiana
+P638542	Kommunikations- und Medienwissenschaft Heinrich Heine Universität
+P59175	Unknown
+P26346	Unknown
+P26002	Décanat de la Faculté de médecine Université de Genève;Hôpitaux Universitaires de Genève Service d'Angiologie et d'Hémostase
+P593199	Institut für Erziehungswissenschaft Universität Tübingen
+P507819	Universitäre Psychiatrische Kliniken Basel  Universität Basel
+P524006	Technische Universität München
+P11582	Section d'Italien Faculté des Lettres Université de Lausanne
+P548178	Health Economics Unit University of Cape Town
+P57715	Unité de Neuroimagerie Service de Neuropsychiatrie Hôpital Universitaire Genève
+P120207	Executive Environmental Agency Ministry of Environment and Water
+P67371	Section d'Histoire Faculté des Lettres Université de Lausanne
+P8662	Unknown
+P13258	Institut für Klinische Pharmakologie Universität Bern;Sozialdienst Bern Stadt
+P116932	Geologisches Institut ETH Zürich
+P522278	Department of Shelf Ecosystems Institute of Biology of the Southern Seas
+P564260	Synchrotron Lichtquelle Schweiz Paul Scherrer Institut
+P602911	Unknown
+P511703	Université Paris Dauphine
+P20459	Laboratorium für Hochenergiephysik Albert Einstein Center Universität Bern
+P23917	Centre d'hydrogéologie et de géothermie Université de Neuchâtel
+P788353	Zentrum für Zahnmedizin Universität Zürich
+P40576	Institut de Biologie et de Physiologie végétales Université de Lausanne
+P11726	FPSE  Université de Genève
+P8929	Psychiatrie und Psychotherapie FMH Psychosomatische u. Psychosoziale Medizin SAPPM
+P135514	World Health Organization
+P554047	Institut für Biomedizinische Ethik und Medizingeschichte Ethik-Zentrum der Universität Zürich
+P62318	Institut für Informatik Universität Bern
+P28010	Unknown
+P97116	Center of Religious Culture of the State University of Kurgan
+P110127	Theodor Kocher Institut Medizinische Fakultät Universität Bern
+P54635	Ångström Laboratoriet Institutionen för Materialkemi Uppsala Universitet
+P521100	Unknown
+P627294	Unknown
+P12956	Forschung und Wirtschaftsbeziehungen ETH-Zentrum;Institut für Atmosphäre und Klima ETH Zürich
+P128152	Institut universitaire en finance - GFRI Université de Genève
+P538219	Institut für Chemie Universität Zürich
+P592769	Turiba University
+P564451	Institut für Diagnostische Radiologie Departement Medizinische Radiologie Universitätsspital Zürich
+P119323	Lehrstuhl für Organische Chemie II Ruhr-Universität Bochum
+P54384	Eidg. Technische Hochschule
+P44025	Institut F.-A. Forel Université de Genève
+P116702	Unknown
+P8900	Unknown
+P70373	Institut für Geologie und Paläontologie Universität Innsbruck
+P544481	Archives du Chapitre cathédral
+P119997	Inst. of Experimental Pathology, Oncology and Radiobiology Nat. Academy of Sciences of Ukraine
+P644054	Forests and Governance Programme Center for International Forestry Research
+P533518	Laboratoire de traitement d'images médicales EPFL - STI - IBI-STI - MIPLAB
+P537806	Department of Bionanoscience Faculty of Applied Science Delft University of Technology
+P674252	University of the Western Cape
+P537350	Institut für Klinische Pharmakologie Universität Bern
+P762589	Medizinische Universität
+P570129	Paul Scherrer Institut
+P617048	Swiss Space Center ENT CTS-GE EPFL
+P66882	Abteilung für Psychiatrische Forschung Psychiatrische Universitätsklinik Zürich
+P24675	Fakultät für Psychologie Universität Basel
+P22879	Unknown
+P22028	Abteilung für Psychiatrische Neurophysiologie Universitätsklinik für Psychiatrie
+P129961	Laboratoire de Performance Intégrée au Design EPFL - ENAC - IA - LIPID
+P588522	Universität Konstanz
+P546736	Chaire d'algorithmes numériques et calcul haute performance EPFL - SB - MATHICSE - ANCHP
+P12822	Unknown
+P122792	FPSE  Université de Genève
+P117083	Institut für Föderalismus Universität Freiburg
+P792353	IRCGN
+P31067	Novartis Pharma AG Arthritis &amp; Bone Metabolism
+P20457	Laboratorium für Hochenergiephysik Albert Einstein Center Universität Bern
+P75820	Laboratorium für Organische Chemie ETH Zürich
+P562899	Department of Organic Chemistry Faculty of Chemical Engineering and Technolo University of Zagreb
+P25406	Geologisches Institut ETH Zürich
+P522692	Centre Albert Hirschman sur la démocratie - The Graduate Institute
+P33304	Graduate school of business Université of North Carolina
+P21943	Kinder- und Jugendpsychiatrische Poliklinik Universitäre Psychiatrische Dienste Bern
+P10973	Unknown
+P12480	CETEL Faculté de droit Université de Genève
+P20708	seecon international  gmbh
+P553231	Institut für Ecopreneurship Hochschule für Life Sciences Fachhochschule Nordwestschweiz
+P518392	Zentrum für Fisch- und Wildtiermedizin FIWI Vetsuisse Fakultät Universität Bern
+P27111	Laboratoire d'intermodalité des transports et de planification EPFL-ENAC-INTER-LITEP
+P11929	Institut für Sozial- und Präventivmedizin Universität Basel Swiss TPH
+P537840	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P632221	IEOR Department  University of California, Berkeley
+P662372	Developmental Biology Unit European Molecular Biology Laboratory EMBL
+P20210	Institut für Anatomie Universität Bern
+P540670	Institut für Raum- und Landschaftsplanung ETH-Hönggerberg
+P523034	Kantonsspital St.Gallen
+P29136	Abteilung für Hämatologie Universitätsspital Basel
+P3518	Institut für Pflanzenwissenschaften Universität Bern
+P57776	Klinik und Poliklinik für Dermatologie Inselspital
+P118682	Dept. of Microbiology University Clinical Centre Tuzla
+P608821	Agrobioinstitute
+P66866	Institut für Quantenelektronik ETH Zürich
+P33218	Deutsches Seminar Universität Basel
+P57906	University of New South Wales The Garvan Institute of Medical Research/ St. Vincent's Hospital
+P519076	Lab. de Traitement des Eaux Usées (LATEU) IFAN Univ. Cheikh Anta DIOP
+P32005	Wirtschaftswissenschaftliche Fakultät Universität Basel
+P663627	Zürcher Hochschule der Künste  Zürcher Fachhochschule
+P705685	University of Oxford
+P12629	Abteilung für Nephrologie Medizinische Universitäts-Kinderklinik Inselspital
+P656243	Bundesamt für Umwelt BAFU
+P534866	Pädagogische Hochschule Thurgau
+P19546	Institut für Mechanische Systeme ETH Zürich
+P599527	Fachbereich für Mathematik und Statistik Universität St. Gallen
+P519321	CrossKlinik
+P36501	Neurologische Klinik und Poliklinik Universitätsspital Basel
+P126557	Unknown
+P95395	Strategic Environmental Sanitation Planning Department Sanitation, Water and Solid Waste Eawag
+P508568	Päd. Endokrinologisches Institut Zürich
+P23678	Unknown
+P103009	Département de Physique de la Matière Quantique (DQMP) Université de Genève
+P2309	WSL - Institut für Schnee- und Lawinenforschung SLF
+P122973	Laboratoire d'automatique EPFL - STI - IGM - LA1
+P785256	Institute for Innovative Learning Mahidol University
+P11495	Institut Suisse prophylaxie alcoolisme
+P12583	Unknown
+P10462	Centre Integratif de Genomique Faculté de Biologie et Médecine Université de Lausanne
+P38482	Institut für Pharmazeutische Wissenschaften ETH Zürich
+P3808	Dépt de Médecine Génétique &amp; Développement Faculté de Médecine;Institut des sciences de l'environnement Université de Genève
+P562314	Scuola universitaria professionale della Svizzera italiana (SUPSI)
+P45774	Novartis Pharma AG Arthritis &amp; Bone Metabolism
+P31220	BUL
+P524252	Institut d'informatique Université de Neuchâtel
+P10849	Zentrum für Zahnmedizin Universität Zürich
+P51243	Institut d'informatique et Intelligence artificielle Université de Neuchâtel
+P137642	Haute Ecole de Gestion Genève HES-SO
+P616187	Department of Linguistics University of California Santa Barbara
+P111130	Institut für Kommunikationswissenschaft Universität Salzburg
+P96496	Institut für Innovation &amp; Entrepreneurship Departement Wirtschaft Berner Fachhochschule
+P89295	Radiochemistry Laboratory Institute of the Human Brain Russian Academy of Sciences
+P48089	Institut für Teilchen- und Astrophysik ETH Zürich
+P3322	Institut für Pharmakologie und Toxikologie Universität Zürich
+P79428	Inst. Radio Engineering Electronics Russian Academy of Sciences
+P552573	Institute of Plant Protection (IPP) Chinese Academy of Agricultural Sciences ( CAAS )
+P54213	Université d'Antananarivo
+P617134	TaTEDO Centre for Sustainable Modern Energy Experti
+P11714	Physik-Institut Universität Zürich
+P17810	Institut für Theoretische Physik ETH Zürich
+P10119	Medizinische Klinik Kantonsspital
+P2142	Laboratoire d'électronique générale 1 EPFL - STI - IMM - LEG1
+P115670	Unknown
+P20034	Institut für Geochemie und Petrologie ETH Zürich
+P46212	Neurochirurgische Klinik Kantonsspital Aarau AG
+P663380	Korean Advanced Institute for Science and Technology KAIST
+P128793	Bundesamt für Veterinärwesen Bibliothek
+P24653	Unknown
+P504771	Institute of Water Supply and Environmental Cracow University of Technology
+P11411	Unknown
+P569308	Unknown
+P49435	Unknown
+P500207	Departement Materialwissenschaft ETH Zürich
+P135457	Institut für Medizinische Mikrobiologie Universität Zürich
+P9300	Forschungsanstalt Agroscope Reckenholz-Tänikon ART
+P62269	Klinik für Geburtshilfe Departement Frauenheilkunde Universitätsspital Zürich
+P1908	Unknown
+P635040	Azerbaijan Diplomatic Academy
+P503646	Institut suisse de recherche expérimentale sur le cancer EPFL SV ISREC
+P11952	Unknown
+P758622	Fachbereich Geographie Philipps-Universität Marburg
+P32954	Klinik für Onkologie Universitätsspital Zürich
+P10620	Fachgruppe Nachrichtentechnik Institut für Kommunikationstechnik ETH - Zentrum
+P33215	Schweizerisches Literaturarchiv
+P537750	Englisches Seminar Universität Zürich
+P19068	Laboratorium für Kristallographie ETH Zürich
+P627405	Laboratoire de Recherche en Neuroimagerie Departement de Neuroscience Cliniques CHUV
+P508536	Departement Neurochirurgie Neurochirurgische Klinik Universitätsspital Basel
+P554695	Forschung und Entwicklung Hochschule für Musik Fachhochschule Nordwestschweiz FHNW
+P547734	Institut für Elektronik ETH Zürich
+P533605	Unknown
+P5213	Unknown
+P524254	Institut de mathématiques de géométrie et applications EPFL - SB - MATHGEOM
+P20468	OMI Medicine University of Fribourg
+P4755	Institut de Théorie des Phénomènes Physiques EPFL SB ITP LPPC
+P45937	FB Wirtschaftswissenschaften Universität Konstanz
+P662979	Dept. of Computer Science and Engineering Seoul National University
+P672876	Institut für Theoretische Physik Universität Bremen
+P66760	Centre Universitaire d'Informatique Université de Genève
+P49662	Institut für angewandte Physik Universität Bern
+P108122	ETH-Rat;Institut für Molekulare Biologie Universität Zürich;Stab Generalsekretariat Universität Zürich
+P84245	Biotechnologie Institut Thurgau an der Universität Konstanz
+P9361	Service des Monuments historiques du canton du Valais
+P10887	Institut für Hygiene und Mikrobiologie der Universität
+P54465	Institut für Politikwissenschaft Universität Bern
+P1778	Unknown
+P31065	Institut für Theoretische Physik Universität Zürich
+P678659	Information security group Department of Computer Science ETH Zürich
+P500163	Addiction Info Suisse
+P85582	Nukleare Energieforschung Paul Scherrer Institut
+P709891	Fakultät für Wirtschafts- und Sozialwissensc Helmut-Schmidt-Universität
+P692530	Winchester School of Art University of Southampton
+P18734	Laboratoire d'Eco-épidémiologie Institut de Biologie Université de Neuchâtel
+P41877	Département de Biochimie Faculté des Sciences II Université de Genève
+P563183	Lab. Molecular Diagnostics National Sci. Center Inst. Eptl. Clin. Med.
+P542104	Klinik für Gastroenterologie und Hepatologie Departement Innere Medizin Universitätsspital Zürich
+P606926	Ovidius University Constanta
+P10817	Service de psychiatrie enfant et adolescent Département universitaire de psychiatrie Université de Genève
+P60283	Society for international Development SID
+P82335	Service de psychiatrie enfant et adolescent Département universitaire de psychiatrie Université de Genève
+P540394	Consumer Behavior Institute for Environmental Decisions IED ETH Zürich
+P3455	Abteilung Zellbiologie Biozentrum Universität Basel
+P594482	Faculté de Psychologie Université de Genève
+P633506	Swiss Light Source Paul Scherrer Institut
+P8891	Unknown
+P744968	IAM Institut für Angewandte Medienwissenschaft ZHAW
+P683230	Laboratoire Paul Painlevé U.F.R. de Mathématiques Université des Sciences et Technologies
+P522457	Plant Protection Institute of Albania
+P37781	Institut Soziale Arbeit und Gesundheit Hochschule für Soziale Arbeit Fachhochschule Nordwestschweiz
+P526044	University of Central Asia
+P4812	Département des sciences de la Terre Université de Genève
+P91070	Laboratoire de microsystèmes 2 EPFL - STI - IMT - LMIS2
+P2076	Unknown
+P14041	Klinik für Viszeral- und Transplantationschirurgie Universitätsspital Zürich
+P82387	Laboratoire de construction et conservation EPFL - ENAC - IA - LCC
+P27414	Unknown
+P20374	Unknown
+P644004	Service de Chirurgie Cardio-Vasculaire Département de chirurgie - CHUV
+P10312	Department of Psychology and Neuroscience Duke University
+P575020	Haute École Pédagogique du Canton de Vaud
+P563861	Dept. Regional Geography Tbilisi State University (TSU)
+P35283	Universitätsklinik und -Poliklinik für Psychiatrie, Psychotherapie und Psychosomatik des Kindes- und Jugendalters
+P10342	Institut suisse de pédagogie pour la formation professionnelle
+P745287	Community University of the Chapecó Region, Department of Environmental Sciences,
+P130444	Institut Kindergarten- / Unterstufe Pädagogische Hochschule Fachhochschule Nordwestschweiz
+P127655	Institute of State and Law Academy of Sciences of Georgia
+P1708	Institut für Arbeitsforschung und Organisationsberatung
+P547330	Abt. Personal und Organisation Wirtschaftswissenschaftliches Zentrum (WWZ) Universität Basel
+P568463	Klinik für Endokrinologie, Diabetologie und Klinische Ernährung Universitätsspital Zürich
+P38526	Professur für Informatik ETH Zürich
+P12511	Department of Microbiology and Immunology University of Michigan Medical School
+P523933	Service d'alcoologie Dépt de médecine et santé communautaire Centre Hospitalier Universitaire Vaudois
+P503509	Laboratoire de traitement des signaux EPFL - STI - IEL - LTS
+P3526	Unknown
+P662138	Faculty of Public Health Department of Health University of Ibadan
+P18972	IDHEAP Universität Lausanne
+P12108	Dokuzentrum Gesundheitswesen
+P660751	Swiss Federal Research Inst. WSL
+P85834	Material Science and Engineering École Polytechnique Fédérale de Lausanne
+P672581	NEAD Département de Psychologie Université de Genève
+P500493	Haute école de travail social et de la santé HES-SO
+P31522	Institut für Radio-Onkologie Kantonsspital Aarau AG
+P115024	WSL - Institut für Schnee- und Lawinenforschung SLF
+P548265	Centre d'analyse minérale Institut de Minéralogie et Géochimie Université de Lausanne
+P31086	Sektor Ausbildung und Krankenpflege Kantonspital
+P63007	Division de Néphrologie et d'Hypertension CHUV
+P20037	Institut für Atmosphäre und Klima ETH Zürich
+P611220	Institut für Atmosphäre und Klima ETH Zürich
+P11535	Fondation Mintaka pour la Recherche Médicale
+P71226	Service de Médecine Intensive Adulte et Centre des brûlés CHUV
+P603619	Institut für Biomedizinische Ethik und Medizingeschichte Ethik-Zentrum der Universität Zürich
+P559205	Abteilung Radio-Onkologie Vetsuisse-Fakultät Universität Zürich
+P91077	Paul Scherrer Institut
+P96410	Centre for Cognitive Neuroscience Department of Psychology
+P9625	Unknown
+P126251	Institute of Nuclear Physics Laboratory of Composite Materials Academy of Sciences of Uzbekistan
+P528378	Pädagogische Hochschule des Kantons St. Gallen
+P590686	Faculty of Biology and Pedology Moldavian State University
+P724932	Institut für Geschichte  Universität München
+P13035	Centre de recherches en physique des plasmas EPFL - SB - CRPP
+P7997	Klinik für Gastroenterologie Universitätsspital Zürich
+P574653	Institute of Research for Development Laboratory of Plant Genome and Development UPVD
+P9634	Institut de structures EPFL - IS - ENAC
+P26335	Laboratoire de pollution atmosphérique EPFL - ENAC - ISTE - LPAS
+P21705	Institut universitaire romand de Santé au Travail UNISANTÉ
+P3566	Institut für Pathologie Medizinische Fakultät Universität Bern
+P635221	Faculty of Electrical Engineering and Information Technologies Ss. Cyril and Methodius University
+P599888	Berner Fachhochschule Architektur, Holz und Bau
+P45964	University College London Eastman Dental Institute and Hospital
+P34486	County Children's Hospital
+P106391	Geographisches Institut Universität Bern
+P600044	Institut universitaire romand de Santé au Travail UNISANTÉ
+P652188	Chair of Strategic Management and Innovation D-MTEC ETH Zürich
+P7888	Unknown
+P83946	Foundation for Research on Information Technologies in Society (IT'IS);Institut für Bildverarbeitung Informationstechnologie und Elektrotechnik ETH Zürich
+P546355	Luftfremdstoffe / Umwelttechnik 500 - Mobility, Energy and Environment EMPA
+P505286	Anthropologisches Institut und Museum Universität Zürich
+P23635	Biology Department Queen Elizabeth College
+P634473	Hochschule für Agrar-, Forst- und Lebensmittelwissenschaften HAFL Berner Fachhochschule BFH
+P537857	Abteilung Oberflächengewässer EAWAG;Department Fish Ecology and Evolution Eawag
+P652905	Abteilung für Entwicklungsimmunologie Medizinische Universität Innsbruck Biocenter
+P12072	Institut für Germanistik Universität Bern
+P75138	Department of Physics Tbilisi State University
+P58808	Departement Volkswirtschaftslehre Universität Bern
+P31118	Tergeso AG
+P524107	Fachbereich Mathematik Universität Dortmund
+P643273	Lab. de Biologie Moléculaire et Cellulaire Institut de Biologie Université de Neuchâtel
+P21714	Centre de Cytologie et de Dépistage du Cancer
+P631487	Institut für Computerlinguistik Universität Zürich
+P16378	Unknown
+P62222	Institut Forschung und Entwicklung Pädagogische Hochschule Fachhochschule Nordwestschweiz
+P10676	Faculté des lettres et sciences humaines Université de Neuchâtel
+P41277	Institut de géologie et de paléontologie Université de Lausanne
+P659210	Laboratoire de théorie et simulation des matériaux EPFL - STI - IMX - THEOS
+P12140	Klinik für kleine Haustiere Universität Bern
+P2318	Institut für Pflanzen- und Mikrobiologie Universität Zürich
+P11426	Museum der Kulturen
+P116677	Institut für Föderalismus Universität Freiburg
+P514362	Laboratoire de Cristallographie Université de Genève
+P53440	ETH Zurich NCCR MUST
+P26216	Center for periodontol Research and oral molecular biology University of Illinois
+P2172	Unknown
+P47233	Dept. of Animal Sciences University of Illinois College of Agriculture
+P506342	Institut für Geodäsie und Photogrammetrie ETH Zürich
+P72112	Klinik für Kardiologie Departement Innere Medizin Universitätsspital Zürich
+P702977	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P4604	Conférence Intercantonale de l'instruction publique CIIP
+P11665	Institut für Geochemie und Petrologie ETH Zürich
+P634781	Academy of Science of Moldova Institute of Chemistry
+P31267	Unknown
+P2861	Institut de Physique Université de Neuchâtel
+P507877	Lab. de Dynamique des Cellules Souches-EPFL SV-IBI-LDCS
+P94826	Departement Geschichte Universität Basel
+P92979	PAGES International Project Office
+P78965	Schweizerische Vogelwarte Sempach
+P641790	Lee Kuan Yew School of Public Policy National University of Singapore
+P66436	Departement für Chemie, Biochemie und Pharmazie Universität Bern
+P15164	Paul Scherrer Institut
+P40827	Institut für Systemsoftware Johannes Kepler Universität
+P22109	Dépt des Neurosciences Fondamentales Faculté de Médecine Université de Genève
+P576546	Institut für Soziologie Universität Basel
+P129770	Psychiatrische Klinik Münsterlingen
+P20844	Unknown
+P27764	Centre Universitaire d'Informatique Université de Genève
+P511316	Swiss Tropical and Public Health Institute
+P705689	Department of Economics University of Bristol
+P531356	Zürcher Hochschule der Künste
+P70763	Institut de recherches économiques Université de Neuchâtel
+P591961	Jacobs Center for Productive Youth Development Universität Zürich
+P569437	Paul Scherrer Institut
+P27325	Sezione dell'azione sociale
+P62371	FE Wirtschafts- und Sozialwissenschaften Eidg. Forschungsanstalt für Wald Schnee und Landschaft WSL
+P109955	Psychiatriezentrum PZM
+P533776	Klinik und Poliklinik für Radio-Onkologie Inselspital
+P57739	Institut für Operations Research ETH Zürich
+P23189	Institut für Integrative Biologie Departement Umweltwissenschaften ETHZ
+P31092	Institut für Mechanische Systeme ETH Zürich
+P12195	Departement Weiterbildung, Forschung und Dienstleistung Interkantonale Hochschule für Heilpädagogik
+P564608	Laboratory of nano- composite State Unitar Organization “Fan va Tarrakiet” Tashkent State Technical University
+P560685	Filière Technique en radiologie médicale TRM Haute école de santé vaud HES-SO
+P15100	Division of Physical Chemistry Department of Chemistry Lund University
+P625565	Institut für Umweltentscheidungen ETH Zürich
+P4879	Organisch-chemisches Institut Universität Zürich
+P122444	Institut des sciences et ingénierie chimiques EPFL - SB - ISIC
+P12173	Unknown
+P99705	Swiss Federal Institute for Technology ETH NADEL Center for Development and Cooperation
+P520543	Département de Biologie Faculté des Sciences Université de Fribourg
+P537325	Laboratoire de télédétection environnementale EPFL - ENAC - IIE - LTE
+P660709	UFSP Asien und Europa Universität Zürich
+P85627	Swiss Federal Institute of Aquatic Science and Technology (EAWAG)
+P19317	Phonetisches Laboratorium Institut für Computerlinguistik Universität Zürich
+P96495	Departement für Pathologie Universitätsspital Zürich
+P697103	Institut des sciences de la Terre Université de Lausanne
+P33228	Abt. Pädiatrische Onkologie und Hämatologie Universiäts-Kinderspital beider Basel
+P10890	Geographisches Institut Universität Zürich
+P88874	Laboratoire des dispositifs nanoélectroniques EPFL - STI - IEL - NANOLAB
+P701094	Friedrich Miescher Institute for Biomedical Research
+P82118	Unknown
+P2878	Institut für angewandte Physik Universität Bern
+P40754	Swiss Federal Research Inst. WSL
+P711104	Klinik für Infektiologie &amp; Spitalhygiene Kantonsspital Aarau Universitätsspital Basel
+P4691	Unknown
+P716237	Institut Éthique Histoire Humanités Université de Genève
+P32006	Psychiatrische Poliklinik Universitätsspital Zürich
+P515186	Institut de Géologie Université de Neuchâtel
+P666382	Faculty of Economics St. Petersburg State University
+P91692	Laboratoire de mécanique appliquée et d'analyse de fiabilité EPFL - STI - IGM - LMAF
+P54585	Departement Geschichte Universität Basel
+P80048	Laboratory of Macrokinetics Institute of Chemical Physics Russian Academy of Sciences
+P555927	Product Development Group Zurich Dept. of Mechanical and Process Engineering ETH Zürich
+P13070	Arbeitsgruppe PLENAR
+P112130	Laboratoire de nanodynamique moléculaire EPFL - SB - ISIC - LND
+P713099	Institute for Research in Biomedicine (IRB)  Università della Svizzera italiana
+P89241	Biozentrum Universität Basel
+P528340	Institut für Geophysik ETH Zürich
+P709804	EPFL Valais Wallis
+P594981	Haute Ecole Pédagogique UER de didactiques du français
+P721395	Collegium Helveticum ETH-Zentrum
+P532897	Rechtswissenschaftliches Institut Universität Zürich
+P22795	Unknown
+P36408	Aztekin Lab SV ISREC EPFL
+P10080	Universitätsinstitut für Diagnostische, Interventionelle &amp; Pädiatrische Radiologie Inselspital
+P11291	Aztekin Lab SV ISREC EPFL
+P117266	DMC IUMSP Université de Lausanne
+P540764	Zentrum Religionsforschung Universität Luzern
+P31723	Abteilung Pneumologie Universitäts-Kinderspital beider Basel
+P11007	Département des Sciences Politiques IUHEI
+P633100	Department Agronomy University of Ljubljana
+P65872	Centre d' Informatique Hospitalière Hôpital Cantonal Universitaire de Genève
+P515397	Haute Ecole Arc Santé HES-SO
+P568347	Service de Néphrologie Département de Médecine CHUV
+P730028	University of Zurich
+P585880	RWTH Aachen Biologie
+P85922	Unknown
+P635433	University of Maribor
+P507483	Département de Biologie Moléculaire Faculté des Sciences Université de Genève
+P12215	Swiss Federal Research Inst. WSL
+P82187	Institut für Geologie Universität Bern
+P530143	Institut für Biomedizinische Technik Universität Zürich und ETHZ
+P24194	Schweizer Institut für Sucht- und Gesundheitsforschung ISGF
+P12671	Unknown
+P552328	Laboratoire de biotechnologie computationnelle des systèmes EPFL - SB - ISIC - LCSB
+P666288	Institut de génomique fonctionelle de Lyon ENS
+P57835	Département de Chimie Physique Université de Genève
+P537457	Department of Political and Social Sciences European University Institute
+P568447	Institut für Polymere ETH Zürich
+P679871	School of Computing University of Leeds
+P41191	Unknown
+P107522	Unknown
+P635465	Institute of Semiconductor Physics National Academy of Sciences
+P9303	Klinik für Ohren-, Nasen-, Hals- und Gesichtschirurgie Universitätsspital Zürich
+P108941	Unknown
+P8449	Institut d'histoire de la Réformation Université de Genève
+P108780	WSL - Institut für Schnee- und Lawinenforschung SLF
+P541328	Departement Biomedical Engineering Universität Basel
+P25819	Esmertec AG
+P49081	CTU - Conzepte Technik Umwelt AG
+P736227	Departement Architektur ETH Zürich
+P91830	Service d'Informatique Médicale Département de Radiologie Hôpitaux Universitaires de Genève
+P593513	Paul Scherrer Institut
+P23623	Unknown
+P500668	Dipartimento formazione e apprendimento SUPSI
+P33241	Universitätsklinik für Viszerale Chirurgie und Medizin Inselspital, Universität Bern
+P28105	Département de Physique Université de Fribourg
+P72644	Institut de hautes études en administration publique Quartier UNIL-Mouline
+P23021	Department of applied physics
+P34217	Tissue Engineering Laboratory inSTI HEPIA HES-SO
+P121122	Institut de psychologie Faculté des Sciences Sociales et Politiques Université de Lausanne
+P555842	Department of Biology and Chemistry Paul Scherrer Institut
+P533697	Service de médecine des addictions Département de psychiatrie CHUV
+P16700	Unknown
+P513097	Wirtschaftswissenschaftliche Fakultät Universität Basel
+P122217	Theologische Fakultät Universität Luzern
+P519265	Unknown
+P9624	Swiss Krono AG Geschäftsleitung
+P563437	Faculty of Physics University of Belgrade
+P85583	Geologisches Institut ETH Zürich
+P8769	Unknown
+P121720	Centre Suisse d'Electronique et de Microtechnique SA
+P8667	Laboratoire d'Immunopathologie du Sida Service d'Immunologie et d'Allergie Hôpital de Beaumont
+P124699	Rechtswissenschaftliche Fakultät Universität Zürich
+P515044	Museum für Kunst und Geschichte
+P542444	Lehrstuhl für Versicherungswirtschaft
+P94973	Institut de structures EPFL - IS - ENAC
+P32195	Research Center for Statistics Geneva School of Economics and Management University of Geneva
+P528470	Institute of Oncology Research (IOR) Università della Svizzera Italiana (USI)
+P9070	Musées d'art et d'histoire de Genève
+P573765	Institut de l'Entreprise (IENE) Faculté des Sciences Economiques Université de Neuchâtel
+P39455	Hermeneutik und Religionsphilosophie Theologische Fakultät Universität Zürich
+P9750	Hôpital de Gériatrie
+P4950	Institut für Chemie- und Bioingenieurwissenschaften ETH Zürich
+P9728	Laboratoire des systèmes énergétiques EPFL-ENAC-ICARE-LASEN
+P518978	Institut für Kooperationsforschung und -entwicklung Hochschule für Angewandte Psychologie  FHNW
+P500174	Institut für Geologie Universität Bern
+P9110	Département d'Ecologie et d'Evolution Faculté de Biologie et de Médecine Université de Lausanne
+P118007	Department of Theoretical Physics A.Razmadze Mathematical Institute Georgian Academy of Sciences
+P135516	Institut für Systematische Botanik und Botanischer Garten Universität Zürich
+P20926	Division d'Investigations chirurgicales Faculté de Médecine Université de Genève
+P674213	Modilon General Hospital
+P606961	University of Bucharest Faculty of Mathematics
+P112561	Institut de psychologie Faculté des Sciences Sociales et Politiques Université de Lausanne
+P624068	Unknown
+P58092	Institut de transmissions, ondes et photonique, ITOP STI-EPFL
+P653535	Unknown
+P574542	Klinik und Poliklinik für Kardiologie Departement Herz und Gefässe Universitätsklinik, Inselspital
+P71719	AWK Engineering AG
+P530621	Radiologie Universitätsklinik Balgrist
+P576521	Unknown
+P32001	Paul Scherrer Institut
+P9040	Département d'économétrie METRI - SES Université de Genève
+P10051	Departement für Informatik Universität Freiburg
+P11975	Lab. d'électromagnétisme et acoustique Inst. de Transmissions, Ondes et Photonique EPFL - ITOP-LEMA
+P7553	Unité de recherche en santé HECV Santé HES-SO
+P720253	CEA/INAC
+P46260	Medizinische Poliklinik Departement Innere Medizin Universitätsspital Zürich
+P575579	Universitäts-Kinderspital beider Basel UKBB
+P545714	Department of Pure and Applied Chemistry University of Strathclyde
+P126295	Faculty of Economics Univeristy 'Kiril i Metodij'
+P549032	Klinik für Intensivmedizin Departement Klinische Forschung Inselspital
+P70664	Laboratoire de Pharmacologie générale et de Pharmacocinetique
+P75153	Département de comportement organisationnel Faculté des HEC Université de Lausanne
+P649489	Institut des Sciences du langage et de la communication Université de Neuchâtel
+P50209	Unknown
+P135461	Special Analytics and Molecular Diagnostics Institute of Clinical Chemistry Universitätsspital Zürich
+P83989	NCCR SESAM Institut für Psychologie Universität Basel
+P645161	Deutsches Zentrum für Luft- und Raumfahrt DLR Oberpfaffenhofen
+P48703	Département d'Ecologie et d'Evolution Faculté de Biologie et de Médecine Université de Lausanne
+P3624	Institut für Biotechnologie ETH-Hönggerberg;Pure and Applied Biochemistry Chemical Center Lund University
+P531402	Neuropsychologie Neuropädiatrie, Entwicklung, Rehabilitation Universitäts-Kinderklinik
+P580188	Faculté des Sciences Psycho. &amp; Education Campus du Solbosch ULB CP191
+P35499	Universitat Pompeu Fabra
+P634839	Palladin Institute of Biochemistry National Academy of Sciences of Ukraine
+P50951	Institut de recherches économiques Université de Neuchâtel
+P35901	Bundesamt für Gesundheit
+P27903	Haute Ecole de Santé de Genève (HEdS) HES-SO
+P573351	Queensland University of Technology
+P33274	Schweiz. Stiftung für die Photographie Kunsthaus
+P8640	Département des sciences de la Terre Université de Genève
+P9984	GAP-Optique Université de Genève
+P714892	Institute of Multidisciplinary Research for Advanced Materials Tohoku University
+P12836	Institut für Integrative Biologie Departement Umweltwissenschaften ETHZ
+P501569	Service archéologique Canton de Fribourg
+P503415	Zentrum für Fisch- und Wildtiermedizin FIWI Vetsuisse Fakultät Universität Bern
+P10710	Centre de Recherche de Genève
+P100940	Service d'Urologie CHUV
+P583758	Klinik für Infektiologie und Spitalhygiene Universitätsspital Basel
+P568771	Anthropologisches Institut und Museum Universität Zürich
+P24162	Service de la recherche en éducation (SRED) Bibliothèque
+P518915	Laboratory of Zoology Higher Teacher's Training College University of Yaounde I
+P12273	Institut für Infektionskrankheiten Universität Bern
+P10070	Thromboselabor Kinderklinik G3 Inselspital
+P122791	Institut Créa HEC Lausanne
+P122522	Institut für Umweltgeowissenschaften Universität Basel
+P105315	Inst. für Hydromechanik und Wasserwirtschaft ETH-Hönggerberg
+P698382	Fondation FORS Bâtiment Geopolis Université de Lausanne
+P607497	Département de physiologie cellulaire et métabolisme Université de Genève
+P45072	Unité de Rhinologie-Olfactologie Otorhinolaryngologie Hôpitaux Universitaires de Genève
+P658507	Environmental Change Institute (ECI) Oxford University Centre for the Environment University of Oxford
+P17147	Institut für Informatik Universität Bern
+P514156	Romanian Centre of Marine Geology Ministry of Research and Technology
+P633416	Thurgauer Wirtschaftsinstitut
+P700615	National Institute of Standards and Technology
+P43923	Institut für ökologischen Landbau Universität für Bodenkultur
+P8298	Laboratoire central de virologie Hôpital cantonal universitaire
+P127756	Heat Physics Department Uzbek Academy of Sciences
+P19207	Institut für Metallphysik und Technologie Departement für Materialwissenschaften ETH Zürich
+P542340	Eidg. Materialprüfungs- und Forschungsanstalt EMPA
+P49834	Respiratory Medicine Department Universitätsklinik Inselspital
+P500194	Schweizerisches Institut für Allergie- und Asthmaforschung
+P46009	Faculté de Psychologie et des Sciences de l'Education Université de Genève;FPSE  Université de Genève
+P12310	Unknown
+P718754	Chimie de la Matière Condensée CNRS UMR 7574 Sorbonne Université
+P693759	Instituto de Investigación en Educación Facultad de Educación University of Costa Rica
+P39909	Geology &amp; Geophysics Department Woods Hole Oceanographic Institution , MS #22
+P8825	Centre de Recherche Institut d'Hygiène Mentale
+P671512	Unknown
+P10763	Organisch-chemisches Institut Universität Zürich
+P549336	Institute of Geology Ministry of Education &amp; Science of Georgian legal Entity of Public Law Al. Jalenidze Ins
+P594344	Unité d'Orthopédie pédiatrique Département de Pédiatrie Hôpital Cantonal Universitaire
+P105986	GZR Géologie et Gestion des Ressources minérales UMR 7566 Université Nancy 1
+P117469	Institut de psychologie Faculté des Sciences Sociales et Politiques Université de Lausanne
+P138183	Faculty of Informatics Universitá della Svizzera Italiana (USI)
+P86733	Faculty of Geography Simferopol State University
+P25483	Neuroimmunologie und MS-Forschung Neurologische Poliklinik Universitätsspital Zürich;Neurologische Klinik Universitätsspital Zürich
+P10376	Groupe de Pharmacologie Section de Pharmacie Université de Lausanne
+P606293	Institut für Chemie Universität Zürich
+P118282	Laboratoire de protéines et peptides thérapeutiques EPFL SB ISIC LPPT
+P121025	Institut für Arbeitsökonomik Leibniz Universität Hannover
+P644645	Institut für Sozialethik Ethik-Zentrum Universität Zürich
+P533678	Ludwig-Maximilians-Universität Historisches Seminar Abt. Geschichte Ost-/ Südosteuropa
+P117933	State Technical University Faculty of Aerohydrodynamics
+P80318	Unité de Microbiologie BIVEG - Faculté des Sciences III Universié de Genève
+P34823	Swiss Federal Institute of Aquatic Science and Technology (EAWAG)
+P91683	Division d'Orthodontie Section de Médecine Dentaire Université de Genève
+P503527	Physik-Institut Universität Zürich
+P10058	Schweiz. Institut für Klein- und Mittelunternehmen (KMU-HSG) Universität St. Gallen
+P9700	Swiss Federal Research Inst. WSL
+P62658	Unknown
+P135342	Haute Ecole d'Art et de Design
+P633599	Universität Duisburg-Essen
+P4663	Section d'Histoire Faculté des Lettres Université de Lausanne
+P71945	Institut für Geochemie und Petrologie ETH Zürich
+P9254	Unknown
+P603935	SIB Swiss Institute of Bioinformatics Clinical Bioinformatics
+P100104	Institut für Neuroinformatik Universität Zürich Irchel und ETH Zürich
+P108762	Institut für Pflanzen- und Mikrobiologie  Universität Zürich
+P9094	Ufficio dei beni culturali
+P21899	Department of Chemistry University of Buffalo (SUNY)
+P12992	Universitäts-Kinderspital Zürich
+P4978	Institut für Mineralogie und Petrographie ETH Zürich
+P3777	Fondation pour Recherches Médicales Université de Genève
+P563127	NanoLab Faculty of Physics University of Belgrade
+P41106	Kantonsschule Zürcher Oberland Lehrer- und Lehrerinnenzimmer
+P545695	Département de Microbiologie Fondamentale Faculté de Biologie et de Médecine Université de Lausanne
+P794685	CNRS URA 180 Université Claude Bernard
+P20278	Centre d'Etude pour l'Amélioration de l'Habitat  (CETAH)
+P10623	Bereich Phytomedizin/Pathologie Institut für Pflanzenwissenschaften ETH-Zentrum
+P539190	Laboratoire de Physique des Solides Université de Paris-Sud associé au CNRS (URA 2)
+P49403	EPFL SV BMI LEN
+P13224	Institut für Elektronik ETH Zürich
+P784988	Inselspital Bern Neurochirurgie
+P120146	Dept. of Medico-Bio. Investigations Inst. of Bioorganic &amp; Petrochem. Ukrainian Academy of Sciences
+P607674	Universitätsklinik für Pneumologie Inselspital
+P9758	Département de Pharmacologie &amp; Toxicologie Faculté de Biologie et de Médecine Université de Lausanne
+P9988	Universität Basel
+P60414	Institute of Radioengineering and Electronics of Russian Academy of Sciences
+P12770	Abt. für Endokrinologie und Diabetologie Kinderspital Zürich Universitäts-Kinderklinik
+P560757	Psychologisches Institut Universität Zürich
+P9176	Institut de structures EPFL - IS - ENAC
+P11212	Zentrum für Zahnmedizin Universität Zürich
+P19726	Département d'astronomie Université de Genève
+P613820	IMSP, CMU Faculté de médecine Université de Genève
+P500249	Center for Hand Surgery and Therapy
+P13261	Kantonsarchäologie des Kantons Zürich
+P514172	SC ICPE Bistrita SA
+P671006	Etablissement Francais du Sang (EFS)
+P12728	Département de Pathologie et Immunologie Faculté de Médecine / CMU Université de Genève
+P62800	Département de Chimie Organique Université de Genève
+P12631	Institut für Veterinär-Bakteriologie Vetsuisse-Fakultät Universität Bern
+P596071	Nature Conservation and Landscape Ecology Institute of Earth and Environmental Science University of Freiburg
+P507188	Departement Design &amp; Kunst Hochschule Luzern
+P9073	Institut für Geodäsie und Photogrammetrie ETH Zürich
+P96810	Department of Experimental Physics Alikhanyan National Science Laboratory Yerevan Physics Institute
+P116887	Laboratoire de construction en composites EPFL - ENAC - IIC - CCLAB
+P118149	Chernobyl Scientific and Technical Center of International Research
+P616940	Institut de langue &amp; littérature hispaniques Faculté des lettres et sciences humaines Université de Neuchâtel
+P23182	Unknown
+P528256	CDCE Faculté de droit et de sciences criminelles Université de Lausanne
+P91948	Joint Res. Ctr. Eur. Comm. Space Applications Institute Marine Environment Unit
+P69710	Romanisches Seminar Universität Zürich
+P130938	Unknown
+P10306	Département de Pharmacologie &amp; Toxicologie Faculté de Biologie et de Médecine Université de Lausanne
+P6430	Bundesamt für Bauten und Logistik
+P17646	Agricultural Landscapes and Biodiversity Institute for Sustainability Sciences ISS Agroscope
+P738142	Department of Ecology and Evolution University of Lausanne
+P512746	SIB Swiss Institute of Bioinformatics Core-IT Group
+P97453	ARTORG Center for Biomedical Engineering Research University of Bern
+P10544	Département de Pharmacologie &amp; Toxicologie Faculté de Biologie et de Médecine Université de Lausanne
+P117840	Ahmed Yasawi Kazak-Turkish International University
+P592355	University of Split - FESB
+P542100	Bone Regeneration Department of Biomedicine DBM Universität Basel
+P624099	Department of History Michigan State University
+P12350	Dermatologische Klinik Universitätsspital Basel
+P41050	Institut Romand de Systématique et d'Ethique Faculté de théologie Université de Genève
+P8355	IHEID Fondation pour l'institut de hautes études internationales et du développement
+P19648	Observatoire de Genève Université de Genève
+P49728	Institut für Geophysik ETH Zürich
+P537975	Département de Psychiatrie CHUV
+P500325	Max-Planck-Institut für die Physik des Lichts
+P507675	Gerontopsychologie und Gerontologie Psychologisches Institut Universität Zürich
+P72068	ETHZ
+P574095	AO Forschungsinstitut (ARI)
+P546326	Seminar für Nahoststudien Universität Basel
+P8227	Laboratoire d'intermodalité des transports et de planification EPFL-ENAC-INTER-LITEP
+P12713	Institut für Germanistik Universität Bern
+P55804	Institut für Lebensmittelwissenschaften, Ernährung und Gesundheit ETH Zürich
+P23456	Agroscope Liebefeld-Posieux Eidg. Forschungsanstalt für Nutztiere &amp; Milchwirtschaft (ALP)
+P75850	Department of Medical Physics and Biomedical Engineering University College London
+P9896	Hôpital d'Enfants Service de pédiatrie II
+P12142	Antikenmuseum
+P26025	Planergemeinschaft Hannes Dubach Urs Kohlbrenner
+P555945	Ecole Pratique des Hautes Etudes Sciences historiques et philololgiques
+P515308	Département de Médecine Université de Fribourg
+P9250	Institut Universitaire de Médecine Sociale et Préventive - IUMSP CHUV et Université de Lausanne
+P19213	Biozentrum der Universität Basel Systembiologie
+P11620	Département de Botanique &amp; Biologie Végétale Université de Genève
+P117552	Agricultural Academy Sofia
+P547727	Département d'anthropologie et de sociologie du développement Institut de hautes études internationales
+P49823	Centre Leenaards de la Memoire CHUV Faculté de biologie et médecine Université de Lausanne
+P509437	Biozentrum der Universität Basel
+P126419	Institut Universitaire de Médecine Sociale et Préventive - IUMSP CHUV et Université de Lausanne
+P19750	Physik-Institut Universität Zürich
+P601800	Institut für Neues Testament Theologische Fakultät Universität Bern
+P1744	Unknown
+P10446	Medizinische Universitätspoliklinik Inselspital
+P12116	Departement Innere Medizin Universitätsspital Zürich
+P593899	School of Information Technology and Electrical Engineering The University of Queensland
+P22312	Département des sciences de la Terre Université de Genève
+P120682	Service de Médecine Préventive Hospitalière CHUV
+P645308	Sastra University
+P569719	Department for BioMedical Research  Universität Bern
+P24136	Division de Biochimie Département de Biologie Université de Fribourg
+P126163	Kantonsarchäologie Luzern
+P514886	Laboratoire de transfert de chaleur et de masse EPFL - STI - IGM - LTCM
+P122411	Stroke Center Universitätsklinik für Neurologie Inselspital Bern
+P26478	Dokumentationsstelle 'Kind und Umwelt'
+P595496	Institut für Philosophie Ruhr-Universität Bochum
+P706775	Estacion Experimental de Pastos Indio Hatuey
+P522295	Zentrum für Organisations- und Arbeitswissenschaften ETH Zürich
+P12290	Synergo Mobilität Politik Raum GmbH  synergo Mobility Politics Space GmbH
+P117807	Moscow State University Computional Mathematics and Cyber- netics Faculty
+P59870	Institut für Geologie Universität Bern
+P584617	Laboratoire de bio- et nano-instrumentation EPFL - STI - IBI-STI - LBNI
+P95723	Département de Chimie Organique Université de Genève
+P706773	Estacion Experimental de Pastos Indio Hatuey
+P3393	Laboratorium für Festkörperphysik ETH Zürich
+P521942	Institute of Metal Physics Russian Academy of Science
+P9538	Unknown
+P30431	Institut für Politikwissenschaft Universität Zürich;Synergo Mobilität Politik Raum GmbH  synergo Mobility Politics Space GmbH
+P551820	Politikwissenschaftliches Seminar Kultur- und Sozialwissenschaftliche Fakultät Universität Luzern
+P11454	Faculté des Sciences Sociales et Politiques Université de Lausanne
+P565371	Inst.e of Photogrammetry and Remote Sensing Dresden University of Technology
+P75095	Groupe SCI STI FR EPFL - SCI - STI - FR
+P52290	Faculté de biologie et de médecine Université de Lausanne Biophore
+P61022	Geological Institute Bulgarian Academy of Science
+P86711	Dept. of Catalytic Processes Eng. Boreskov Institute of Catalysis Russian Academy of Sciences
+P11913	NCCR Chemical Biology University of Geneva Sciences II
+P565717	Centre Ludwig de l'Université de Lausanne pour la recherche sur le cancer
+P110193	CABI
+P12174	Unknown
+P74990	Institut für Technische Informatik und Kommunikationsnetze ETH Zürich
+P110478	Fondazione Bolle di Magadino
+P506218	Klinik und Poliklinik für Rheumatologie Inselspital Bern
+P682329	Rütter Soceco AG
+P75463	Laboratoire d'intermodalité des transports et de planification EPFL-ENAC-INTER-LITEP
+P128213	Unknown
+P117943	Institute of Biology Ural Division Komi Science Centre
+P14769	Division d'Immunologie et d'Allergie CHUV
+P78855	Institut für Pathologie Universitätsspital Basel
+P580111	American University Washington College of Law
+P8680	Département d'Informatique Université de Fribourg
+P36478	Centre EEG-EMG et de Diagnostic neurophysiologique CHUV
+P625898	FPSE  Université de Genève
+P40977	Unknown
+P45784	Lab. de Pharmacochimie de la Communication cellulaire
+P663390	Department of Knowledge-Based Information Engineering Toyohashi University of Technology
+P16623	Ecole des Hautes Etudes Commerciales GERAD
+P654101	Universität Wien
+P528344	Unknown
+P49934	Agroscope Service Center Fl Eidgenössische Forschungsanstalt für Agrarwirtschaft und Landtechnik
+P528533	Haute Ecole de Musique Lausanne
+P8631	Hochschule Technik + Architektur Luzern Bibliothek
+P4939	Humboldt-Universität zu Berlin Präsidialamt
+P62809	Institut für Diagnostische Radiologie Departement Medizinische Radiologie Universitätsspital Zürich
+P55046	Institut für Theoretische Physik Universität Würzburg
+P537124	Forschungsinstitut für biologischen Landbau (FiBL)
+P26203	Graduate Institute IHEID
+P9974	Unknown
+P116856	Unknown
+P594718	Department of Ecology and Evolutionary Biology Yale University
+P57694	Institut für Mikrobiologie Departement Biologie ETH Zürich
+P11764	Institut für Anorganische Chemie Universität Basel
+P554618	Google Switzerland GmbH
+P137977	Departement für medizinische Parasitologie und Infektionsbiologie Schweiz. Tropen und Public Health-Institut
+P601877	Universität Graz Institut für Geographie
+P30992	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P42501	Quantum Electronics and Radiospectroscopy Department Fac. of Physics, Kazan State Univ.
+P49655	Institut für Teilchen- und Astrophysik ETH Zürich
+P13549	Kommission für Glaziologie der Bayerischen Akademie der Wissenschaften
+P24317	Institut universitaire romand de Santé au Travail UNISANTÉ
+P518292	Institut für Biomedizinische Technik Universität Zürich und ETHZ
+P46127	Unknown
+P72637	Institut für angewandte Physik Universität Bern
+P11546	Laboratoire romand de dendrochronologie
+P585502	Institut de Santé Globale Université de Genève
+P591938	Evidenzbasierte Versicherungsmedizin (EbIM) Universitätsspital Basel
+P54254	Sustainable Technology Cooperation (sustec) Technology and Socienty Lab (TSL) EMPA
+P644034	Politikwissenschaftliche Abteilung SEPS-HSG Universität St. Gallen
+P641964	Institut für Geologie Leibniz Universität Hannover
+P700407	University of Melbourne
+P95427	Unknown
+P500139	Schweizerische Akademie der Geistes-und Sozialwissenschaften
+P40841	Section d'Histoire de l'Art Faculté des Lettres Université de Lausanne
+P127672	Yerevan Institute of Ancient Manuscripts
+P645959	Institut de géographie et durabilité Faculté des géosciences et de l'environnemen Université de Lausanne
+P18554	Abteilung Schutz und Physiologie EMPA
+P633188	Institut für Intensivmedizin Universitätsspital Zürich
+P61265	Institut für Theoretische Physik ETH Zürich
+P603431	Unité de génétique forensique Centre Univ. Romand de Médecine Légale CHUV et Université de Lausanne
+P12059	Institut für öffentliches Recht Universität Bern
+P542035	Soziale Arbeit  HES-SO Valais/Wallis
+P519083	Institut für Veterinärpathologie Vetsuisse-Fakultät Universität Zürich
+P709991	Departement Chemie Universität Basel
+P32732	Ecole Nationale Supérieure d'Ingénieurs de Caen URA/CNRS - 1317 ISMRA
+P135469	Muskelzentrum/ALS clinic Kantonsspital St. Gallen
+P741539	IJL Institut Jean Lamour Nancy Université
+P22294	Institut de mathématiques de géométrie et applications EPFL - SB - MATHGEOM
+P561524	Institute for Strategic Research
+P32263	Kollegiale Instanz für Komplementärmedizin KIKOM Inselspital, Universität Bern
+P602462	Department of Psychology University of Toronto
+P624160	Geographisches Institut Universität Zürich
+P86831	Unknown
+P7489	Service de Maladies Infectieuses HUG
+P615315	Laboratoire de physique des hautes énergies LS EPFL - SB - IPHYS - LPHE-LS
+P46296	Laboratoire de Spectroscopie Ionique et Moléculaire Université de Lyon I
+P585398	Institute for Atmospheric and Climate Scienc  ETH Zürich
+P706774	Centro Nacional de Sanidad Agropecuaria CENSA
+P23234	Zentrum für Labormedizin St. Gallen
+P125776	Hospital Arlesheim AG Division Cardiology
+P603684	Faculté de Droit Campus du Solbosch Université libre de Bruxelles
+P6379	Dépt. Universitaire de Psychiatrie Adulte Département de Psychiatrie CHUV
+P33127	Institut für Teilchen- und Astrophysik ETH Zürich
+P12823	Institut für Arbeitspsychologie ETH-Zentrum
+P702827	Department Health Care Logistics Fraunhofer Institute for Material Flow and Logistics
+P117682	Institute of Gene Biology
+P17953	Pädagogische Hochschule
+P643286	Section de Philosophie Faculté des Lettres Université de Lausanne
+P8754	Institut de Physique Université de Neuchâtel
+P524210	Umwelttoxikologie EAWAG
+P96769	Graduate Institute Maison de la Paix
+P662186	Pontificia Universidad Católica de Chile
+P31290	Ethnologisches Seminar Universität Basel
+P528126	Geschichte und Theorie der Architektur (gta) D-ARCH - Departement Architektur ETH Zürich
+P91698	Institut für Informatik Universität Bern
+P510848	Wirtschaftswissenschaftliche Fakultät Universität Basel
+P604999	Swiss Federal Research Inst. WSL
+P595290	Institut des sciences sociales Faculté des sciences sociales et politiques Université de Lausanne
+P59337	Institut für Theater-, Film- und Medienwissenschaft Universität Wien
+P120609	Inserm/Sorbonne Université UMR 1135 Department of Immunology Sorbonne Université/Inserm, Paris
+P4667	Departement für Physik Universität Basel
+P127726	National Institute of Meteorology and Hydrology, Academy of Sciences
+P5869	Institut für öffentliches Recht Universität Bern;Wissenschaftskolleg zu Berlin
+P100935	Institut für Anatomie Medizinische Fakultät Universität Bern
+P524400	Groupe de recherche santé des adolescents DESS Unisanté
+P9622	Klinik für Neurochirurgie Universitätsspital Zürich
+P588640	Cabinet spéc. FMH en psychiatre et psychothérapie;Division de soins palliatifs Hôpital de Nestlé CHUV
+P785514	Food Processing Technology Faculty of Food Science &amp; Technology Vietnam National University of Agriculture
+P11819	Département de physique nucléaire et corpusculaire Université de Genève
+P117940	Sakhalin Botanical Garden Russian Academy of Science Laboratory of the Natural Flora
+P635073	Institute for Public Policy
+P563135	Astronomical Observatory of Kiev University
+P536783	Département de Génétique et Evolution Faculté des Sciences Université de Genève
+P13100	Swiss Federal Research Inst. WSL
+P91660	Unknown
+P509024	Laboratoire des matériaux de construction EPFL - STI - IMX - LMC
+P54651	EPFL / STI-ISE Institut des Sciences de l'Energie
+P20320	Theologische Fakultät Universität Basel
+P522430	Faculty of Physics University of Belgrade
+P10374	Institut universitaire romand de Santé au Travail UNISANTÉ
+P504870	Technische Universität München Hals-, Nasen-, Ohren-Klinik und Poliklinik
+P527930	EAWAG Verwaltung zHv Frau Barbara Breu Rütti
+P66818	EPFL - SB - MATHAA
+P522047	Laboratory of Molecular Physiology Institute of Physiology and Biophysics
+P11687	Séminaire d'histoire ancienne Université de Fribourg
+P72206	ORL-Klinik Universitätsspital Zürich
+P11393	Unknown
+P672255	University of Antwerp
+P517101	Division de Pneumologie Département de Médecine Interne Hôpitaux Universitaires de Genève
+P117439	Departement für Chemie, Biochemie und Pharmazie Universität Bern
+P503413	Fachbereich Physik Universität Konstanz
+P85424	Human Performance Laboratory The University of Calgary
+P621119	Abteilung Synökologie Institut für Ökologie und Evolution Universität Bern
+P25326	Section d'Allemand Université de Lausanne
+P582392	The Center for Nanophase Materials Sciences Oak Ridge National Laboratory
+P503616	Professur Forstschutz und Dendrologie Institut für Integrative Biologie Departement Umweltwissenschaften
+P61101	Fachbereich Sozialwissenschaften Universität Hamburg
+P542437	Filière sages-femmes HECV Santé HES-SO
+P19788	Zentrum für Wirtschaftsinformatik School of Management and Law ZHAW
+P653959	Section de chimie et de génie chimique EPFL - SB - SCGC
+P545199	Ospedale Regionale di Lugano
+P9632	Wirtschaftswissenschaftliche Fakultät Universität Basel
+P3597	Centre Integratif de Genomique Faculté de Biologie et Médecine Université de Lausanne
+P57868	Institut des technologies de l'information et de la communication HEIG-VD
+P16330	Chimie appliquée Université de Genève
+P556371	Institut für Erziehungswissenschaften Universität Zürich
+P12925	Unité d'anthropologie Département de génétique et évolution Université de Genève
+P118079	Geological Institute of Romania
+P128059	Ulugh Beg Astronomical Institute of the Uzbek Academy of Sciences
+P671199	CNRS Populations, Génétique et Evolution UPR 9034
+P91962	Service de Neurologie Département des Neurosciences Cliniques CHUV
+P128863	Agroscope Liebefeld-Posieux Eidg. Forschungsanstalt für Nutztiere &amp; Milchwirtschaft (ALP)
+P85894	Section de langue et littérature françaises Faculté des lettres Université de Genève
+P642184	Institute for Computational Science University of Zurich
+P718878	Institut Travail Social HES-SO Valais/Wallis
+P36330	Schweizerische Gesellschaft für Volkskunde
+P570939	Center for Ecological &amp; Evolutionary Studies Universität Gröningen
+P565240	Institut für Technische Informatik und Kommunikationsnetze ETH Zürich
+P54245	Université de Niamey
+P13193	Unknown
+P99938	École de pharmacie Genève-Lausanne Université de Genève
+P602408	Gendersensitive Prevention Research Institute Gender in Medicine (GiM) Charité - Universitätsmedizin Berlin
+P3534	Departement Klinische Forschung Medizinische Fakultät Universität Bern
+P91428	Unknown
+P510452	Sensory-Motor Systems Lab D-HEST ETH Zürich
+P515032	Institut für Evolutionsbiologie und Umweltwissenschaften Universität Zürich
+P568673	Institut für Technologie in der Architektur Professur für Architektur und Bauprozess
+P500553	Physik-Institut Universität Zürich
+P5557	Institut Vorschulstufe / Unterstufe Pädagogische Hochschule Fachhochschule Nordwestschweiz
+P112409	Institut des sciences et ingénierie chimiques EPFL - SB - ISIC
+P3153	Institut für Anorganische Chemie Universität Freiburg
+P530345	Friedrich Miescher Institute for Biomedical Research
+P673893	Unknown
+P90604	Biogeographie Departement Umweltwissenschaften Universität Basel
+P27715	Section des Sciences Pharmaceutiques Université de Genève
+P592632	National Institute of Material Physics
+P69850	Haute Ecole de Gestion Genève HES-SO
+P78064	Englisches Seminar Universität Zürich
+P36757	Departement Chemie Universität Basel
+P26166	Laboratoire des systèmes écologiques EPFL - ENAC - IIE - ECOS
+P74664	Agroscope Liebefeld-Posieux Eidg. Forschungsanstalt für Nutztiere &amp; Milchwirtschaft (ALP)
+P13020	Rätisches Kantons- und Regionalspital
+P117631	Technical University Galati 'Dunarea de Jos' Faculty of Electrical Engineering
+P600355	Institute ALPS Berner Fachhochschule BFH
+P592573	Singidunum University
+P107423	Professur für Software Engineering ETH Zürich
+P54704	Haute Ecole Pédagogique BEJUNE Research Dept.
+P131889	Laboratory of Cognitive Neuroscience EPFL – SV - CNP – LNCO
+P112383	Universitätsklinik Balgrist Departement für Orthopädie Universität Zürich
+P1812	Unknown
+P46262	Laboratorium für Biomechanik Departement Materialwissenschaften Eidgenössische Technische Hochschule Zürich
+P135186	Laboratoire de microsystèmes 2 EPFL - STI - IMT - LMIS2
+P540796	FPSE  Université de Genève
+P506873	Paul Scherrer Institut
+P663515	Universität Duisburg-Essen Fakultät für Physik
+P11611	Fondazinoe Centro Biologia Alpina Piora
+P126177	Departement Geschichte Universität Basel
+P41168	Dépt. d'Anesthésiologie, Pharmacologie, Soins Intensifs Chirurgicaux (APSIC) Hôpital Cantonal
+P3529	Institut für Medizinische Mikrobiologie Universität Basel
+P12596	Département de Biochimie Faculté des Sciences II Université de Genève
+P654988	Philosophisches Seminar Universität Zürich
+P33171	Observatoire Cantonal
+P29808	Unknown
+P43891	SKK Landschaftsarchitekten AG
+P9618	Département de Mathématiques Université de Fribourg
+P514077	Danube Delta National Inst. for Research and Development
+P41026	Versuchsanstalt für Wasserbau, Hydrologie und Glaziologie ETH Zürich
+P503381	Behandlungszentrum Bewegungsapparat Orthopädische Chirurgie Universitätsspital Basel
+P36313	Unknown
+P575014	V. M. Glushkov Institute of Cybernetics National Academy of Sciences
+P661555	Unite d'oncologie experimentale CHUV - Université de Lausanne
+P682860	Wellcome Trust Centre for Neuroimaging Institute of Neurology University College London (UCL)
+P10099	Biozentrum Universität Basel
+P786062	Institute of Applied Science  Ho Chi Minh City University of Technology
+P95741	Medizinische Klinik II Klinikum Grosshadern der Universität München
+P25966	EGL-Conseils SA;Laboratoire d'intermodalité des transports et de planification EPFL-ENAC-INTER-LITEP
+P13813	Physik-Institut Universität Zürich
+P9304	Unknown
+P585279	Haute École de Santé Vaud (HESAV) HES-SO
+P4837	Material Science and Engineering École Polytechnique Fédérale de Lausanne
+P660761	Institut für Biogeochemie und Meereschemie Universität Hamburg
+P58978	Fachstelle Psychiatrische Rehabilitation  Psychiatrie Baselland
+P674373	Laboratory of Nanochemistry for Energy EPFL - SB - ISIC - LNCE
+P788785	Fakultät für Naturwissenschaften und Technik Industrial Engineering and Automation Freie Universität Bozen
+P106186	Computer Vision Laboratory D-ITET ETH Zürich
+P500526	Universitätsspital Basel
+P3047	Institute of Chemical Sciences &amp; Engineering  EPFL - SB - ISIC
+P511369	Haute Ecole de Gestion de Geneve HES-SO
+P712739	Ludwig-Maximilians-Universität München Albanien-Institut
+P72152	Department of Mechanical Engineering Pensylvania State University
+P65982	Laboratoire de Botanique Évolutive Institut de Biologie Université de Neuchâtel
+P115669	Theologische Fakultät Universität Zürich
+P533909	School of Architecture College of Architecture and Planning University of Utah
+P71717	IKI Informationsberatungs AG
+P80080	Department of Physiology of Brain Institute of Physiology National Academy of Sciences of Ukr
+P10212	Karl-Jaspers-Stiftung
+P12639	OMI Medicine University of Fribourg
+P112502	Institut für Geophysik ETH Zürich
+P511353	Universitäts-Kinderspital Zürich
+P75804	Unité de Recherche en Psychothérapie Psychanalytique Université de Lausanne
+P90762	Kardiologie Inselspital Universitätsspital Bern
+P8664	Physiologisches Institut Universität Zürich
+P21012	Dermatologische Klinik Universitätsspital Zürich
+P8347	Material Science and Engineering École Polytechnique Fédérale de Lausanne
+P507939	Institut für Veterinärphysiologie Vetsuisse-Fakultät Universität Zürich
+P27344	Institut des sciences sociales Faculté des sciences sociales et politiques Université de Lausanne
+P62779	Unité de toxicologie industrielle et de médecine du travail
+P502816	Klinik für Herz- und Gefässchirurgie Inselspital
+P115411	Institut für Geochemie und Petrologie ETH Zürich
+P683460	Universität Innsbruck
+P547537	Laboratoire de modélisation de la chimie environnementale EPFL - ENAC - IIE - LMCE
+P16945	Laboratoire de physique des hautes énergies 1 EPFL - SB - IPHYS - LPHE1
+P552770	State Key Lab. of Environ. Geochemistry Institute of Geochemistry Chinese Academy of Sciences
+P555107	Haute Ecole d'Ingénierie et de Gestion du Canton de Vaud (HEIG-VD)
+P85194	Division de Neuropsychiatrie Hôpitaux Universitaires de Genève
+P3776	Département de Biologie Moléculaire Faculté des Sciences Université de Genève
+P27356	Biochemisches Institut Universität Zürich
+P569271	Dangoria Charitable Trust
+P609185	Section d'histoire et esthétique du cinéma Faculté des lettres Université de Lausanne
+P46815	Klima und Umweltphysik Physikalisches Institut Universität Bern
+P500136	Deutsches Seminar Universität Zürich
+P12991	Division de Néphrologie et d'Hypertension CHUV
+P12661	Institut für Hirnforschung Universität Zürich
+P130821	Ecole de Hautes Etudes en Sciences Sociales
+P563112	Molecular Plant Physiology and Biochemistry Plant Biotechnology Agricultural Biotechnology Center
+P635179	Ilia State University
+P29541	Institut für Ecopreneurship Hochschule für Life Sciences Fachhochschule Nordwestschweiz
+P126679	Higher Institute of Agriculture Department of Irrigation Drainage and Land Surveying
+P9370	Institut für Pflanzen- und Mikrobiologie Universität Zürich
+P699679	Escola de Economia de São Paulo
+P660180	Institut für Elektrische Energieübertragung und Hochspannungstechnik ETH Zürich
+P544773	Laboratoire de théorie et simulation des matériaux EPFL - STI - IMX - THEOS
+P91885	Hals-Nasen-Ohren-Klinik Universitätsspital Basel
+P576095	Institut für Technologie in der Architektur Departement Architektur ETH Zürich
+P4734	Chaire de recherche opérationnelle SO EPFL - SB - MATHAA - ROSO
+P568911	Universitätsklinik für Neurochirurgie Inselspital Bern
+P97664	Klinik für Intensivmedizin Universitätsspital Basel
+P546364	Laboratoire de caractérisation du réseau biologique - Institut de Bioingénierie EPFL STI IBI-STI LBNC
+P26186	Archäologischer Dienst des Kantons Bern
+P663510	Faculté des Sciences, de la Technologie et de la Communication (FSTC) Université du Luxembourg
+P26950	Unknown
+P57570	Abteilung Islamwissenschaft Asien-Orient-Institut Universität Zürich
+P62986	Veterinärmedizinisches Labor Universität Zürich
+P9607	Unité d'histoire médiévale Département d'Histoire générale Faculté des Lettres / Université de Genève
+P591187	Departement de biologie cellulaire Université de Genève
+P9697	Centre de Recherche de Genève
+P560664	Laboratory for Biointerfaces Materials meet Life Empa
+P32930	Department of English and Linguistics Johannes Gutenberg-Universität
+P126627	Haute école d'ingénierie et d'architecture  HEIA-FR
+P2389	Unknown
+P4902	Institut für Astronomie ETH Zürich
+P107272	Departement Geschichte Universität Basel
+P657853	Medical Imaging Research Center University Hospital Gasthuisberg
+P4907	Unknown
+P12500	Neuropsychologie Zentrum - Akutgeriatrie Universitätsspital Basel
+P78904	Division de Néonatologie et Soins Intensifs Pédiatriques Département de Pédiatrie
+P96812	Institut de Microbiologie - CHUV Faculté de Biologie et Médecine Université de Lausanne
+P20511	Kantonales Laboratorium
+P8211	FPSE  Université de Genève
+P11320	Unknown
+P11965	Felix Platter-Spital
+P95739	IDIAP Institut de Recherche
+P72197	Service Universitaire de Psychiatrie de l’Enfant et de l’Adolescent SUPEA Département de Psychiatrie - CHUV
+P568307	Physik-Institut Universität Zürich
+P10694	Kunstmuseum
+P587061	Romanisches Seminar Goethe Universität Frankfurt
+P72890	Institut für Physiologie Biozentrum/Pharmazentrum Universität Basel
+P9938	Health Management Institute
+P12824	Universitätsklinik Balgrist Departement für Orthopädie Universität Zürich
+P81275	Visualization and MultiMedia Lab Department of Informatics University of Zurich
+P507765	Département de Pédiatrie Unité de Cardiologie Pédiatrique Hôpital des Enfants - HUG
+P514265	Eawag: Swiss Federal Institute of Aquatic... Environmental Social Sciences
+P796884	Zhejiang University
+P132235	Bundesamt für Justiz
+P604258	Séminaire de littérature italienne Faculté des Lettres Université de Fribourg
+P3789	Unknown
+P537692	"Arbeitsgruppe Computergrafik Technische Fakultät 
+Universität Bielefeld"
+P503603	Centre Intégratif de Génomique Université de Lausanne
+P89958	University of Tirana Faculty of Medicine
+P549432	Laboratoire Temps-Fréquence Université de Neuchâtel
+P658214	Ilia State University
+P130669	Institut für Politikwissenschaft Universität Bern
+P1757	Unknown
+P33189	Département de Biologie Végétale Faculté des Sciences Université de Genève
+P65261	Service des Maladies Infectieuses Département de Médecine Interne Hôpital Cantonal - HUG
+P94251	Institute of Sport Science and DSB Department of Biomedical Science Université de Lausanne
+P679766	Rudjer Boškovic Institute Division for Materials Physics
+P600212	Universitätsklinik für viszerale Medizin Inselspital Bern
+P518161	Universitäts-Kinderspital beider Basel
+P590688	Unknown
+P538554	Institut de philosophie Faculté des lettres Université Neuchâtel
+P71946	Institut für Geochemie und Petrologie ETH Zürich
+P584161	Angewande Sozial- und Gesundheitspsychologie Psychologisches Institut Universität Zürich
+P85850	School of Management and Law  ZHAW
+P550861	Institut des microtechnologies appliquées Haute Ecole Arc Ingénierie
+P598290	Département de langue et littérature allemandes Université de Genève
+P49496	Departement Physik ETH Zürich
+P644129	Istituto di management e organizzazione (IMO) Facoltà di scienze economiche
+P73648	Département des sciences de la Terre Université de Genève
+P576361	Seminar für Griechische und Lateinische Philologie Universität Zürich
+P689682	FPSE  Université de Genève
+P26701	Institut de Physique des Nanostructures EPFL - FSB - IPN
+P522014	Center for Research, Economic Development and Internat. Trade CREDIT
+P36517	Fondation F.A.B.E.R
+P7631	Centre Universitaire d'Informatique Université de Genève
+P500142	Kinderchirurgie DF316 Department Forschung
+P95766	Geographisches Institut Universität Zürich;swisstopo Bundesamt für Landestopographie
+P91607	Institut de Physique Université de Neuchâtel
+P555057	Laboratoire de communications audiovisuelles EPFL - IC - LCAV
+P10356	Institut für Baustoffe ETH Zürich
+P66624	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P521282	Institut für Völkerrecht und ausländisches Verfassungsrecht Universität Zürich
+P514046	Faculty of Biology 'Alexandru Ioan Cuza' University
+P4944	Inst. für Hydromechanik und Wasserwirtschaft ETH-Hönggerberg
+P10352	Institut de Physique Université de Neuchâtel
+P115431	Faculté des lettres et sciences humaines Université de Neuchâtel
+P741445	Technik &amp; Architektur Hochschule Luzern
+P9126	Unknown
+P521894	Obukhov Institute of Atmosphere Physics RAS
+P32909	Institut für Zellbiologie Departement Biologie Universität Bern
+P627465	CRAPUL IEPI Université de Lausanne
+P127638	Fund of Science 'Udabno'
+P528372	Laboratoire de photonique et interfaces EPFL - SB - ISIC - LPI
+P13158	Lab. de Diagnostique moléculaire Service de génétique médicale Dépt Gynécologie et obstétrique
+P519307	National Institute of Public Health (NIPH)
+P575053	Laboratory of Energy Science and Engineering D-MAVT ETH Zurich
+P84787	Faculty of Lutheran Theology
+P109506	FPSE  Université de Genève
+P91188	Institut für Neuropathologie  Universitätsklinikum Hamburg-Eppendorf
+P63332	Biochemisches Institut Universität Zürich
+P44880	Dept. Angewandte Linguistik Zürcher Hochschule Winterthur S101
+P553232	Departement Biomedizin Universität Basel
+P33332	Département de Radiodiagnostic et de Radiologie Interventionnelle CHUV
+P10476	Unknown
+P583676	Department of Internal Medicine I Faculty of Medicine University of Tübingen
+P524101	Laboratorium für Festkörperphysik ETH Zürich
+P667790	Moscow Institute of Architecture Dep. of Architecture and Urban History
+P66687	Institut de Recherche en Ophtalmologie
+P65636	Immunologie Institut für Immunologie Universität Bern
+P663563	Unknown
+P500638	Zürcher Hochschule der Künste  Zürcher Fachhochschule
+P17830	Département de Botanique &amp; Biologie Végétale Université de Genève
+P12151	Institut de recherche cardio- angéiologique
+P64666	Georg-Speyer-Haus
+P25123	Institut Etudes Sup. des chiropraticiens
+P49710	Labor für Atmosphärenchemie Paul Scherrer Institut
+P127346	Hôpital des Enfants/Département de Pédiatrie HUG /Div. de néonatologie et de soins intensifs
+P646005	Institut Public Sector Transformation Departement Wirtschaft Berner Fachhochschule
+P116918	Rechtswissenschaftliche Fakultät Universität Zürich
+P121549	Institut des Sciences et Techonologies Indistruielles Hepia Genève
+P96024	Biodiversität und Naturschutzbiologie Eidg. Forschungsanstalt für Wald, Schnee und Landschaft WSL
+P67431	Bibliotheque militaire fédérale
+P681823	Department for BioMedical Research Inselspital Bern Universität Bern
+P8924	Swiss Federal Research Inst. WSL
+P9347	Unknown
+P60695	Institut d'urbanisme de Grenoble (IUG)
+P26132	Stiftsarchiv
+P37747	Division d'épidémiologie clinique Département de médecine communautair Hôpitaux Universitaires de Genève
+P10827	Institut de Physique Université de Neuchâtel
+P4936	Institut für Atmosphäre und Klima ETH Zürich
+P10199	Institut für Informatik Universität Bern
+P74209	Gynäkologische Forschung Departement Medizin Universitätsspital Basel
+P625558	Rey Lab School of Molecular and Cell Biology University of the Witwatersrand
+P9776	Stift. Pro Kloster St. Johann in Müstair
+P31162	Departement Umweltsystemwissenschaften ETH Zürich
+P126661	Department für viscerale Medizin Inselspital Universität Bern
+P683232	Laboratoire Paul Painlevé U.F.R. de Mathématiques Université des Sciences et Technologies
+P515632	Medizinische Zellforschung Inst. für Mol. Medizin und Zellforschung Albert-Ludwigs-Universität
+P113186	Laboratoire de Virologie Service des Maladies Infectieuses Hôpitaux Universitaires de Genève
+P117113	Cimera Network
+P9224	Département de Gynécologie et Obstétrique CHUV
+P120294	Faculty of Hydrotechnics TechnicaL University of Iasi
+P54286	Centro interdisciplinario de estudios comunitarios (CIEG)
+P504847	Institut für Pharmakologie Medizinische Fakultät Universität Bern
+P60457	Institut für Rechtsmedizin Universität Zürich-Irchel
+P117580	State Engineering University of Armenia
+P762027	Department of Psychology  Lancaster University
+P13229	Botanisches Institut Universität Basel
+P663381	Korean Advanced Institute for Science and Technology KAIST
+P10353	Departement für Chemie, Biochemie und Pharmazie Universität Bern
+P640560	Max-Planck-Institut für Chemische Physik Fester Stoffe
+P70659	Department of Soil Science University of Nairobi
+P11348	Unknown
+P515230	Haute École d'art et de design - Genève HES-SO
+P509351	Friedrich Miescher Institute for Biomedical Research
+P31201	Department of Entomology Natural History Museum
+P2900	Laboratorium für Festkörperphysik ETH Zürich
+P85845	Historisches Seminar Universität Zürich
+P18254	EPFL / STI-ISE Institut des Sciences de l'Energie
+P3318	Universitätsklinik und Poliklinik für Psychiatrie
+P696999	Columbia University Inst. for Social and Economic Research and Poli, Dept of Sociology
+P608895	Faculté des sciences et de médecine Section Département d‘Endocrinologie, du Métabolisme Université de Fribourg
+P609420	HEIG-VD
+P645343	Forschung und Entwicklung Hochschule für Musik Fachhochschule Nordwestschweiz FHNW
+P13115	Clinique Universitaire de pédiatrie et de génétique Hôpital Cantonal Universitaire
+P664229	Luftfremdstoffe / Umwelttechnik 500 - Mobility, Energy and Environment EMPA
+P63043	Service de Santé de la Jeunesse
+P118434	Unknown
+P95026	Unknown
+P85902	Institut für Relgionswissenschaft Karl-Ruprecht-Universität
+P9872	Abteilung für Osteuropäische Geschichte Historisches Seminar Universität Zürich
+P78664	Department of Dermatology and Wound Healing Institute of Infection and Immunity Cardiff University
+P663452	School of Materials Science and Engineering Seoul National University
+P584778	Institut des Etudes genre Faculté des sciences de la société Université de Genève
+P117152	Département de droit international privé Faculté de droit Université de Genève
+P21479	Unknown
+P11811	Geologisches Institut ETH Zürich
+P46187	Institut Suisse de Bioinformatique Centre Médical Universitaire Université de Genève
+P545742	Departement für Forschung und Entwicklung Pädagogische Hochschule Zürich
+P6009	Service cantonal d'écotoxicologie
+P24747	Physikalisches Institut Universität Bern
+P119995	Inst. of Experimental Pathology, Oncology and Radiobiology Nat. Academy of Sciences of Ukraine
+P11855	Unknown
+P75515	EPFL - IIG
+P42357	Geographisches Institut Universität Bern
+P595101	Department of Political and Social Sciences European University Institute
+P535771	Département des Neurosciences Cliniques Service de Neurologie Hôpitaux Universitaires de Genève
+P66407	Lehrstuhl für Handelsrecht und Wirtschaftsrecht Universität Freiburg
+P538758	Centre de neurosciences psychiatriques Département de Psychiatrie CHUV
+P503553	Institut des infrastructures, des ressources et de l'environnement EPFL - ENAC - ICARE
+P562646	EPFL SB IPHYS CQSL Computational Quantum Science Laboratory)
+P13067	Klinik und Poliklinik für Viszerale und Transplantationschirurgie Inselspital
+P122635	Augenklinik Universitätsspital Zürich
+P528286	Département de Chimie Minérale et Analytique Université de Genève
+P19706	Institut de microtechnique EPFL - STI - IMT
+P539267	Institut für Technische Thermodynamik Deutsches Zentrum für Luft- und Raumfahrt
+P23582	Zentrum für Gerontologie Universität Zürich
+P590215	Section des Sciences Pharmaceutiques Université de Genève
+P11627	AO Forschungsinstitut (ARI)
+P62374	Institut für Geochemie und Petrologie ETH Zürich
+P54305	Zentrum für Entwicklung und Umwelt Universität Bern
+P664078	Faculté de droit Université de Neuchâtel
+P133527	Seminar für Statistik ETH Zürich
+P683160	University of Ghana Institute of Statistical, Social and Economic Research
+P71758	Swissphone Telecommunications
+P691831	Chaire d'histoire de l'art médiéval Université de Fribourg
+P8831	Institut für Klinische Pharmakologie Universität Bern
+P15967	Ciba-Geigy AG Forschungszentrum Marly
+P535739	Visual Cognition Laboratory Département de Médecine Université de Fribourg
+P571218	University of York Department of Biology
+P526243	Institut für Evolutionsbiologie und Umweltwissenschaften Universität Zürich
+P571705	Leibniz Institute for Science and Mathematic Department of Educational Research
+P644058	Department of Ecology and Territory Faculty of Rural and Environmental Studies Universidad Javeriana
+P622512	Unité de recherche Ecosystèmes et paysages montagnards Cemagref Grenoble
+P111492	Zivilistisches Seminar Universität Bern
+P9492	CIBA-GEIGY Dept. Pharmaceutical Research Oncology-Virology, K125.4.05
+P120597	Mathematisches Institut Georg-August-Universität Göttingen
+P12223	Unknown
+P12997	Section de Mathématiques Université de Genève
+P127734	Republic Enterprise for Physical and Urban Planning
+P559994	Schweizerische Vogelwarte Sempach
+P31536	Institut für Geologie Universität Bern
+P12194	Schering AG  Pharmaforschung
+P131570	Institut de microtechnique EPFL - STI - IMT
+P100894	Osservatorio Ticinese di SMA
+P62716	Unknown
+P44099	Allergologische Poliklinik Dermatologische Universitätsklinik Kantonsspital Basel
+P4020	Unknown
+P691977	Universitätsspital Zürich
+P8933	Universitätsspital Bern
+P87496	Section d'allemand Faculté des lettres Université de Lausanne
+P554091	Klinik für Onkologie Bereich Innere Medizin-Onkologie Universitätsspital Zürich
+P90902	Institut für Psychologie Universität Bern
+P90020	Filozoficka Fakulta Karlovy Univerzity Ùstav Vychodoevropskych Studi
+P22020	Laboratoire de Topométrie EPFL - ENAC - INTER - TOPO
+P560684	Laboratoire des neurothérapies cellulaires Département de Neurosciences Cliniques Centre Hospitalier Universitaire Vaudois
+P94076	Groupe SCI STI PO EPFL - STI - GR-SCI-STI - SCI-STI-PO
+P656910	Faculty of Science Department of Physics University of Kragujevac
+P10165	Unknown
+P655363	Universidade Eduardo Mondlane Faculty of Medicine
+P585240	Institut für Germanistik Friedrich-Alexander-Universität
+P7566	United Nations Population Fund Director, Technical Division
+P9570	Centre d'Étude de la Famille Institut Universitaire de Psychothérapie Université de Lausanne
+P40939	Seminar für Angewandte Mathematik ETH Zürich
+P532708	Adolphe Merkle Institute Université de Fribourg
+P24230	Zoologisches Institut Universität Zürich-Irchel
+P88426	Institut für Physik Abt. Experimentelle Physik der Kondensierten Materie
+P632200	Institut des sciences du sport Université de Lausanne
+P13071	Unknown
+P78508	Municipalité de Ougadougou
+P635600	Odessa National University Department of Biology and Ecology Faculty of Sciences
+P621922	Institut et Musée Voltaire
+P562823	Agricultural University in Astana
+P7028	Unknown
+P12801	Unknown
+P569720	Laboratoire des sciences cryosphériques EPFL - ENAC - IIE - CRYOS
+P16519	Institut für Teilchen- und Astrophysik ETH Zürich
+P585943	Computational Systems Biology Department of Biosystems, D-BSSE ETH Zürich
+P4716	Institut für Organische Chemie Universität Bern
+P18784	Laboratory of Physical Chemistry D-CHAB ETH Zürich
+P88890	Institut für Geochemie und Petrologie ETH Zürich
+P569107	Asien-Orient-Institut Universität Zürich
+P104269	Service de Transplantation Département de Chirurgie Hôpitaux Universitaires de Genève
+P54643	Institut für Theoretische Informatik ETH Zürich
+P20314	Unknown
+P528272	Département de Physique Université de Fribourg
+P82777	Abteilung für Onkologie Kinderspital Zürich Universitäts-Kinderklinik
+P581294	Department of Economics University of Auckland
+P12135	Naturhistorisches Museum Basel
+P519098	Abteilung Neuro- und Entwicklungspädiatrie Universitäts Kinderspital beider Basel
+P654113	Institut Primarstufe Pädagogische Hochschule Fachhochschule Nordwestschweiz FHNW
+P66757	Institut für Baustatik und Konstruktion ETH Zürich
+P18476	Institut für Toxikologie der ETH und der Universität Zürich
+P51809	Agroscope
+P11331	EPFL / STI-ISE Institut des Sciences de l'Energie
+P2955	Unknown
+P87876	Chaire de Marketing et de Communication d'entreprise Université de Fribourg
+P1881	Abt. für Infektiologie und Spitalhygiene Universitätsspital Zürich
+P52213	Zoologisches Institut Universität Zürich-Irchel
+P548558	Infection Biology Department of Biomedicine University Hospital
+P576031	Dipartimento di Analisi Istituzionale e Mana Università Luigi Bocconi
+P112615	University of Abomey-Calavi Laboratory of Applied Ecology
+P740180	HUG Hôpitaux Universitaires de Genève
+P10547	Schweizerische Gesellschaft für Theaterkultur
+P41223	Lab. de Pharmacie Galénique et Biopharmacie Section des Sciences Pharmaceutiques Université de Genève
+P25331	Institut für Klinische Chemie Universitätsspital Zürich
+P1788	Klima und Umweltphysik Physikalisches Institut Universität Bern;PAGES International Project Office
+P135735	Zürcher Hochschule für Angewandte Wissenschaften
+P118041	Unknown
+P539257	Visual Intelligence for Transportation (VITA ENAC/IIC EPFL
+P606123	Institute of Biochemistry
+P522477	Abt. Landschaftsdynamik und Raumentwicklung Eidg. Forschungsanstalt WSL;Büro 'Die Geographen Schwick und Spichtig'
+P36421	Bibliothèque de grec moderne Département de langues et de littératures Université de Genève
+P607526	Food and Brand Lab Cornell University
+P17783	Département de Biochimie Faculté des Sciences II Université de Genève
+P41521	Unknown
+P67211	AO Forschungsinstitut (ARI)
+P522305	Faculty of Mathematics and Informatics University of Sofia
+P80634	Cell Biology and Cell Biophysics Programme European Molecular Biology Laboratory
+P11010	Veterinärmedizinisches Labor Universität Zürich
+P9244	Forschungsanstalt ACW Dokumentations- und Bibliotheksdienst
+P104731	Unknown
+P547509	Chalmers University of Technology Technology Management and Economics
+P5870	Biblisches Institut der Universität Freiburg
+P12056	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P504284	Unité Anthropologie sociale Département des Sciences sociales Université de Fribourg
+P560118	Historisches Institut Universität Bern
+P561070	A.Djanelidze Institute of Geology Ministry of Education and Sciences of Georgi Legal entity of Public law
+P721398	fög - Forschungszentrum Öffentlichkeit und Gesellschaft Universität Zürich
+P91821	Departement für Ökonomie Universität Zürich
+P69984	WSL - Institut für Schnee- und Lawinenforschung SLF
+P600996	CSCS - Centro Svizzero di Calcolo Scientifico ETH Zürich
+P554361	Institut de mathématiques de géométrie et applications EPFL - SB - MATHGEOM
+P544656	Institute of Hydrology  Albert-Ludwigs-Universität Freiburg
+P72115	Département de Pharmacologie &amp; Toxicologie Faculté de Biologie et de Médecine Université de Lausanne
+P95842	Université de Fribourg
+P33238	Unknown
+P16810	Institut de Physique Université de Neuchâtel
+P19400	Digital Humanities Lab Philosophisch-Historische Fakultät Universität Basel
+P590368	Institut d'études politiques Faculté des SSP Université de Lausanne
+P12239	Unknown
+P518976	Section de médecine fondamentale Faculté de Médecine Université de Genève
+P9795	Abteilung Pharmakologie/Neurobiologie Biozentrum der Universität Basel
+P113263	Botanisches Institut Universität Basel
+P730225	Universitätsklinik für Viszerale Chirurgie Inselspital Bern
+P11085	Département de Pharmacologie &amp; Toxicologie Faculté de Biologie et de Médecine Université de Lausanne
+P31939	Institut für Molekularbiologie und Biophysik ETH Zürich
+P56221	Section de Mathématiques Université de Genève
+P51224	Unknown
+P643065	Centre Interfacultaire en Sciences Affectives (CISA) Université de Genève
+P591873	Klinik f. Psychiatrie und Psychotherapie Charité Universitätsmedizin Berlin
+P624110	Agroscope Changins-Wädenswil ACW Institute for Plant Production Sciences(IPS) Centre of Cadenazzo
+P528885	Schule und Museum für Gestaltung
+P10706	Tk3 AG
+P690582	Department of social and behavioral science Faculty of Arts Birzeit University
+P10772	Foundation for Research on Information Technologies in Society (IT'IS)
+P521932	A.F. Ioffe Physical-Technical Institute Russian Academy of Sciences
+P569675	Computational Systems Biology Department of Biosystems, D-BSSE ETH Zürich
+P9430	Abteilung für Datenverarbeitung Inselspital
+P10728	Unknown
+P726496	Fukui Institute for Fundamental Chemistry  Kyoto University
+P8722	Unknown
+P9156	Abteilung für Hämatologie Universitätsspital Basel
+P127939	Omsk State University
+P127775	Spa Saniiri Institute of Irrigation
+P649602	Henry Kaufman Management Center Leonard N. Stern School of Business New York University
+P2990	Departement Umweltsystemwissenschaften ETH Zürich
+P10397	Unknown
+P25196	Physik-Institut Universität Zürich
+P49661	FPSE  Université de Genève
+P58074	Unknown
+P554833	University Hospital of Basel Department of Biomedicine
+P9699	Fondation Suisse pour les téléthèses FST
+P574940	CHUV Service de rhumatologie, médecine physique et réhabilitation
+P652876	Abt. Kognitive und Restorative Neurologie Universitätsklinik für Neurologie Inselspital
+P638838	Department of Comparative Language Science  University of Zürich
+P10800	Institut d'architecture Université de Genève
+P609431	Institut für Neuropathologie Departement für Pathologie Universitätsspital Zürich
+P546033	Dipartimento Ambiente, Costruzioni e Design Scuola Universitaria Professionale della Svizzera Italiana
+P606120	Department of Finance Faculty of Business and Economics University of Lausanne
+P122772	Romanisches Seminar Universität Zürich
+P569650	Versuchsanstalt für Stahl, Holz und Steine Universität Karlsruhe
+P19855	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P568321	Physikalisches Institut Universität Bern
+P4733	Institut für Geologie Universität Bern
+P562042	Center for Migration and Development Princeton University
+P642048	Universitätsmedizinzentrum Freiburg
+P95959	Hôpital Ophtalmique Jules Gonin
+P82115	Unknown
+P584544	Abteilung Wirtschafts-, Sozial- und Umweltgeschichte Universität Bern
+P10367	Département des sciences de l'antiquité Faculté des lettres Université de Genève;Rectorat de l'Université de Genève
+P10178	Unknown
+P61339	Unknown
+P11957	Immunologie Institut für Immunologie Universität Bern
+P629832	Institut für Theaterwissenschaft Universität Bern
+P558760	Institute of Computational Physics Zürcher Hochschule für Angewandte Wissenschaften
+P9511	Département de Pharmacologie &amp; Toxicologie Faculté de Biologie et de Médecine Université de Lausanne
+P510857	Clinic for Small Animal Internal Medicine Vetsuisse Faculty Zurich University of Zurich
+P509571	INSERM U457
+P709799	Institut für Molekularbiologie und Biophysik ETH Zürich
+P554874	Institut für Forschung und Entwicklung Pädagogische Hochschule Bern
+P576183	Fakultät für Psychologie Universität Basel
+P53935	Institut für Pflanzenwissenschaften Universität Bern
+P625906	Conservatoire et Haute École de Musique  HES-SO
+P594105	Institute of Science and Technology
+P21957	Bürgerspital St. Gallen
+P2150	Unknown
+P569537	Institut für Slawistik Universität Wien
+P87258	Section d'allemand Faculté des lettres Université de Lausanne
+P1580	Département d'économétrie Faculté des Sciences Economiques et Sociales Université de Genève
+P8467	Paul Scherrer Institut
+P524416	Otorhinolaryngologie et chirurgie CHUV
+P694485	National University of Rosario Predio CONICET Rosario Ocampo y Esmeralda
+P540859	Allgemeine und Pädagogische Psychologie Institut für Psychologie Universität Siegen
+P27059	Unità di ricerca in Lavoro Sociale Dipartimento Scienze Aziendali e Sociali SUPSI
+P9043	Unknown
+P565369	Abteilung Akustik / Lärmminderung Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P2136	Commission de Recherche Université de Fribourg;Institut des sciences économiques et sociales Université de Fribourg
+P503455	School of Informatics and Computing Indiana University
+P51743	Departement Mathematik ETH Zürich
+P118098	Institute of Electronics Bulgarian Academy of Sciences
+P4894	Geographisches Institut Universität Zürich
+P563390	Department of Human Geography Geographical Research Institute Hungarian Academy of Sciences
+P514783	Sciences du langage et de l'information Faculté des lettres Université de Lausanne
+P9680	Forschungsanstalt Agroscope Reckenholz-Tänikon ART
+P54612	Gruppe klinische Immunologie Departement für experimentelle Klinische Forschung
+P12023	Dendrolabor
+P4159	Direzione SUPSI
+P569355	Unité de gastroentérologie pédiatrique Département de pédiatrie Hôpital des enfants (HUG)
+P37213	Dept. of Genetic Medecine Children's Hospital Ctr California
+P519340	Institut für Energietechnik ETH Zürich
+P9475	Infection Biology Department of Biomedicine University Hospital
+P591830	Institut Sozialplanung u. Stadtentwicklung Hochschule für Soziale Arbeit Fachhochschle Nordwestschweiz
+P3499	ETH-Zentrum
+P7954	Fachhochschule Solothurn;Höhere Wirtschafts- und Verwaltungsschule HWV
+P83597	Institut für Sportwissenschaft Universität Bern
+P100455	Institut für Geochemie und Petrologie ETH Zürich
+P706374	Unité de formation et de recherche en lettres et sciences humaines (UFR/LSH) University of Koudougou
+P12434	Arrayon Biotechnology SA
+P101131	Verhaltensbiologie Zoologisches Institut Universität Zürich
+P107425	ViaStoria - Zentrum für Verkehrsgeschichte Kulturwege Schweiz
+P788521	Institut für Sozialwissenschaften Universität Stuttgart
+P635056	Institut des Sciences de l'Environnement Université de Genève
+P34604	Institut für öffentliches Recht Universität Bern
+P9196	Forschungsanstalt Agroscope Liebefeld-Posieux (ALP)
+P17465	Police cantonale de Genève
+P5562	Abteilung Film Schweizerische Gesellschaft für Volkskunde
+P3807	Instituut voor Oecologisch Onderzoek NIOO-CTO
+P632329	Yale University Department of Ecology and Evolutionary Biology
+P515565	Institut für Finanzwissenschaft und Finanzrecht Universität St.Gallen
+P22285	Faculté des Lettres Université de Genève
+P625959	Alfred Wegener Institut für Polar- und Meeresforschung
+P8496	Unknown
+P12087	Schweizerische Anstalt für Epileptische
+P20306	Institut für Soziologie Universität Bern
+P3116	Institut de physique de la matière condensée EPFL - SB - ICMP
+P46055	Kompetenzzentrum Migration und Entwicklungszusammenarbeit Hochschule Luzern - Soziale Arbeit
+P600497	Paul Scherrer Institut
+P535270	Department of Physics Princeton University
+P607149	Geschichte und Theorie der Architektur (gta) D-ARCH - Departement Architektur ETH Zürich
+P54328	Unknown
+P701674	Department of Computer Science College of Arts &amp; Sciences Boston University
+P13217	UniversitätsSpital Zürich Klinik für Angiologie
+P49214	Universitätsklinik für Neurologie Inselspital Universität Bern
+P135568	Soins Intensifs chirurgicaux Département APSIC Hôpitaux Universitaires de Genève
+P560860	MED-CONSILIUM c/o Bureau Romand d'Expertises Médicales
+P106306	Unknown
+P507704	Department of Geosciences and Physics Stony Brook University
+P635006	Institute of Physics University of Belgrade
+P27827	Dipartimento di Biologia Animale
+P91352	Frauenklinik Universitätsspital Basel
+P62009	Institut für Automatik ETH Zürich
+P22248	Medizinische Poliklinik Departement Innere Medizin Universitätsspital Zürich
+P5056	Laboratoire de résonance magnétique biomoléculaire EPFL - SB - ISIC - LRMB
+P607858	Computational Systems Biology Department of Biosystems, D-BSSE ETH Zürich
+P19755	Lab. de Biologie Moléculaire et Cellulaire Institut de Biologie Université de Neuchâtel
+P508220	Faculté autonome de théologie protestante Université de Genève
+P506468	Département de Philosophie Faculté des Lettres Université de Genève
+P511100	Muséum d'histoire naturelle de Genève
+P10389	Institut de microtechnique EPFL - STI - IMT
+P663576	North Dakota State University
+P564294	Entscheidungs- &amp; Verhaltensspieltheorie D-GESS ETH Zürich
+P552602	COMPAS Comunidad Pluricultural Andino-Amazonica Para la Sustentabilidad
+P20244	Institut für Physiologie Medizinische Fakultät Universität Bern
+P10632	Laboratorium für Populationsgenetik Institut für Ökologie und Evolution
+P85910	Abteilung Oberflächengewässer EAWAG
+P28003	Center for Sign Language Research / FZG
+P563111	Institute for Biological Research  University of Belgrade
+P1911	Sulzer Metco Holding AG
+P563253	Condensed Matter Theory Institute of Physics Georgian Academy of Sciences
+P36307	Slavisches Seminar Universität Basel
+P500317	Laboratoire de traitement des signaux EPFL - STI - IEL - LTS
+P18206	Hochschule für Agrar-, Forst- und Lebensmittelwissenschaften HAFL Berner Fachhochschule BFH
+P522193	Inst. of Plant Genetic Resources K. Malkov
+P503370	Unknown
+P65825	IDIAP Institut de Recherche
+P537939	Section d'histoire et esthétique du cinéma Faculté des lettres Université de Lausanne
+P509877	Institut für Integrative Biologie Departement Umweltwissenschaften ETHZ
+P135688	Département de biologie computationnelle Faculté de biologie et de médecine Université de Lausanne
+P511174	Pädagogische Hochschule Zürch Zürcher Fachhochschule
+P500507	Centre Universitaire d'Informatique Université de Genève
+P696464	Fachgebiet Bioinformatik Technische Universität München
+P23506	Unknown
+P11809	Langue et Littérature espagnole et hispano-américaine Université de Fribourg
+P12331	Eidgenössisches Institut für Metrologie METAS
+P117031	Institut für Systematische Botanik und Botanischer Garten Universität Zürich
+P10690	BAK Konjunkturforschung Basel AG
+P51281	Service Evaluation Direction de l'enseignement primaire de Genève
+P531791	Geographisches Institut Universität Zürich
+P27590	Klima und Umweltphysik Physikalisches Institut Universität Bern
+P4581	Institut für Informatik Universität Bern
+P14884	Département des neurosciences fondamentales Faculté de Biologie et de Médecine Université de Lausanne
+P12002	COPLAN Empirische Sozialforschung und Beratung im Ges.wesen und Soz.wesen
+P40183	Functional Genomics Center Zürich ETH Universität Zürich
+P69206	Laboratoire de systèmes photoniques appliqués EPFL - STI - IMT - LAPD
+P7692	Basics AG
+P523919	Laboratoire de catalyse et synthèse organique EPFL - SB - ISIC - LCSO
+P10401	Unknown
+P63839	Unité de cardiologie pédiatrique Département de l'enfant et de l'adolescent Hôpitaux Universitaires de Genève
+P115081	Institut für Mikrobiologie Departement Biologie ETH Zürich
+P701582	Department of Economics University of Zurich
+P12963	Unknown
+P84726	Budapest University of Economic Sciences, Department of Management and Organization
+P13843	Physikalisches Institut Universität Bern
+P75543	Labor für Pränatale Medizin und Gynäkologische Onkologie Frauenklinik / Universität Basel
+P41115	Clinic Cecil
+P667883	Institut für Baustatik und Konstruktion ETH Zürich
+P555159	Paul Scherrer Institut
+P33091	Département de Pathologie et Immunologie Faculté de Médecine / CMU Université de Genève
+P12952	Paul Scherrer Institut
+P8313	Département de Chimie Université de Fribourg
+P8978	Klinik für Rheumatologie Universitätsspital Zürich
+P702109	Klinik für Radio-Onkologie UniversitätsSpital Zürich
+P581501	Interface Politikstudien Forschung Beratung
+P126825	Physiologisches Institut Universität Zürich
+P510321	Klinik für Rheumatologie Universitätsspital Zürich
+P13238	Physikalische Chemie Departement Chemie Universität Basel
+P4819	Département des sciences de la Terre Université de Genève
+P85445	Institut für Infektionskrankheiten Universität Bern
+P41462	Institut de génétique et de biolo- gie microbiennes Université de Lausanne
+P617453	Makerere University
+P9440	Forschungszentrum FAL
+P9418	Unknown
+P9572	Laboratoire de Cristallographie Université de Genève
+P645275	UMR 5119 ECOSYM Ecologie des Systèmes Marins Côtiers CNRS-IFREMER-IRD-UM2-UM1
+P587631	Forschungsstelle Solothurnisches Orts- und Flurnamenbuch
+P68963	Kantonsspital Graubünden
+P15931	Laboratoire d'ophtalmologie éxperimentale Centre Médical Universitaire
+P8726	Antikenmuseum
+P655094	Institut für Klinische Chemie Inselspital Bern
+P25867	Abt. Stoffwechsel und Molekulare Pädiatrie Universitäts-Kinderklinik
+P14861	Institut de structures EPFL - IS - ENAC
+P659924	Actuarial Science, Risk Mgmt &amp; Insurance Wisconsin School of Business University of Wisconsin-Madison
+P546242	Service de Chirurgie Plastique, Reconstructive et Esthétique Hôpitaux Universitaires de Genève (HUG))
+P27209	Unknown
+P552639	Social Development Studies Department School of Humanities and Social Sciences The University of Zambia
+P507852	Institut für Diagnostische Radiologie  Universitätskliniken Basel
+P6973	Unknown
+P584752	Faculté d'économie et de management Université de Genève
+P515235	Institut für Evolutionsbiologie und Umweltwissenschaften Universität Zürich
+P82311	Division de Neuropsychiatrie HUG Belle-Idée
+P11141	Historisches Institut Philosophisch-historische Fakultät Universität Bern
+P60551	Clinica Psihiatrica
+P50508	Institut für Geologie Universität Bern
+P56415	Séminaire de philologie romane Université de Fribourg
+P12915	Unknown
+P86453	Slovak Technical University Department of Land and Water Resources Management
+P58694	Universitätskinderspital Immunologie
+P578075	em2a Mathias Müller Daniel Niggli Architekten AG
+P106403	Universitäts-Kinderspital beider Basel UKBB
+P125306	Département de Psychiatrie Faculté de Médecine Université de Genève
+P511364	Institute for the Performing Arts and Film Zürcher Hochschule der Künste
+P25317	Département de Biochimie Université de Lausanne
+P57864	Dépt de langue &amp; littérature allemandes Faculté des lettres Université de Genève
+P27586	Planungsbüro Güller+Reinhardt+Arend
+P533051	Unknown
+P500187	Urologische Klinik und Poliklinik Universitätsspital Zürich
+P591420	Scuola Universitaria della Svizzera italiana (SUPSI)
+P541288	Departement Wirtschaft Berner Fachhochschule BFH
+P20548	Klinik für Strahlentherapie Inselspital
+P117433	Laboratory of Glass Properties
+P6902	Clinique Psychiatrique Universitaire DUP CHUV Université de Lausanne
+P538041	Institut de littérature française Faculté des lettres et sciences humaines Université de Neuchâtel
+P115983	Universitätsklinik für Neurologie Inselspital Universität Bern
+P576010	Pädagogische Hochschule FHNW
+P620950	Instituto Dom Luiz  Universidade de Lisboa
+P703657	Institut für Theoretische Physik ETH Zürich
+P3106	Paul Scherrer Institut
+P571537	Corpus Christi College University of Oxford
+P8150	Psychiatrische Universitätsklinik Zürich
+P542171	Centre d'hydrogéologie et de géothermie Université de Neuchâtel
+P41239	Material Science and Engineering École Polytechnique Fédérale de Lausanne
+P10168	Departement für Sprach- und Literaturwissensch. II, Jaberg-Bibliothek Univ. Bern
+P662800	Stroke Center Universitätsklinik für Neurologie Inselspital Bern
+P72148	Klinik für Gastroenterologie Universitätsspital Zürich
+P54686	Bruker AG
+P517649	Fakultät für Biologie Universität Konstanz Arbeitsgruppe Zellbiologie
+P523901	Department of Geography University of Bergen
+P82271	Chaire de probabilités EPFL - SB - MATHAA - PROB
+P559067	Kunsttechnologisches Labor Hochschule der Künste Bern Berner Fachhochschule
+P122078	Pflanzenernährung Institut  für Agrarwissenschaften ETH Zürich
+P526448	Laboratoire d'humanités digitales EPFL CDH CDH-CH DHLAB
+P2207	Institut für Geophysik ETH Zürich
+P592325	Agricultural University of Tirana
+P567518	Project Zero Graduate School of Education Harvard University
+P645169	Leibniz-Institut für Atmosphärenphysik IAP
+P82465	Département Médecine interne HUG
+P91622	Osservatorio Ticinese di SMA
+P126698	Institut des sciences de la Terre Université de Lausanne
+P71968	Inst. de génie de l'environnement IGE - Département de Génie rural EPF - Ecublens
+P51942	Laboratorio di Patologia Cellulare Istituto Cantonale di Patologia
+P645692	Laboratoire de Physique des Solides Université de Paris-Sud associé au CNRS (URA 2)
+P630669	Graduate Institute Maison de la Paix
+P135652	Institut für Französische Sprach- und Literaturwissenschaft Universität Basel
+P8421	Unknown
+P573822	Universität Duisburg-Essen Fakultät für Physik
+P91927	Service de Chirurgie Plastique, Reconstructive et Esthétique Hôpitaux Universitaires de Genève (HUG))
+P13195	Bundesamt für Meteorologie und Klimatologie MeteoSwiss
+P99096	Institut für Informatik ICS-HSG  Universität St. Gallen
+P616124	Chaire de modélisation et calcul scientifique EPFL - SB - MATH - CMCS
+P547350	Unknown
+P130993	University of Central Asia Institute of Public Policy and Administratio
+P13310	Umweltchemie Eawag
+P578688	Laboratoire de synthèse et produits naturels EPFL - SB - ISIC - LSPN
+P26349	Paul Scherrer Institut
+P714576	University of Luxembourg Luxembourg Centre for Systems Biomedicine (L Campus Belval / House of Biomedicine
+P613790	Unknown
+P583308	Institute for Work and Health University of Lausanne + Geneva
+P528327	Psychopathologie und Klinische Intervention Psychologisches Institut Universität Zürich
+P8348	Service de la recherche en éducation (SRED) Bibliothèque
+P41087	Service Protection de la Jeunesse (SPJ) Bâtement administratif de la Pontaise (BAP)
+P10292	Institut d'Economie et de Management de la Santé (IEMS) Université de Lausanne
+P528402	Paul Scherrer Institut
+P72195	Unknown
+P542405	Institut für Pathologie Universitätsklinikum Bonn
+P71658	Laboratoire d'automatique EPFL - STI - IGM - LA1
+P15752	Fakultät für Physik Universität Bielefeld;Universität Bielefeld Experimentelle Biophysik Fakultät für Physik
+P123785	Institut für Mathematische Stochastik Universität Göttingen
+P620675	Institut Soziale Arbeit und Gesundheit Hochschule für Soziale Arbeit Fachhochschule Nordwestschweiz
+P563907	Hôpitaux Universitaires de Genève Division of eHealth and telemedicine
+P730211	Département de Biologie Moléculaire Faculté des Sciences Université de Genève
+P54011	Interface Politikstudien Forschung Beratung
+P104799	Hôpital Beau-Séjour Hôpitaux Universitaires de Genève
+P2266	Unknown
+P82048	CNRS U 1135 Université Pierre et Marie Curie
+P14497	Physik Institut Fachhochschule Nordwestschweiz
+P645273	LEAD  Université de Bourgogne &amp; CNRS
+P617321	CHF International, Ghana
+P23907	Institut für Robotik und Intelligente Systeme (IRIS) ETH Zürich
+P522854	Institute for Contemporary Art Research Zürcher Hochschule der Künste
+P27065	CH-Stiftung für eidg. Zusammenarbeit
+P57784	Institut Universitaire de Médecine Sociale et Préventive - IUMSP
+P66645	Département de Morphologie Faculté de Médecine Université de Genève
+P122719	Paul Scherrer Institut
+P11978	Département d'économétrie METRI - SES Université de Genève
+P62769	Universitätsinstitut für Diagnostische, Interventionelle &amp; Pädiatrische Radiologie Inselspital
+P9271	Institut für Theoretische Physik Universität Bern
+P12619	Zoologisches Institut Universität Zürich-Irchel
+P674208	Papua New Guinea PNG Institute of Medical Researh
+P31711	Lab. de mesure et d'analyse des mouvements EPFL - STI - LMAM
+P8345	Klinik für Gastroenterologie und Hepatologie Departement Innere Medizin Universitätsspital Zürich
+P107964	ETH Zürich Department of Electrical Eng.
+P3500	Aztekin Lab SV ISREC EPFL
+P133841	Laboratoire de théorie de l'information EPFL - IC - IINFCOM - LTHI
+P515111	Département des systèmes d'information Faculté des Hautes Etudes Commerciales
+P73817	Centre Intégratif de Génomique Université de Lausanne
+P41060	Klinik für Geburtshilfe Departement Frauenheilkunde Universitätsspital Zürich
+P574628	Departement Darstellende Künste - Theater Zürcher Hochschule der Künste Zürcher Fachhochschule
+P554015	Ecole Suisse d'archéologie en Grèce IASA / Anthropole 4011 Université de Lausanne
+P60334	Institut für Metallforschung ETH Zürich
+P70313	IMD
+P593008	Institut Universitaire de Pathologie CHUV
+P8265	Unknown
+P31277	Département de physiologie cellulaire et métabolisme Université de Genève
+P19086	Sottas formative works
+P77737	Département de Neurosciences Cliniques Hôpitaux Universitaires de Genève Université de Genève
+P46526	Departement Soziale Arbeit ZHAW Zürcher Hochschule für Angewandte Wissenschaften
+P1649	Unknown
+P117158	ESRF, European Synchrotron Radiation Facility
+P701971	Lehrstuhl für Lehr- und Lernforschung D-GESS ETHZ
+P58135	Unknown
+P519807	Biomedical and Astronomical Signal Processing (BASP) Heriot-Watt-University
+P46241	Amt für Wasserwirtschaft
+P634612	Department of Biology and Ecology Faculty of Sciences University of Novi Sad
+P16766	Unknown
+P122732	Centre Hospitalier Universitaire Vaudois CHUV
+P17747	Laboratoire d'électromagnétisme et antennes EPFL - STI - IEL - LEMA
+P12767	Laboratoire de Bioénergétique Dépt. de Botanique et Biologie Végétale Université de Genève
+P8524	Département de Morphologie Faculté de Médecine Université de Genève
+P2880	Unknown
+P8775	Château et musée de Valangin
+P18482	Institut für Theoretische Physik Universität Bern
+P648631	Institut für Theoretische Physik ETH Zürich
+P545604	Institut d'informatique fondamentale Faculté Informatique et Communications EPFL
+P106232	Hungarian Academy of Sciences Laboratory for Geochemical Re- search
+P522919	Schweizerischer Erdbebendienst ETH Zürich
+P528543	Departement Darstellende Künste - Theater Zürcher Hochschule der Künste Zürcher Fachhochschule
+P82351	Université de J. Fourier Géodynamique des Chaînes alpines
+P621092	Institut Vorschulstufe und Primarstufe Pädagogische Hochschule Bern
+P777078	IIEP UBA-CONICET Facultad de Ciencias Económicas Universidad de Buenos Aires
+P139327	Unknown
+P57730	Institut de Physique des Nanostructures EPFL - FSB - IPN
+P554068	Institut für Nanostrukturtechnologie und Analytik  Technische Physik Universität Kassel
+P600688	European University Institute
+P600436	Farm Animal and Veterinary Public Health The University of Sydney
+P11609	Institut de structures EPFL - IS - ENAC
+P33211	Unknown
+P9663	Unknown
+P135473	Swiss Federal Institute of Aquatic Science and Technology (EAWAG)
+P139619	Dépt de Médecine Génétique &amp; Développement Faculté de Médecine
+P522334	Centre for Techn. Transfer in the Process Industries (CTTPI) University 'Politehnica' of Bucharest
+P547235	Departement Wirtschaft Berner Fachhochschule BFH
+P9787	Recherche et Développement Centre Suisse d'Electronique et de Microtechnique SA (CSEM)
+P9007	Unknown
+P16750	Abt. für Gastroenterologie und Hepatologie Universitätsspital Basel
+P521955	Institut du Fédéralisme Université de Fribourg
+P551309	Institut für Politikwissenschaft Universität Zürich
+P609976	The Skirball Dept. of Hebrew and Judaic Studies Heyman Hall
+P70534	Institut Ethique Histoire Humanités - iEH2 Faculté de Médecine Université de Genève
+P82314	Psychiatrische Klinik Universitäre Psychiatrische Kliniken UPK
+P567876	Lehrstuhl für Programmiermethodik ETH Zürich
+P117159	Unknown
+P4580	Unknown
+P71950	Unknown
+P106261	Unknown
+P4728	Chaire de géométrie EPFL - SB - IGAT - GEOM
+P86722	Institute of Pathology and Experimental Cancer Research
+P3642	Unknown
+P19118	Inst. of Cell and Molecular Biosciences Medical School University of Newcastle upon Tyne
+P533194	Abteilung Analytische Chemie EMPA
+P22829	Physikalisch-Meteorologisches Observatorium Davos und Weltstrahlungszentrum
+P500147	Service Régional Vaudois de Transfusion Sanguine SRTS-VD
+P710192	Institut für Automation Fachhochschule Nordwestschweiz
+P538039	Faculty of Philosophy Chair for Sociology, Social Policy University of Fribourg
+P68694	Departement Chirurgie Universitätsspital Zürich
+P22443	Abteilung für Klinische Neurophysiologie Neurologische Universitätsklinik Kantonsspital Basel
+P80254	Institut für Kulturmanagement und Kulturwissenschaft Universität für Musik und darstellende Kunst
+P4570	ETH WEN B-13
+P525890	Institut für Informationssysteme ETH Zürich
+P709101	HafenCity Universität Hamburg
+P98112	Département d'astronomie Université de Genève
+P75789	Institut für chirurgische Technologien und Biomechanik (ISTB) Universität Bern
+P131706	Unité d'alcoologie de la Policlinique de méd Département de Médecine Communautaire Hôpitaux Universitaires de Genève
+P609455	Geographisches Institut Universität Zürich
+P126586	Institut für chirurgische Technologien und Biomechanik (ISTB) Universität Bern
+P127386	Departement Musik Zürcher Hochschule der Künste Züricher Fachhochschule
+P20000	fög - Forschungszentrum Öffentlichkeit und Gesellschaft Universität Zürich
+P24392	Département de Chimie Minérale et Analytique Université de Genève
+P44606	Unknown
+P585417	Institut für Energietechnik ETH Zürich
+P8330	Département des sciences de l'antiquité Faculté des lettres Université de Genève;Faculté des lettres Université de Genève
+P510524	Faculty of Economics Università della Svizzera italiana
+P12644	Institut für Nutztierwissenschaften der ETH Gruppe Tierzucht;Institut für Pflanzen-, Tier- und Agrarökosystem-Wissenschaften ETH Zürich
+P776386	Unknown
+P23231	CSS Versicherung
+P552618	Université Felix Houphouet-Boigny
+P53871	Institut für Epidemiologie, Biostatistik und Prävention Universität Zürich
+P13154	Pädagogische Hochschule Zürich Bibliothek PH Zürich / ZS
+P27921	Dépt des Neurosciences Fondamentales Faculté de Médecine Université de Genève
+P9486	Groupe de Pharmacologie Section de Pharmacie Université de Lausanne
+P542090	Laboratoire de simulation en mécanique des solides EPFL - ENAC - IS - LSMS
+P593039	Abteilung Funktionspolymere EMPA
+P91639	Department für Chemie Universität zu Köln
+P117121	Scool of Electrical and Computer Engineering Cornell University
+P575952	KOF - Konjunkturforschungsstelle ETH Zürich
+P84688	Depts. of Biochemistry and Biotechnology and Microbial Communities of Inst. of Microbio.
+P94959	Institut für Chemie- und Bioingenieurwissenschaften ETH Zürich
+P576133	Pädagogische Hochschule Zürich Zürcher Fachhochschule
+P18242	Respiratory Medicine Department Universitätsklinik Inselspital
+P60809	IMAMED Radiologie Nordwest
+P537039	Institut für Biogeochemie und Schadstoffdynamik ETH Zürich
+P633825	Centre d'Imagerie BioMédicale (CIBM) CHUV
+P575697	Institut Beratung, Coaching und Sozialmanage Hochschule für Soziale Arbeit Fachhochschule Nordwestschweiz
+P92839	Institut für Bildungsmanagement und Bildungstechnologien (IBB) Universität St. Gallen
+P110589	Unknown
+P634868	Chair of Quantum Field Theory Physic Department Taras Shevchenko National University of Kyiv
+P26932	Unknown
+P40982	Laboratorium für Organische Chemie ETH Zürich
+P569538	Laboratoire de spectrométrie et microscopie EPFL - SB - IPHYS - LSME
+P98017	IBM Research GmBH
+P93851	Haute Ecole de Gestion Genève HES-SO
+P95581	Institutionen för Lingvistik Stockholms Universitet
+P91937	Centre for Analytical Biotechnology Macquarie University;School of Biotechnology and Biomolecular Sciences University of New South Wales
+P36582	Universitäts-Kinderspital Zürich
+P44988	Haute école de travail social et de la santé HES-SO
+P58231	Unknown
+P10527	Institut für Virologie und Immunologie Vetsuisse-Fakultät Universität Bern
+P118191	Department of Physics Tbilisi State University
+P547058	Chaire en économie et management de l'innovation EPFL - CDM - ITPP - CEMI
+P711408	Graduate Institute of Journalism  National Taiwan University
+P36398	Institut für Sprachwissenschaft Universität Bern
+P676118	Physikalisch-Technische Bundesanstalt
+P744107	Forschungsgruppe Lebensmitteltechnologie Institut Lebensmittel- &amp; Getränkeinnovation ZHAW
+P3540	Universitätsklinik für Hämatologie und Hämatologisches Zentrallabor Inselspital
+P26319	Laboratorium für Physikalische Chemie D-CHAB ETH Zürich
+P641762	Laboratory of Neuroepigenetics Brain Mind Institute EPFL - SV - BMI - UPGRAEFF
+P26248	Psychiatrische Universitätsklinik Zürich
+P528273	Klinik für Allgemeine Chirurgie Universitätsspital Basel
+P514842	Institut für Geophysik ETH Zürich
+P1907	Institut für Polymere ETH Zürich
+P3533	Centre Hospitalier Universitaire Vaudois Service de Gastro-enterologie et Hépatologie CHUV
+P59177	Unknown
+P567497	OxCarre Department of Economics Oxford University
+P592450	Faculty of Electrical Engineering University of Montenegro
+P627708	Department of Mathematics and Statistics Dalhousie University
+P609490	NCCR Iconic Criticism eikones Universität Basel
+P673945	Institute of Marine and Antarctic Studies University of Tasmania
+P10095	Dépt de Médecine Génétique &amp; Développement Faculté de Médecine;Laboratoires de recherche Faculté de médecine Centre Médical Universitaire
+P522292	Ministry of Culture and Tourism
+P1896	Lindenhofspital Bern
+P533658	Scuola Teatro Dimitri SUPSI
+P66805	EPFL - SB - MATHAA
+P117549	Main Astronomical Observatory Ukrainian Academy of Sciences
+P8411	Institut für Pathologie Medizinische Fakultät Universität Bern
+P555095	Brody School of Medecine Department of Cardiology
+P687202	Institut für Publizistik Johannes Gutenberg-Universität
+P690353	Unknown
+P7561	Laboratoire d'intelligence artificielle EPFL - IC - IIF - LIA
+P516413	Haute école de travail social HES SO
+P633507	Fakultät für Psychologie  Universität Basel
+P33262	Département de Philosophie Faculté des Lettres Université de Genève
+P597720	John F. Kennedy School of Government Harvard University
+P84697	Engelhardt Institute of Molecular Biology Russian Academy of Sciences
+P86238	Department of Chemistry Laboratory of Physical Chemistry University of Helsinki
+P72215	IHEID Fondation pour l'institut de hautes études internationales et du développement
+P11633	Institut de psychologie et éducation Faculté des lettres et sciences humaines Université de Neuchâtel
+P624686	Eidg. Materialprüfungs- und Forschungsanstalt (EMPA)
+P95677	Service de Néonatologie Département médico-chirurgical de Pédiatrie
+P131453	Institut für Medizinische Mikrobiologie Universität Zürich
+P112583	Interface Politikstudien Forschung Beratung
+P576427	Musculoskeletal Regeneration Program AO Research Institute Davos
+P3302	Unknown
+P648846	Institute of Criminology University of Cologne
+P31507	Orientalisches Seminar Albert-Ludwig-Universität
+P530323	Arbeits- und Organisationspsychologie Institut für Psychologie Universität Bern
+P134505	Unknown
+P117477	State University Uzhgorod Institute of Solid State Physics and Chemistry
+P85575	Laboratoire de Micropaléontologie Université Paris 06
+P33357	Hôpital Ophtalmique Jules Gonin
+P12918	Klima und Umweltphysik Physikalisches Institut Universität Bern;Technik-Umwelt Neosys AG
+P563686	Faculty of Management and Ecology Kiev State Municipal Engineering Academy
+P23420	Theory Division CERN
+P534701	Division of Internal Medicine Internal Medicine University of Genoa
+P61014	Unknown
+P8757	UNITAR
+P12936	Vorderasiatische Archäologie Institut für Archäologische Wissenschaften Universität Bern
+P654100	Universität Augsburg
+P12820	Ethologie und Wildforschung Universität Zürich-Irchel
+P591502	Institut für Lebensmittelwissenschaften, Ernährung und Gesundheit ETH Zürich
+P63329	Université Grenoble Alpes, CNRS UMR 5309, IN
+P62920	CNRS UMR 7060 Laboratoire de Neurobiologie des Réseaux Sensorimoteurs
+P86297	Département de physiologie cellulaire et métabolisme Université de Genève
+P8109	Centre for Development and Environment (CDE) Universität Bern
+P506414	Institut de sociologie Université de Neuchâtel
+P639731	Terrestrial Ecosystem Function Hawkesbury Institute for the Environment University of Western Sydney
+P12566	Departement Umweltsystemwissenschaften ETH Zürich
+P545801	Institut für Energietechnik ETH Zürich
+P107158	Swiss Federal Research Inst. WSL
+P49451	Schweizerischer Erdbebendienst ETH Zürich
+P535799	Laboratoire de systèmes et applications de traitement de données massives EPFL - IC - IIF - DIAS
+P117663	Department of Theoretical Physics University of Odessa
+P23629	Klinik für Schlafmedizin
+P528436	Unknown
+P133019	HUG Hôpitaux Universitaires de Genève
+P627209	Unknown
+P127345	Physik-Institut Universität Zürich
+P13216	Laténium Parc et musée d'archéologie de Neuchâtel
+P123055	Institut für Evolutionsbiologie und Umweltwissenschaften Universität Zürich
+P522048	National Centre for Engineering of Systems with Complex Fluids 'Politehnica' University of Timisoara
+P580723	Customer Service Styria Zentralanstalt für Meteorologie und Geodynam
+P19258	Laboratorium für Festkörperphysik ETH Zürich
+P95508	Institut für Informatik Universität Zürich
+P12508	ORL-Klinik Universitätsspital Zürich
+P567100	Instituts für Verhalten, sozio-emotionale und psychomotorische Entwicklungsförderung
+P606446	Institut für Ecopreneurship Hochschule für Life Sciences Fachhochschule Nordwestschweiz
+P10379	Universitätsklinik für Nuklearmedizin Inselspital Bern
+P8295	Unknown
+P13992	Departement Physik Universität Basel;NCCR Nanoscale Science Universität Basel
+P118044	Departement Forschung Universitätsspital Basel
+P117139	Departement für Umweltgeowissenschaften Universität Wien
+P51452	WWF Ethnobotany Project Country Office
+P724910	Institut für Zeitgeschichte Abteilung Berlin
+P3800	Abteilung für Transplantationsimmunologie und Nephrologie Universitätsspital Basel
+P111143	Faculty of Law University of Zurich;Lehrstuhl für Strafrecht, Strafprozessrecht und Kriminologie Universität Zürich
+P622350	Département des neurosciences fondamentales Faculté de Médecine Université de Genève
+P560235	Institut für Molekulare Krebsforschung Universität Zürich
+P84574	Unknown
+P511877	Institut für Religionswissenschaft Universität Bern
+P505935	Departement Gesundheit OST Ostschweizer Fachhochschule
+P5071	Institut für Operations Research ETH Zürich
+P671759	Institut Néel CNRS Université Joseph Fourier Grenoble
+P96719	Universitätsspital Zürich
+P44764	ECPM / European Center of Pharma- ceutical Medicine Kantonsspital
+P537825	Institut für Kommunikationswissenschaft und Medienforschung (IKMZ) Universität Zürich
+P11777	Centre Universitaire d'Informatique Université de Genève
+P43422	Felix, Stirnadel + Partner
+P643542	Zürcher Hochschule der Künste ICST
+P11693	Laboratorium für Festkörperphysik ETH Zürich
+P511227	Labor für Lebensmittelbiotechnologie IFNH - D-HEST ETH Zürich
+P506423	Institut für Umweltwissenschaften und Geographie Universität Potsdam
+P129644	UFZ Umweltforschungszentrum Leipzig-Halle GmbH
+P1666	Unknown
+P521782	Geographisches Institut Universität Zürich
+P87165	Institut für Nachhaltige Entwicklung Zürcher Hochschule Winterthur ZHAW
+P9920	Mineralogisch-Petrographisches Institut Universität Basel
+P510699	Adolphe Merkle Institute Université de Fribourg
+P623376	Departement Geistes-, Sozial- und Staatswissenschaften ETH Zentrum
+P8519	Observatoire de Genève Université de Genève
+P503680	Center for Hemato-Oncology  University Hospital of Zürich
+P633323	Institut für Umweltentscheidungen D-USYS ETH Zürich
+P54503	Laboratoire de physique des nanostructures EPFL - SB - IPHYS - LPN
+P9147	Archéologie préhistorique et anthropologie Institut F.-A. Forel Université de Genève
+P11932	Institut für klin. Eiweissforschung Universität Bern Tiefenauspital
+P72136	Unknown
+P84027	Klinik für Plastische- und Handchirurgie  Inselspital, Universitätsspital Bern
+P528443	Institut de Géographie et de Durabilité Faculté des Géosciences et de l'Environnemen Université de Lausanne
+P86041	Service des Vaccinations Policlinique Médicale Universitaire
+P612857	Theologische Fakultät Universität Zürich
+P54881	Institut des sciences sociales Faculté des sciences sociales et politiques Université de Lausanne
+P768967	Faculty of Business and Economics University of Groningen
+P3237	Institut des infrastructures, des ressources et de l'environnement EPFL - ENAC - ICARE
+P591995	Département de Psychologie Université de Fribourg
+P99379	Service des Spécialités Psychiatriques Département de Psychiatrie Hôpitaux Universitaires de Genève
+P28099	Departement Mathematik ETH Zürich
+P507866	Institut für Geschichte und Theorie der Architektur / gta D-ARCH ETH Zürich
+P562656	Tokuda Hospital Medical University of Sofia
+P11879	Comité provisoire pour l'Edition des Oeuvres de Benjamin Constant
+P665122	Département de biologie computationnelle Faculté de biologie et de médecine Université de Lausanne
+P4928	Organische Chemie Departement Chemie Universität Basel
+P117319	Service de Néonatologie Département femme-mère-enfant Centre Hospitalier Universitaire Vaudois
+P15838	Institut de physique de l'énergie et des particules EPFL - IPEP
+P640686	Scuola Universitario Federale per la Formazione Professionale - IUFFP
+P591343	Computational Systems Biology Department of Biosystems, D-BSSE ETH Zürich
+P118140	Department of Regional &amp; Municipal Management, Institute for Study of Regional Economy,RAS, St.Petersburg
+P9472	Unknown
+P10361	Veterinär-Pharmakologisches Institut Vetsuisse-Fakultät Universität Bern
+P61342	Département de physiologie cellulaire et métabolisme Université de Genève
+P599500	Institut für Dynamische Systeme und Regelungstechnik ETH Zürich
+P72355	Departement für Chemie, Biochemie und Pharmazie Universität Bern
+P27123	Service de Chirurgie Plastique, Reconstructive et Esthétique Hôpitaux Universitaires de Genève (HUG))
+P501215	Département de Philosophie Université de Genève
+P2896	CERN Division PPE;Institut für Hochenergiephysik ETH-Hönggerberg
+P599335	Departement Erdwissenschaften ETH Zürich
+P61311	Institut de recherche en réadaptation
+P602778	Institut des sciences sociales Faculté des sciences sociales et politiques Université de Lausanne
+P15482	Unknown
+P9146	Domaine Sociologie et Médias Département des Sciences de la Société Université de Fribourg
+P522236	Seminar für Angewandte Mathematik ETH Zürich
+P117539	Problem Lab. of Low Temp. Physics Physics Department Kharkov National University
+P73029	Minéralogie et Pétrographie Département des Géosciences Université de Fribourg
+P104023	Universitäts-Kinderspital Zürich
+P9635	Institut für Veterinär-Bakteriologie Vetsuisse-Fakultät Universität Bern
+P529295	Fachbereich Gesundheit Berner Fachhochschule
+P9782	Département de Chimie Physique Université de Genève
+P645202	Max Planck Institute
+P3487	Aztekin Lab SV ISREC EPFL
+P603317	Institut für Geowissenschaften Montanuniversität Loeben
+P19898	Institut für Molekulare Biologie Universität Zürich
+P12488	Departement Mathematik ETH Zürich
+P503723	Departement Gesellschaftswissenschaften Medien- und Kommunikationswissenschaft Universität Freiburg
+P10523	Conservatoire et jardin botaniques de la Ville de Genève
+P13121	Emch + Berger AG;Geographisches Institut Universität Bern
+P653442	CSIRO Land and Water
+P594750	Institut für Biologie/Biophysik Humboldt-Universität zu Berlin
+P122437	Unknown
+P4738	EPFL - SB - MATHAA
+P10329	Unknown
+P20394	Décanat d'IC EPFL - IC - DO
+P511389	Section de français Faculté des lettres Université de Lausanne
+P90014	Department of Parasitology Institute of Zoology
